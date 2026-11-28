@@ -1,0 +1,49 @@
+[
+  { "id": "bbc-world", "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "country": "GB", "language": "en", "category": "general", "channelId": "UC16niRr50-MSBwiO3YDb3RA" },
+  { "id": "sky-world", "name": "Sky News", "url": "https://feeds.skynews.com/feeds/rss/world.xml", "country": "GB", "language": "en", "category": "general", "channelId": "UCoMdktPbSTixAyNGwb-UYkQ" },
+  { "id": "aljazeera-en", "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "country": "QA", "language": "en", "category": "general", "channelId": "UCNye-wNBqNL5ZzHSJj3l8Bg" },
+  { "id": "npr-news", "name": "NPR", "url": "https://feeds.npr.org/1001/rss.xml", "country": "US", "language": "en", "category": "general" },
+  { "id": "cbs-world", "name": "CBS News", "url": "https://www.cbsnews.com/latest/rss/world", "country": "US", "language": "en", "category": "general", "channelId": "UC8p1vwvWtl6T73JiExfWs1g" },
+  { "id": "nyt-world", "name": "The New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "country": "US", "language": "en", "category": "general" },
+  { "id": "dw-en", "name": "DW", "url": "https://rss.dw.com/rdf/rss-en-all", "country": "DE", "language": "en", "category": "general", "channelId": "UCknLrEdhRCp1aegoMqRaCZg" },
+  { "id": "france24-en", "name": "FRANCE 24", "url": "https://www.france24.com/en/rss", "country": "FR", "language": "en", "category": "general", "channelId": "UCQfwfsi5VrQ8yKZ-UWmAEFg" },
+  { "id": "euronews-en", "name": "euronews", "url": "https://www.euronews.com/rss", "country": "FR", "language": "en", "category": "general", "channelId": "UCSrZ3UV4jOidv8ppoVuvW9Q" },
+  { "id": "ndtv-world", "name": "NDTV", "url": "https://feeds.feedburner.com/ndtvnews-world-news", "country": "IN", "language": "en", "category": "general", "channelId": "UCZFMm1mMw0F81Z37aaEzTUA" },
+  { "id": "abc-au", "name": "ABC News (Australia)", "url": "https://www.abc.net.au/news/feed/51120/rss.xml", "country": "AU", "language": "en", "category": "general", "channelId": "UCVgO39Bk5sMo66-6o6Spn6Q" },
+  { "id": "cna", "name": "CNA", "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", "country": "SG", "language": "en", "category": "general", "channelId": "UC83jt4dlz1Gjl58fzQrrKZg" },
+
+  { "id": "france24-fr", "name": "FRANCE 24", "url": "https://www.france24.com/fr/rss", "country": "FR", "language": "fr", "category": "general", "channelId": "UCCCPCZNChQdGa9EkATeye4g" },
+  { "id": "rfi-fr", "name": "RFI", "url": "https://www.rfi.fr/fr/rss", "country": "FR", "language": "fr", "category": "general" },
+  { "id": "lemonde", "name": "Le Monde", "url": "https://www.lemonde.fr/rss/une.xml", "country": "FR", "language": "fr", "category": "general" },
+
+  { "id": "tagesschau", "name": "tagesschau", "url": "https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml", "country": "DE", "language": "de", "category": "general", "channelId": "UC5NOEUbkLheQcaaRldYW5GA" },
+  { "id": "dw-de", "name": "DW", "url": "https://rss.dw.com/xml/rss-de-all", "country": "DE", "language": "de", "category": "general" },
+
+  { "id": "bbc-mundo", "name": "BBC News Mundo", "url": "https://feeds.bbci.co.uk/mundo/rss.xml", "country": "GB", "language": "es", "category": "general" },
+  { "id": "elpais", "name": "El País", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada", "country": "ES", "language": "es", "category": "general" },
+  { "id": "france24-es", "name": "FRANCE 24", "url": "https://www.france24.com/es/rss", "country": "FR", "language": "es", "category": "general", "channelId": "UCUdOoVWuWmgo1wByzcsyKDQ" },
+
+  { "id": "bbc-arabic", "name": "BBC News عربي", "url": "https://feeds.bbci.co.uk/arabic/rss.xml", "country": "GB", "language": "ar", "category": "general", "channelId": "UCelk6aHijZq-GJBBB9YpReA" },
+  { "id": "aljazeera-ar", "name": "الجزيرة", "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9", "country": "QA", "language": "ar", "category": "general", "channelId": "UCfiwzLy-8yKzIbsmZTzxDgw" },
+  { "id": "france24-ar", "name": "FRANCE 24", "url": "https://www.france24.com/ar/rss", "country": "FR", "language": "ar", "category": "general", "channelId": "UCdTyuXgmJkG_O8_75eqej-w" },
+
+  { "id": "bbc-hindi", "name": "BBC News हिंदी", "url": "https://feeds.bbci.co.uk/hindi/rss.xml", "country": "IN", "language": "hi", "category": "general" },
+  { "id": "bbc-urdu", "name": "BBC News اردو", "url": "https://feeds.bbci.co.uk/urdu/rss.xml", "country": "PK", "language": "ur", "category": "general" },
+
+  { "id": "bbc-brasil", "name": "BBC News Brasil", "url": "https://feeds.bbci.co.uk/portuguese/rss.xml", "country": "BR", "language": "pt", "category": "general" },
+  { "id": "g1", "name": "g1", "url": "https://g1.globo.com/rss/g1/", "country": "BR", "language": "pt", "category": "general" },
+
+  { "id": "bbc-japanese", "name": "BBC News Japan", "url": "https://feeds.bbci.co.uk/japanese/rss.xml", "country": "JP", "language": "ja", "category": "general" },
+
+  { "id": "yonhap", "name": "연합뉴스", "url": "https://www.yna.co.kr/rss/news.xml", "country": "KR", "language": "ko", "category": "general" },
+
+  { "id": "bbc-indonesia", "name": "BBC News Indonesia", "url": "https://feeds.bbci.co.uk/indonesia/rss.xml", "country": "ID", "language": "id", "category": "general" },
+  { "id": "antara", "name": "ANTARA", "url": "https://www.antaranews.com/rss/terkini.xml", "country": "ID", "language": "id", "category": "general" },
+
+  { "id": "bbc-turkce", "name": "BBC News Türkçe", "url": "https://feeds.bbci.co.uk/turkce/rss.xml", "country": "TR", "language": "tr", "category": "general" },
+  { "id": "trt-haber", "name": "TRT Haber", "url": "https://www.trthaber.com/sondakika.rss", "country": "TR", "language": "tr", "category": "general", "channelId": "UCBgTP2LOFVPmq15W-RH-WXA" },
+
+  { "id": "bbc-chinese", "name": "BBC News 中文", "url": "https://feeds.bbci.co.uk/zhongwen/trad/rss.xml", "country": "INT", "language": "zh", "category": "general" },
+
+  { "id": "index-hr", "name": "Index.hr", "url": "https://www.index.hr/rss", "country": "HR", "language": "hr", "category": "general" }
+]

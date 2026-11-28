@@ -91,6 +91,44 @@ A typical run costs a handful of units; a full scan of every channel costs about
 that is genuinely never live costs 100 units/day, so with a few hundred channels, opt dead ones out with
 `"searchFallback": false` or the daily quota will run out. Tune the intervals in `DEFAULTS` in [`scripts/lib.mjs`](scripts/lib.mjs). Each run prints the units it used.
 
+## News articles
+
+A second workflow ([`update-news.yml`](.github/workflows/update-news.yml)) runs at :15 and :45, reads the
+RSS/Atom feeds in [`feeds.json`](feeds.json) and publishes [`docs/news.json`](docs/news.json). It needs no key.
+
+```bash
+npm run news:dry-run   # fetch every feed, print a per-feed count, write nothing
+npm run news           # writes docs/news.json
+```
+
+| Field | Meaning |
+|---|---|
+| `id` | Short unique id, lowercase letters, digits and `-`. Articles keep it as `feedId`. |
+| `name` | Source name shown on every article. |
+| `url` | The feed (https only). RSS 2.0, Atom and RDF all work. |
+| `country`, `language`, `category` | Same meaning as in `channels.json`; the app filters articles with the same chips. |
+| `channelId` | Optional, the YouTube channel of the same publisher, so the app can show its headlines while that stream plays. |
+
+Each run keeps the newest 20 articles per feed from the last 48 hours. A feed that fails keeps its previous
+articles for 24 hours, and the file is never replaced with an empty one. Only the headline, a plain-text
+summary (at most 280 characters), the image URL and the link are published; the app always opens the
+original article on the publisher's site.
+
+```json
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T12:15:00.000Z",
+  "articles": [
+    {
+      "id": "19b41ac6830fcbaa", "feedId": "bbc-world", "source": "BBC News",
+      "title": "…", "summary": "…", "url": "https://www.bbc.com/news/…", "imageUrl": "https://ichef.bbci.co.uk/…",
+      "publishedAt": "2026-11-28T11:23:31.000Z",
+      "language": "en", "country": "GB", "category": "general", "channelId": "UC16niRr50-MSBwiO3YDb3RA"
+    }
+  ]
+}
+```
+
 ## Policy notes
 
 - Only videos that are public, embeddable and **not Made for Kids** are published.

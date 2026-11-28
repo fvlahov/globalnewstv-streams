@@ -1,0 +1,57 @@
+name: Update news
+
+# Separate from "Update streams" so a broken feed can never hold up the stream list (and the other
+# way round). Offset by 15 minutes so the two jobs rarely push at the same moment.
+on:
+  schedule:
+    - cron: '15,45 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [feeds.json, scripts/news*.mjs, .github/workflows/update-news.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+
+      - name: Test
+        if: github.event_name != 'schedule'
+        run: node --test
+
+      - name: Build news
+        run: node scripts/news.mjs
+
+      - name: Commit changes
+        run: |
+          if [ -n "$(git status --porcelain docs/news.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs/news.json
+            git commit -m "Update news"
+            # If the streams job pushed first, replay this (fully generated) file on top of it.
+            for attempt in 1 2 3; do
+              git push && exit 0
+              git pull --rebase -X theirs origin "$GITHUB_REF_NAME" || git rebase --abort
+            done
+            echo "Could not push after 3 attempts" >&2
+            exit 1
+          else
+            echo "docs/news.json unchanged"
+          fi

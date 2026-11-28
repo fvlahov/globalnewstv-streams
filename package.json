@@ -6,6 +6,8 @@
   "scripts": {
     "test": "node --test",
     "resolve": "node scripts/resolve.mjs",
-    "dry-run": "node scripts/resolve.mjs --dry-run"
+    "dry-run": "node scripts/resolve.mjs --dry-run",
+    "news": "node scripts/news.mjs",
+    "news:dry-run": "node scripts/news.mjs --dry-run"
   }
 }
