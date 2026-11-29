@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T20:46:55.924Z",
+  "generatedAt": "2026-11-29T01:54:05.667Z",
   "streams": [
     {
       "videoId": "53SxFKpbKDE",
@@ -22,7 +22,7 @@
           "url": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg?v=6ae1adaa"
         }
       },
-      "concurrentViewers": 2938,
+      "concurrentViewers": 2215,
       "startedAt": "2026-10-28T08:10:52Z",
       "regionRestriction": null
     },
@@ -46,7 +46,7 @@
           "url": "https://i.ytimg.com/vi/PmmEevogFZg/hqdefault.jpg?v=6ad078f8"
         }
       },
-      "concurrentViewers": 509,
+      "concurrentViewers": 271,
       "startedAt": "2026-10-15T10:00:14Z",
       "regionRestriction": {
         "allowed": [
@@ -74,7 +74,7 @@
           "url": "https://i.ytimg.com/vi/EDbWwVR7i9Q/hqdefault.jpg?v=6accbe08"
         }
       },
-      "concurrentViewers": 2189,
+      "concurrentViewers": 1371,
       "startedAt": "2026-10-12T11:02:06Z",
       "regionRestriction": null
     },
@@ -98,7 +98,7 @@
           "url": "https://i.ytimg.com/vi/3EaWrWqt7dk/hqdefault.jpg?v=6ad0dd19"
         }
       },
-      "concurrentViewers": 72,
+      "concurrentViewers": 49,
       "startedAt": "2026-08-27T12:03:23Z",
       "regionRestriction": null
     },
@@ -122,32 +122,32 @@
           "url": "https://i.ytimg.com/vi/0vNukUbpBbU/hqdefault.jpg?v=6b0a0b27"
         }
       },
-      "concurrentViewers": 885,
+      "concurrentViewers": 659,
       "startedAt": "2026-11-27T22:59:37Z",
       "regionRestriction": null
     },
     {
-      "videoId": "CQn_jV4_6Vg",
+      "videoId": "KQhNZQ_Uag8",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
-      "title": "LIVE: ABC News Live - Saturday, November 28",
-      "description": "Subscribe to ABC News on YouTube: https://abcnews.visitlink.me/59aJ1G\n\nABC News is your daily source of breaking national and world news, exclusive interviews and 24/7 live streaming coverage. https://abcnews.com\n\nDownload the ABC News app for the latest headlines and alerts: https://abcnews.com/de…",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "description": "ABC News Live is ABC News’ award-winning 24/7 streaming news channel with live coverage as news breaks, up-to- the-minute reports, powerful interviews and special features produced by world-class storytellers. \n\nLATEST NEWS: https://abcnews.com\nSUBSCRIBE to ABC News on YouTube: https://trib.al/2ijN…",
       "channelTitle": "ABC News",
       "country": "US",
       "language": "en",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/CQn_jV4_6Vg/default.jpg?v=6affa9a5"
+          "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/default.jpg?v=6adc223c"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/CQn_jV4_6Vg/mqdefault.jpg?v=6affa9a5"
+          "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/mqdefault.jpg?v=6adc223c"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/CQn_jV4_6Vg/hqdefault.jpg?v=6affa9a5"
+          "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg?v=6adc223c"
         }
       },
-      "concurrentViewers": 783,
-      "startedAt": "2026-11-28T12:58:28Z",
+      "concurrentViewers": 811,
+      "startedAt": "2026-10-24T03:13:21Z",
       "regionRestriction": null
     },
     {
@@ -161,16 +161,16 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/vrsLj5o_es4/default.jpg?v=6b0b0a47"
+          "url": "https://i.ytimg.com/vi/vrsLj5o_es4/default.jpg?v=6b0b8367"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/vrsLj5o_es4/mqdefault.jpg?v=6b0b0a47"
+          "url": "https://i.ytimg.com/vi/vrsLj5o_es4/mqdefault.jpg?v=6b0b8367"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/vrsLj5o_es4/hqdefault.jpg?v=6b0b0a47"
+          "url": "https://i.ytimg.com/vi/vrsLj5o_es4/hqdefault.jpg?v=6b0b8367"
         }
       },
-      "concurrentViewers": 1526,
+      "concurrentViewers": 682,
       "startedAt": "2026-11-28T14:58:16Z",
       "regionRestriction": null
     },
@@ -194,7 +194,7 @@
           "url": "https://i.ytimg.com/vi/YecuAH1RcFA/hqdefault.jpg?v=6af62f97"
         }
       },
-      "concurrentViewers": 697,
+      "concurrentViewers": 547,
       "startedAt": "2026-11-12T21:30:24Z",
       "regionRestriction": null
     },
@@ -218,7 +218,7 @@
           "url": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg?v=6a2e8319"
         }
       },
-      "concurrentViewers": 1099,
+      "concurrentViewers": 939,
       "startedAt": "2026-06-14T10:32:22Z",
       "regionRestriction": null
     },
@@ -242,7 +242,7 @@
           "url": "https://i.ytimg.com/vi/9NyxcX3rhQs/hqdefault.jpg?v=693d70bd"
         }
       },
-      "concurrentViewers": 26,
+      "concurrentViewers": 24,
       "startedAt": "2022-11-07T15:56:41Z",
       "regionRestriction": null
     },
@@ -266,7 +266,7 @@
           "url": "https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg?v=640a78c8"
         }
       },
-      "concurrentViewers": 5609,
+      "concurrentViewers": 3966,
       "startedAt": "2023-03-10T00:37:12Z",
       "regionRestriction": {
         "blocked": [
@@ -294,7 +294,7 @@
           "url": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg?v=67ead53f"
         }
       },
-      "concurrentViewers": 337,
+      "concurrentViewers": 388,
       "startedAt": "2025-03-31T17:50:08Z",
       "regionRestriction": null
     },
@@ -318,7 +318,7 @@
           "url": "https://i.ytimg.com/vi/HvZt-nh9sGg/hqdefault.jpg?v=6a15fe65"
         }
       },
-      "concurrentViewers": 1093,
+      "concurrentViewers": 768,
       "startedAt": "2026-05-27T10:26:21Z",
       "regionRestriction": null
     },
@@ -342,7 +342,7 @@
           "url": "https://i.ytimg.com/vi/a47ckXKZjxI/hqdefault.jpg?v=6a1754ab"
         }
       },
-      "concurrentViewers": 6800,
+      "concurrentViewers": 3442,
       "startedAt": "2026-05-27T20:56:27Z",
       "regionRestriction": null
     },
@@ -366,7 +366,7 @@
           "url": "https://i.ytimg.com/vi/pykpO5kQJ98/hqdefault.jpg?v=63eb92d4"
         }
       },
-      "concurrentViewers": 125,
+      "concurrentViewers": 113,
       "startedAt": "2022-12-12T16:50:08Z",
       "regionRestriction": {
         "blocked": [
@@ -394,7 +394,7 @@
           "url": "https://i.ytimg.com/vi/NiRIbKwAejk/hqdefault.jpg?v=63eb9493"
         }
       },
-      "concurrentViewers": 49,
+      "concurrentViewers": 30,
       "startedAt": "2022-09-19T16:38:52Z",
       "regionRestriction": null
     },
@@ -418,7 +418,7 @@
           "url": "https://i.ytimg.com/vi/inJSphFFhaw/hqdefault.jpg?v=6b07c6f2"
         }
       },
-      "concurrentViewers": 137,
+      "concurrentViewers": 120,
       "startedAt": "2026-11-26T05:54:04Z",
       "regionRestriction": null
     },
@@ -433,72 +433,72 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3ad49"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3ad87"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3ad49"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3ad87"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3ad49"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3ad87"
         }
       },
-      "concurrentViewers": 33,
+      "concurrentViewers": 19,
       "startedAt": "2020-11-18T09:26:34Z",
       "regionRestriction": null
     },
     {
-      "videoId": "fdAJC-jfPwA",
+      "videoId": "st-Amvh8kOM",
       "channelId": "UC_gUM8rL-Lrg6O3adPW9K1g",
-      "title": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missile Terror On Ukraine, Blasts Shake Kyiv",
-      "description": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missile On Ukraine, Blasts Shake Kyiv | WION\n\nA massive wave of Russian strikes used nuclear-capable Iskander ballistic missiles and Su-57 stealth fighters has pounded Ukrainian military hubs, exploiting acute shortages of Patriot air defence syst…",
+      "title": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missiles, Explosions Rock Kyiv | WION",
+      "description": "Russia-Ukraine War LIVE: Putin Unleashes Hypersonic Missiles, Explosions Rock Kyiv | WION \n\nA massive wave of Russian strikes used nuclear-capable Iskander ballistic missiles and Su-57 stealth fighters has pounded Ukrainian military hubs, exploiting acute shortages of Patriot air defence systems. R…",
       "channelTitle": "WION",
       "country": "IN",
       "language": "en",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/fdAJC-jfPwA/default.jpg?v=6b08e7c4"
+          "url": "https://i.ytimg.com/vi/st-Amvh8kOM/default.jpg?v=6b0b845f"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/fdAJC-jfPwA/mqdefault.jpg?v=6b08e7c4"
+          "url": "https://i.ytimg.com/vi/st-Amvh8kOM/mqdefault.jpg?v=6b0b845f"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/fdAJC-jfPwA/hqdefault.jpg?v=6b08e7c4"
+          "url": "https://i.ytimg.com/vi/st-Amvh8kOM/hqdefault.jpg?v=6b0b845f"
         }
       },
-      "concurrentViewers": 62,
-      "startedAt": "2026-11-27T02:16:22Z",
+      "concurrentViewers": 289,
+      "startedAt": "2026-11-29T01:52:21Z",
       "regionRestriction": null
     },
     {
-      "videoId": "p53FEN5SSAc",
+      "videoId": "DgDCC8dU14E",
       "channelId": "UCZFMm1mMw0F81Z37aaEzTUA",
-      "title": "NDTV Live: CM Yogi | Delimitation Bill | UP Elections | Deepam Row | Congress | Trump | PM Modi",
-      "description": "The Nationalist Congress Party of Sharad Pawar is driving a hard bargain for power-sharing roles at both the central and state levels in return for supporting the upcoming delimitation bill and switching from the Congress-led INDIA bloc to the BJP-led NDA, according to party sources. With a special…",
+      "title": "NDTV LIVE: Delimitation Bill | UP Elections 2027 | SP | Congress | BJP | Gyanesh Kumar | TVK Vijay",
+      "description": "When the Lok Sabha meets for its special sitting on Monday, the Narendra Modi government is likely to present a different picture of where it stands. Over the past few months, student protests that followed the NEET paper leak and the Opposition's campaign over alleged \"vote chori\" kept the governm…",
       "channelTitle": "NDTV",
       "country": "IN",
       "language": "en",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/p53FEN5SSAc/default.jpg?v=6b0a298e"
+          "url": "https://i.ytimg.com/vi/DgDCC8dU14E/default.jpg?v=6b0b7efc"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/p53FEN5SSAc/mqdefault.jpg?v=6b0a298e"
+          "url": "https://i.ytimg.com/vi/DgDCC8dU14E/mqdefault.jpg?v=6b0b7efc"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/p53FEN5SSAc/hqdefault.jpg?v=6b0a298e"
+          "url": "https://i.ytimg.com/vi/DgDCC8dU14E/hqdefault.jpg?v=6b0b7efc"
         }
       },
-      "concurrentViewers": 56,
-      "startedAt": "2026-11-28T01:28:59Z",
+      "concurrentViewers": 97,
+      "startedAt": "2026-11-29T01:26:51Z",
       "regionRestriction": null
     },
     {
       "videoId": "sYZtOFzM78M",
       "channelId": "UCYPvAwZP8pZhSMW8qs7cVCw",
-      "title": "India Today LIVE: Delimitation Bill | Deepam At Deepathoon | Rahul Gandhi | Vijay Govt | Modi Govt",
-      "description": "India Today LIVE: Delimitation Bill | Deepam At Deepathoon | Rahul Gandhi | Vijay Govt | Modi Govt\n\nWatch India Today LIVE for the latest breaking news and top political developments. Parliament faces the Delimitation Bill debate in Lok Sabha, the Deepam row sparks political tensions, Mamata Banerj…",
+      "title": "India Today LIVE: Delimitation Bill | Karthigai Deepam | Rahul Gandhi | Vijay TVK Govt | Modi",
+      "description": "India Today LIVE: Delimitation Bill | Karthigai Deepam | Rahul Gandhi | Vijay TVK Govt | Modi\n\nWatch India Today LIVE for the latest updates on the Delimitation Bill debate, PM Modi's stand and Rahul Gandhi's response, the political developments surrounding Vijay's TVK in Tamil Nadu, and the Karthi…",
       "channelTitle": "India Today",
       "country": "IN",
       "language": "en",
@@ -514,15 +514,15 @@
           "url": "https://i.ytimg.com/vi/sYZtOFzM78M/hqdefault.jpg?v=6a1d8502"
         }
       },
-      "concurrentViewers": 123,
+      "concurrentViewers": 380,
       "startedAt": "2022-12-28T07:43:19Z",
       "regionRestriction": null
     },
     {
       "videoId": "Nq2wYlWFucg",
       "channelId": "UCt4t-jeY85JegMlZ-E5UWtA",
-      "title": "Aaj Tak LIVE TV: Rahul Gandhi| Delimitation Bill | Parliament Session | INDIA Aliiance | PM Modi",
-      "description": "विशेष सत्र से पहले दिल्ली में सियासी हलचल तेज- अमित शाह से मिलने के बाद DMK सांसदों ने परिसीमन बिल के समर्थन की कही बात- संसद में इंडिया ब्लॉक से दूर बैठेंगी कनिमोझी और सुप्रिया सुले.\n\nमहिला आरक्षण पर पीएम मोदी ने दोहराई अपनी कसम...पोस्ट में लिखा- नारी शक्ति से किया वादा पूरा करने के लिए प्रतिबद्ध-…",
+      "title": "Aaj Tak LIVE TV: Delimitation Bill | Parliament Session | Rahul Gandhi | PM Modi | Hindi News",
+      "description": "विशेष सत्र से पहले दिल्ली में सियासी हलचल तेज- अमित शाह से मिलने के बाद DMK सांसदों ने परिसीमन बिल के समर्थन की कही बात- संसद में इंडिया ब्लॉक से दूर बैठेंगी कनिमोझी और सुप्रिया सुले \n\nपरिसीमन बिल पर राहुल गांधी ने सरकार की नीयत पर उठाए सवाल- कहा, नया चुनावी नक्शा बनाना चाहती है बीजेपी- रविशंकर का …",
       "channelTitle": "Aaj Tak",
       "country": "IN",
       "language": "hi",
@@ -538,7 +538,7 @@
           "url": "https://i.ytimg.com/vi/Nq2wYlWFucg/hqdefault.jpg?v=69f08c98"
         }
       },
-      "concurrentViewers": 2620,
+      "concurrentViewers": 9791,
       "startedAt": "2022-11-20T19:08:04Z",
       "regionRestriction": null
     },
@@ -562,7 +562,7 @@
           "url": "https://i.ytimg.com/vi/-PWMxjBgr0k/hqdefault.jpg?v=6acf6a08"
         }
       },
-      "concurrentViewers": 273,
+      "concurrentViewers": 1010,
       "startedAt": "2026-10-14T11:40:32Z",
       "regionRestriction": null
     },
@@ -586,7 +586,7 @@
           "url": "https://i.ytimg.com/vi/0i7n3r01L2U/hqdefault.jpg?v=6a7e6d5c"
         }
       },
-      "concurrentViewers": 124,
+      "concurrentViewers": 122,
       "startedAt": "2026-08-14T01:21:12Z",
       "regionRestriction": null
     },
@@ -610,7 +610,7 @@
           "url": "https://i.ytimg.com/vi/vOTiJkg1voo/hqdefault.jpg?v=66d66096"
         }
       },
-      "concurrentViewers": 2384,
+      "concurrentViewers": 2116,
       "startedAt": "2022-02-20T00:57:03Z",
       "regionRestriction": null
     },
@@ -634,7 +634,7 @@
           "url": "https://i.ytimg.com/vi/bNyUyrR0PHo/hqdefault.jpg?v=6b00a693"
         }
       },
-      "concurrentViewers": 29091,
+      "concurrentViewers": 15083,
       "startedAt": "2022-11-25T20:04:59Z",
       "regionRestriction": {
         "blocked": [
@@ -662,7 +662,7 @@
           "url": "https://i.ytimg.com/vi/n7eQejkXbnM/hqdefault.jpg?v=69f00ca6"
         }
       },
-      "concurrentViewers": 17665,
+      "concurrentViewers": 17824,
       "startedAt": "2025-01-16T09:55:40Z",
       "regionRestriction": null
     },
@@ -686,7 +686,7 @@
           "url": "https://i.ytimg.com/vi/f6VpkfV7m4Y/hqdefault.jpg?v=6a7c5cd7"
         }
       },
-      "concurrentViewers": 84,
+      "concurrentViewers": 46,
       "startedAt": "2022-11-26T10:31:33Z",
       "regionRestriction": null
     },
@@ -710,7 +710,7 @@
           "url": "https://i.ytimg.com/vi/ppgTP8xQQsM/hqdefault.jpg?v=6a392469"
         }
       },
-      "concurrentViewers": 1609,
+      "concurrentViewers": 1203,
       "startedAt": "2026-06-22T12:03:38Z",
       "regionRestriction": null
     },
@@ -734,7 +734,7 @@
           "url": "https://i.ytimg.com/vi/O1pGmVtj2Y8/hqdefault.jpg?v=6ae74958"
         }
       },
-      "concurrentViewers": 362,
+      "concurrentViewers": 144,
       "startedAt": "2026-01-08T12:30:32Z",
       "regionRestriction": null
     },
@@ -758,7 +758,7 @@
           "url": "https://i.ytimg.com/vi/93g513Uth98/hqdefault.jpg?v=6a168b65"
         }
       },
-      "concurrentViewers": 1095,
+      "concurrentViewers": 481,
       "startedAt": "2026-05-27T10:26:26Z",
       "regionRestriction": null
     },
@@ -782,7 +782,7 @@
           "url": "https://i.ytimg.com/vi/AGkp2AL8e7o/hqdefault.jpg?v=67ed3ec4"
         }
       },
-      "concurrentViewers": 198,
+      "concurrentViewers": 103,
       "startedAt": "2025-04-02T13:57:36Z",
       "regionRestriction": null
     },
@@ -806,7 +806,7 @@
           "url": "https://i.ytimg.com/vi/b-fcHOnDXDc/hqdefault.jpg?v=6b002e52"
         }
       },
-      "concurrentViewers": 47,
+      "concurrentViewers": 36,
       "startedAt": "2026-11-20T11:28:19Z",
       "regionRestriction": null
     },
@@ -830,7 +830,7 @@
           "url": "https://i.ytimg.com/vi/Qr61waJ6AZg/hqdefault.jpg?v=69f8aafe"
         }
       },
-      "concurrentViewers": 186,
+      "concurrentViewers": 264,
       "startedAt": "2025-10-17T19:12:26Z",
       "regionRestriction": null
     },
@@ -854,7 +854,7 @@
           "url": "https://i.ytimg.com/vi/yZh3xsFqCt8/hqdefault.jpg?v=69f0f7c0"
         }
       },
-      "concurrentViewers": 703,
+      "concurrentViewers": 959,
       "startedAt": "2026-04-28T18:12:42Z",
       "regionRestriction": null
     },
@@ -878,7 +878,7 @@
           "url": "https://i.ytimg.com/vi/zTv0hCakAhg/hqdefault.jpg?v=6a168b14"
         }
       },
-      "concurrentViewers": 455,
+      "concurrentViewers": 432,
       "startedAt": "2026-05-27T10:26:39Z",
       "regionRestriction": null
     },
@@ -902,7 +902,7 @@
           "url": "https://i.ytimg.com/vi/O9mOtdZ-nSk/hqdefault.jpg?v=641883d2"
         }
       },
-      "concurrentViewers": 49,
+      "concurrentViewers": 42,
       "startedAt": "2022-11-17T08:47:07Z",
       "regionRestriction": null
     },
@@ -926,7 +926,7 @@
           "url": "https://i.ytimg.com/vi/b4tE5aKhtlg/hqdefault.jpg?v=69b8528d"
         }
       },
-      "concurrentViewers": 4699,
+      "concurrentViewers": 1904,
       "startedAt": "2026-03-16T19:01:38Z",
       "regionRestriction": null
     },
@@ -950,7 +950,7 @@
           "url": "https://i.ytimg.com/vi/oPy8a-TCjzA/hqdefault.jpg?v=6aeac286"
         }
       },
-      "concurrentViewers": 2132,
+      "concurrentViewers": 1543,
       "startedAt": "2026-07-10T12:43:48Z",
       "regionRestriction": null
     },
@@ -974,7 +974,7 @@
           "url": "https://i.ytimg.com/vi/cb12KmMMDJA/hqdefault.jpg?v=6af4c6ab"
         }
       },
-      "concurrentViewers": 34336,
+      "concurrentViewers": 31668,
       "startedAt": "2023-10-01T19:56:54Z",
       "regionRestriction": null
     },
@@ -998,32 +998,32 @@
           "url": "https://i.ytimg.com/vi/rZtTUCxpPuI/hqdefault.jpg?v=6af4afa1"
         }
       },
-      "concurrentViewers": 11512,
+      "concurrentViewers": 20431,
       "startedAt": "2026-10-30T06:43:19Z",
       "regionRestriction": null
     },
     {
-      "videoId": "FP8E93UyAwg",
+      "videoId": "1YoWyMW_ES8",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: É NEGÓCIO, COM MARCELO PATRUS, CEO DO GRUPO PATRUS - 28/11/2026",
-      "description": "Assista AO VIVO ao É Negócio deste sábado, 28 de novembro de 2026, com Marcelo Patrus, CEO do Grupo Patrus. #CNNBrasil  \n\nInscreva-se no canal da CNN Brasil no YouTube.\n\nACOMPANHE A CNN BRASIL TAMBÉM NAS OUTRAS PLATAFORMAS:\n\nSite: https://www.cnnbrasil.com.br/\nFacebook: https://www.facebook.com/cnn…",
+      "title": "Bianca Andrade e Gaby Chaves: empreendedorismo feminino | Na Palma da Mari: Entre Mulheres - EP 15",
+      "description": "No último episódio da temporada do Na Palma da Mari: Entre Mulheres, Bianca Andrade e a economista Gaby Chaves conversam sobre o tema “Empreendedorismo feminino: entre desafios e realizações”. O episódio estreia nesta quinta-feira (26), às 20h, no YouTube da CNN Pop, e vai ao ar na CNN Brasil no sá…",
       "channelTitle": "CNN Brasil",
       "country": "BR",
       "language": "pt",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/FP8E93UyAwg/default.jpg?v=6b0a2933"
+          "url": "https://i.ytimg.com/vi/1YoWyMW_ES8/default.jpg?v=6b0a1292"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/FP8E93UyAwg/mqdefault.jpg?v=6b0a2933"
+          "url": "https://i.ytimg.com/vi/1YoWyMW_ES8/mqdefault.jpg?v=6b0a1292"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/FP8E93UyAwg/hqdefault.jpg?v=6b0a2933"
+          "url": "https://i.ytimg.com/vi/1YoWyMW_ES8/hqdefault.jpg?v=6b0a1292"
         }
       },
-      "concurrentViewers": 1581,
-      "startedAt": "2026-11-28T20:08:49Z",
+      "concurrentViewers": 512,
+      "startedAt": "2026-11-29T01:35:25Z",
       "regionRestriction": null
     },
     {
@@ -1046,32 +1046,32 @@
           "url": "https://i.ytimg.com/vi/N17i5vKfBb8/hqdefault.jpg?v=6b097255"
         }
       },
-      "concurrentViewers": 723,
+      "concurrentViewers": 2630,
       "startedAt": "2026-11-28T20:25:57Z",
       "regionRestriction": null
     },
     {
-      "videoId": "-P-hKAE_PfU",
+      "videoId": "eTz4XgOQaAE",
       "channelId": "UCP391YRAjSOdM_bwievgaZA",
-      "title": "FAST NEWS - 2° EDIÇÃO - 28/11/26",
-      "description": "Inscreva-se no nosso canal:\nhttps://www.youtube.com/c/jovempannews\n\nSiga o canal \"Jovem Pan News\" no WhatsApp:\nhttps://whatsapp.com/channel/0029VaAxUvrGJP8Fz9QZH93S\n\nEntre no nosso site:\nhttp://jovempan.com.br/\n\nFacebook:\nhttps://www.facebook.com/jovempannews\n\nSiga no Twitter:\nhttps://twitter.com/J…",
+      "title": "Jovem Pan News Av. Paulista | AO VIVO",
+      "description": "Baixe o app Panflix: https://www.panflix.com.br/\n\nInscreva-se no nosso canal:\nhttps://www.youtube.com/c/jovempannews\n\nSiga o canal \"Jovem Pan News\" no WhatsApp:\nhttps://whatsapp.com/channel/0029VaAxUvrGJP8Fz9QZH93S\n\nEntre no nosso site:\nhttp://jovempan.com.br/\n\nFacebook:\nhttps://www.facebook.com/jo…",
       "channelTitle": "Jovem Pan News",
       "country": "BR",
       "language": "pt",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/-P-hKAE_PfU/default.jpg?v=6b09fe0a"
+          "url": "https://i.ytimg.com/vi/eTz4XgOQaAE/default.jpg?v=658ae6ef"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/-P-hKAE_PfU/mqdefault.jpg?v=6b09fe0a"
+          "url": "https://i.ytimg.com/vi/eTz4XgOQaAE/mqdefault.jpg?v=658ae6ef"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/-P-hKAE_PfU/hqdefault.jpg?v=6b09fe0a"
+          "url": "https://i.ytimg.com/vi/eTz4XgOQaAE/hqdefault.jpg?v=658ae6ef"
         }
       },
-      "concurrentViewers": 1315,
-      "startedAt": "2026-11-28T17:56:15Z",
+      "concurrentViewers": 59,
+      "startedAt": "2023-12-22T22:38:33Z",
       "regionRestriction": null
     },
     {
@@ -1094,7 +1094,7 @@
           "url": "https://i.ytimg.com/vi/Oai8fkYf4LY/hqdefault.jpg?v=6b0ae1f7"
         }
       },
-      "concurrentViewers": 738,
+      "concurrentViewers": 506,
       "startedAt": "2026-11-28T14:16:30Z",
       "regionRestriction": null
     },
@@ -1118,7 +1118,7 @@
           "url": "https://i.ytimg.com/vi/C15czQgHSrE/hqdefault.jpg?v=6b098ef1"
         }
       },
-      "concurrentViewers": 47,
+      "concurrentViewers": 16,
       "startedAt": "2026-10-08T09:17:34Z",
       "regionRestriction": null
     },
@@ -1142,153 +1142,253 @@
           "url": "https://i.ytimg.com/vi/NG7ZX42nZKc/hqdefault.jpg?v=6af01cf0"
         }
       },
-      "concurrentViewers": 1337,
+      "concurrentViewers": 591,
       "startedAt": "2025-10-14T03:02:58Z",
       "regionRestriction": null
     },
     {
-      "videoId": "-VekNMVrx7E",
+      "videoId": "wQyRme4Sans",
+      "channelId": "UCBgTP2LOFVPmq15W-RH-WXA",
+      "title": "TRT Haber Canlı Yayın",
+      "description": "Daha Fazla Bilgi için;\nhttps://www.trthaber.com/\n\nMobil uygulamalar\nAndroid   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&hl\nIOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l\n\nAbone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1\n\nTRT Haber Sosy…",
+      "channelTitle": "TRT Haber",
+      "country": "TR",
+      "language": "tr",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/wQyRme4Sans/default.jpg?v=6b0752b7"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/wQyRme4Sans/mqdefault.jpg?v=6b0752b7"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/wQyRme4Sans/hqdefault.jpg?v=6b0752b7"
+        }
+      },
+      "concurrentViewers": 1094,
+      "startedAt": "2026-11-25T21:30:56Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "f_6q7cbEMXE",
+      "channelId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "title": "Parti Değişimleri Siyaseti Nasıl Etkiler? | Habertürk Gündem - 28 Kasım 2026",
+      "description": "Muhalefet cuma günü ne açıklayacak? Cuma günü siyasetin dengesi değişir mi? Muhalefette adaylık düğümü çözülüyor mu? Muhalefet ittifak çağrısı mı yapacak? Özel yeni bir merkez mi kuruyor? Özel hakkında fezleke mi geliyor?\n\nHabertürk Gündem'de Semiha Şahin soruyor; Gazeteciler Emin Pazarcı ve Türker…",
+      "channelTitle": "Habertürk TV",
+      "country": "TR",
+      "language": "tr",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/f_6q7cbEMXE/default.jpg"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/f_6q7cbEMXE/mqdefault.jpg"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/f_6q7cbEMXE/hqdefault.jpg"
+        }
+      },
+      "concurrentViewers": null,
+      "startedAt": "2026-11-29T00:00:07Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "6N8_r2uwLEc",
       "channelId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "title": "Arnavutluk'ta Başbakanlık Kuşatıldı! I CANLI HABER",
-      "description": "HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...\n\nCNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H\n\nCNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER\n\n➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv\n➤http://twitter.com/cnnturk\n➤https://tw…",
+      "title": "CNN TÜRK - 🔴 Canlı Yayın ᴴᴰ - Canlı TV izle | HABER",
+      "description": "HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun... \n\n#cnntürk #canlı #gündem #haber #sondakika \n\nCNN TÜRK YOUTUBE KANALINA ABONE OL \n➤ https://bit.ly/2LzuZ1H\n\nCanlı Yayın\n➤http://www.cnnturk.com/canli-yayin\n\nCNN TÜRK, CNN'in kendi ismiyle, Atlanta dışında yönetilen, 24 saat ulusal b…",
       "channelTitle": "CNN TÜRK",
       "country": "TR",
       "language": "tr",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/-VekNMVrx7E/default.jpg?v=6b0b114a"
+          "url": "https://i.ytimg.com/vi/6N8_r2uwLEc/default.jpg?v=68b9591b"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/-VekNMVrx7E/mqdefault.jpg?v=6b0b114a"
+          "url": "https://i.ytimg.com/vi/6N8_r2uwLEc/mqdefault.jpg?v=68b9591b"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/-VekNMVrx7E/hqdefault.jpg?v=6b0b114a"
+          "url": "https://i.ytimg.com/vi/6N8_r2uwLEc/hqdefault.jpg?v=68b9591b"
         }
       },
-      "concurrentViewers": 1686,
-      "startedAt": "2026-11-28T17:45:48Z",
+      "concurrentViewers": 4881,
+      "startedAt": "2025-09-04T09:15:42Z",
       "regionRestriction": null
     },
     {
-      "videoId": "tBIlC2x5TZE",
+      "videoId": "F_fqcc3gRu0",
       "channelId": "UCRWFSbif-RFENbBrSiez1DA",
-      "title": "India Bloc on Delimitation Bill LIVE: अचानक इंडिया ब्लॉक की प्रेस कॉफ्रेंस में खुलासा! | breaking",
-      "description": "India Bloc on Delimitation Bill LIVE: अचानक इंडिया ब्लॉक की प्रेस कॉफ्रेंस में खुलासा! | breaking\n\n#indiabloc #delimitationbill #pressconference #rahulgandhi #congressnews #indiaalliance #oppositionunity #parliamentsession #loksabhanews #breakingnews #hindinewslive #parliamentnews #abpnews \n-------…",
+      "title": "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 29 November | Breaking",
+      "description": "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 29 November | Breaking\n\n#hindinewslive #breakingnews #latestnews #headlinestoday #29november  #indianews #topnews #morningnews #delhinews #biharnews #upnews #nationalnews #newsupdate #liveheadlines #todaynews #top100news #h…",
       "channelTitle": "ABP NEWS",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/tBIlC2x5TZE/default.jpg?v=6b0a8df5"
+          "url": "https://i.ytimg.com/vi/F_fqcc3gRu0/default.jpg?v=6b0b6496"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/tBIlC2x5TZE/mqdefault.jpg?v=6b0a8df5"
+          "url": "https://i.ytimg.com/vi/F_fqcc3gRu0/mqdefault.jpg?v=6b0b6496"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/tBIlC2x5TZE/hqdefault.jpg?v=6b0a8df5"
+          "url": "https://i.ytimg.com/vi/F_fqcc3gRu0/hqdefault.jpg?v=6b0b6496"
         }
       },
-      "concurrentViewers": 34,
-      "startedAt": "2026-11-28T08:18:45Z",
+      "concurrentViewers": 2905,
+      "startedAt": "2026-11-28T23:33:49Z",
       "regionRestriction": null
     },
     {
-      "videoId": "GaQi1dhnNO4",
+      "videoId": "-9U_7x325u4",
       "channelId": "UCttspZesZIDEwwpVIgoZtWQ",
-      "title": "Kahani Kursi Ki Live: राहुल को ज़ोर का झटका..पवार ने कैसे दिया? PM Modi | Delimitation Bill",
-      "description": "Kahani Kursi Ki Live: राहुल को ज़ोर का झटका..पवार ने कैसे दिया? PM Modi | Delimitation Bill\n#kahanikursiki #delimitationbill #modicabinetmeeting #pmmodi \nकेंद्र सरकार ने डिलिमिटेशन बिल की तैयारी पूरी कर ली है.. बिल की कॉपियां संसद के सदस्यों को बांट दी गई हैं.. उनसे बिल को पढ़ने के लिए कहा गया है..…",
+      "title": "Aaj Ka Rashifal, 29 Nov. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu Prakash",
+      "description": "Aaj Ka Rashifal, 29 Nov. 2026 LIVE: Shubh Muhurat | Today Bhavishyavani With Acharya Indu Prakash\n\nआचार्य इंदु प्रकाश जी से जानिए आज क्या कह रहे हैं आपके सितारे, दैनिक राशिफल पंचाग और शुभ मुहूर्त, जन्मांक और नाम के अनुसार जानिए कैसा रहेगा आज का दिन ? चुनें अपनी राशि औऱ जानिए भविष्यफल।\n\nAaj Ka Rashi…",
       "channelTitle": "IndiaTV",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/GaQi1dhnNO4/default.jpg?v=6b0a8524"
+          "url": "https://i.ytimg.com/vi/-9U_7x325u4/default.jpg?v=6b0b7f42"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/GaQi1dhnNO4/mqdefault.jpg?v=6b0a8524"
+          "url": "https://i.ytimg.com/vi/-9U_7x325u4/mqdefault.jpg?v=6b0b7f42"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/GaQi1dhnNO4/hqdefault.jpg?v=6b0a8524"
+          "url": "https://i.ytimg.com/vi/-9U_7x325u4/hqdefault.jpg?v=6b0b7f42"
         }
       },
-      "concurrentViewers": 21,
-      "startedAt": "2026-11-28T07:36:19Z",
+      "concurrentViewers": 428,
+      "startedAt": "2026-11-29T01:54:14Z",
       "regionRestriction": null
     },
     {
-      "videoId": "jbfq3caYy_I",
+      "videoId": "LhvBKIC1Rdc",
+      "channelId": "UCPP3etACgdUWvizcES1dJ8Q",
+      "title": "Aaj Ki Badi Khabar With Sushant Sinha LIVE: Parliament Session | UP Elections 2027 | PM Modi",
+      "description": "Aaj Ki Badi Khabar With Sushant Sinha LIVE: Parliament Session | UP Elections 2027 | PM Modi\n\n#pmmodi #AkhileshYadav #parliamentsession #SPManifesto #UPElections2027 #PMModi #UPPolitics #Congress #AajKiBadiKhabar #sushantsinha \n\nडाउनलोड करें News18 ऐप और खबरों से जुड़े रहें। 👇\nवेब डाउनलोड लिंक: ht…",
+      "channelTitle": "News18 India",
+      "country": "IN",
+      "language": "hi",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/LhvBKIC1Rdc/default.jpg?v=6b0b19b6"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/LhvBKIC1Rdc/mqdefault.jpg?v=6b0b19b6"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/LhvBKIC1Rdc/hqdefault.jpg?v=6b0b19b6"
+        }
+      },
+      "concurrentViewers": 1418,
+      "startedAt": "2026-11-29T01:02:10Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "M8e7I5wYCBI",
       "channelId": "UCOutOIcn_oho8pyVN3Ng-Pg",
-      "title": "Russia-Ukraine War: Putin की चेतावनी... रूस ने लॉन्च की न्यूक्लियर सबमरीन! | Zelensky | NATO | Trump",
-      "description": "#Putin #RussiaUkraineWar #KyivAttack #Kyiv #NATO #NATORussia #NuclearWar #NuclearThreat #PutinNews #RussiaAttack #UkraineWar #RussianArmy #WorldWar3 #RussiaNews #UkraineNews #WorldNews #InternationalNews #BreakingNews #TV9Bharatvarsh ##kuldeep.singh@tv9.com## #TV9Cut\n\nRussia-Ukraine War: Putin की च…",
+      "title": "TV9 Bharatvarsh LIVE: Delimitation Bill | Parliament | Rahul Gandhi | INDIA Aliiance | Iran US War",
+      "description": "#TV9Bharatvarsh #TV9BharatvarshLIVE #DelimitationBill2026 #Delimitation #SharadPawar #SupriyaSule #PMModi #NarendraModi #AkhileshYadav #DMK #RahulGandhi #Congress #BJP #UPElections2027 #UPElection #UttarPradeshPolitics #IndianPolitics #ParliamentNews #LokSabha #WomenReservation #IranUSWar #IranAmer…",
       "channelTitle": "TV9 Bharatvarsh",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/jbfq3caYy_I/default.jpg?v=6b0aa93f"
+          "url": "https://i.ytimg.com/vi/M8e7I5wYCBI/default.jpg?v=6b0b763c"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/jbfq3caYy_I/mqdefault.jpg?v=6b0aa93f"
+          "url": "https://i.ytimg.com/vi/M8e7I5wYCBI/mqdefault.jpg?v=6b0b763c"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/jbfq3caYy_I/hqdefault.jpg?v=6b0aa93f"
+          "url": "https://i.ytimg.com/vi/M8e7I5wYCBI/hqdefault.jpg?v=6b0b763c"
         }
       },
-      "concurrentViewers": 116,
-      "startedAt": "2026-11-28T10:28:37Z",
+      "concurrentViewers": 366,
+      "startedAt": "2026-11-29T00:48:27Z",
       "regionRestriction": null
     },
     {
-      "videoId": "xsEFRa1YLd0",
+      "videoId": "nyp7Lvl5UnQ",
       "channelId": "UC9CYT9gSNLevX5ey2_6CK0Q",
-      "title": "NCP-DMK का मोदी को समर्थन? LIVE | Delimitation Bill Parliament Session News | Rahul Gandhi | PM Modi",
-      "description": "NCP-DMK का मोदी को समर्थन? LIVE | Delimitation Bill Parliament Session News | Rahul Gandhi | PM Modi\n\nDelimitation Bill Parliament Session News LIVE: Rahul Gandhi | Congress | RJD | Tejashwi | Parliament Session | Rahul Gandhi |PM Modi | Delimitation Bill | RJD | PM Modi | Majority | Parliament Spe…",
+      "title": "Aaj Ki Taaza Khabar LIVE | Bengal Encounter News | Pariseeman Bill | Yogi | Akhilesh | Modi | BJP",
+      "description": "Aaj Ki Taaza Khabar LIVE | Bengal Encounter News | Pariseeman Bill | Yogi | Akhilesh | Modi | BJP | UP Election 2027 | Sanjay Raut | Shiv Sena | RJD | Rahul Gandhi \n#aajkitaazakhabar #aajkitajakhabar  #bengal #encounter #bengalencounter #DelimitationBill #RahulGandhi #ParliamentNews #HindiNews #Ind…",
       "channelTitle": "NDTV India",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/xsEFRa1YLd0/default.jpg?v=6b0a95ba"
+          "url": "https://i.ytimg.com/vi/nyp7Lvl5UnQ/default.jpg?v=6b0b7507"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/xsEFRa1YLd0/mqdefault.jpg?v=6b0a95ba"
+          "url": "https://i.ytimg.com/vi/nyp7Lvl5UnQ/mqdefault.jpg?v=6b0b7507"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/xsEFRa1YLd0/hqdefault.jpg?v=6b0a95ba"
+          "url": "https://i.ytimg.com/vi/nyp7Lvl5UnQ/hqdefault.jpg?v=6b0b7507"
         }
       },
-      "concurrentViewers": 11,
-      "startedAt": "2026-11-28T08:50:37Z",
+      "concurrentViewers": 292,
+      "startedAt": "2026-11-29T00:46:12Z",
       "regionRestriction": null
     },
     {
-      "videoId": "DrvUIiRMr9Y",
+      "videoId": "gk9R_oYGCjE",
       "channelId": "UCIvaYmXn910QMdemBG3v1pQ",
-      "title": "Nor'wester Hits America LIVE : अमेरिका में मौत का तांडव! भीषण तबाही से पूरे देश में मची भगदड़! Trump",
-      "description": "अमेरिका के उत्तर-पूर्वी हिस्से में आए शक्तिशाली नॉरईस्टर ने तेज हवाओं, भारी बारिश, ऊंचे ज्वार और समुद्री लहरों के साथ बड़े पैमाने पर तबाही मचाई।\n\nA powerful nor'easter struck the northeastern United States, wreaking widespread devastation with strong winds, heavy rain, high tides and sea waves.\n\nNo…",
+      "title": "Today Big Breaking News LIVE : अभी की सबसे बड़ी खबरें LIVE | Delimitation Bill | Parliament Session",
+      "description": "Today Big Breaking News LIVE : अभी की सबसे बड़ी खबरें LIVE | Delimitation Bill | Parliament Session \n\n#delimitationbill #parliamentsession #womenreservationbill #dmk #mkstalin #indiaalliance #pmmodi #upelection2027 #cmyogi #akhileshyadav #imranmasood #seatsharing #spcongressalliance #usiranconflict…",
       "channelTitle": "Zee News",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/DrvUIiRMr9Y/default.jpg?v=6b09b1ab"
+          "url": "https://i.ytimg.com/vi/gk9R_oYGCjE/default.jpg?v=6b0b7375"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/DrvUIiRMr9Y/mqdefault.jpg?v=6b09b1ab"
+          "url": "https://i.ytimg.com/vi/gk9R_oYGCjE/mqdefault.jpg?v=6b0b7375"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/DrvUIiRMr9Y/hqdefault.jpg?v=6b09b1ab"
+          "url": "https://i.ytimg.com/vi/gk9R_oYGCjE/hqdefault.jpg?v=6b0b7375"
         }
       },
-      "concurrentViewers": 36,
-      "startedAt": "2026-11-27T16:42:47Z",
+      "concurrentViewers": 285,
+      "startedAt": "2026-11-29T00:40:27Z",
       "regionRestriction": null
+    },
+    {
+      "videoId": "M-sX_7nXoZA",
+      "channelId": "UC_vt34wimdCzdkrzVejwX9g",
+      "title": "Karachi, political party rally, security arrangements in red zone | 6 AM GEO Headlines (29 Nov 2026)",
+      "description": "#Petrol #PetrolPrices #NewProvinces #BilawalBhutto #ISPR #MissileTest #US #Iran #SaudiArabia #Houthis #LatifKhosa #SalmanAkramRaja #War #StraitOfHormuz #PTI #ImranKhan #Europe #Israel #Netanyahu #PeshawarUpdates #Emergency #LongMarch #PakSaudia #Pakistan #HouthiAttacks #GeoNews #Houthis  #ImranKhan…",
+      "channelTitle": "Geo News",
+      "country": "PK",
+      "language": "ur",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/M-sX_7nXoZA/default.jpg"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/M-sX_7nXoZA/mqdefault.jpg"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/M-sX_7nXoZA/hqdefault.jpg"
+        }
+      },
+      "concurrentViewers": null,
+      "startedAt": "2026-11-29T01:45:17Z",
+      "regionRestriction": {
+        "blocked": [
+          "IN"
+        ]
+      }
     },
     {
       "videoId": "plWjUrwAZx0",
@@ -1310,13 +1410,37 @@
           "url": "https://i.ytimg.com/vi/plWjUrwAZx0/hqdefault.jpg?v=6b0b0169"
         }
       },
-      "concurrentViewers": 65,
+      "concurrentViewers": 149,
       "startedAt": "2026-11-28T16:30:16Z",
       "regionRestriction": {
         "blocked": [
           "IN"
         ]
       }
+    },
+    {
+      "videoId": "cC6FUd9zBpE",
+      "channelId": "UC5BMIWZe9isJXLZZWPWvBlg",
+      "title": "LIVE ULASAN PAGI - Kasus Dugaan Makar & Penyadapan Presiden, Rekaman Sadapan Listyo Dibuka?",
+      "description": "LIVE ULASAN PAGI - Kasus Dugaan Makar & Penyadapan Presiden, Rekaman Sadapan Listyo Dibuka?\n\nSahabat KompasTV, yuk gabung Membership dan dapatkan akses ke konten eksklusif! Klik tombol Join di sini: https://bit.ly/JoinMembershipKompasTV\n\nJangan lewatkan live streaming KompasTV 24 jam non stop di ht…",
+      "channelTitle": "KOMPASTV",
+      "country": "ID",
+      "language": "id",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/cC6FUd9zBpE/default.jpg?v=6b0b8083"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/cC6FUd9zBpE/mqdefault.jpg?v=6b0b8083"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/cC6FUd9zBpE/hqdefault.jpg?v=6b0b8083"
+        }
+      },
+      "concurrentViewers": 663,
+      "startedAt": "2026-11-29T01:41:10Z",
+      "regionRestriction": null
     },
     {
       "videoId": "Ko-5MScBjyM",
@@ -1338,7 +1462,7 @@
           "url": "https://i.ytimg.com/vi/Ko-5MScBjyM/hqdefault.jpg?v=6b0a4b8a"
         }
       },
-      "concurrentViewers": 82,
+      "concurrentViewers": 27,
       "startedAt": "2026-11-28T03:36:22Z",
       "regionRestriction": null
     },
@@ -1362,7 +1486,7 @@
           "url": "https://i.ytimg.com/vi/TRn649UCEv0/hqdefault.jpg?v=6b0a8ae1"
         }
       },
-      "concurrentViewers": 641,
+      "concurrentViewers": 1275,
       "startedAt": "2026-11-28T19:59:56Z",
       "regionRestriction": null
     },
@@ -1386,32 +1510,32 @@
           "url": "https://i.ytimg.com/vi/pTKufC1X-uk/hqdefault.jpg?v=6b0ab194"
         }
       },
-      "concurrentViewers": 1844,
+      "concurrentViewers": 3002,
       "startedAt": "2026-11-28T19:59:11Z",
       "regionRestriction": null
     },
     {
-      "videoId": "XtbkhnCzDH0",
+      "videoId": "N5Ep2017Elw",
       "channelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
-      "title": "\"푸틴, 지금까지 많이 참았다\"...유럽까지 번진 핵전쟁 공포에 '초긴장' [이슈픽] / YTN",
-      "description": "우크라이나 전쟁이 유럽으로 확전될 거란 우려 속에 러시아가 핵을 거론하며 북대서양조약기구, 나토를 위협했습니다.\n\n미국은 블라디미르 푸틴 러시아 대통령이 지금까지 많이 참고 있다고 전하며 유럽에 대한 핵 공격 가능성을 주시하고 있습니다.\n\n러시아·유럽 충돌 관련 주요 뉴스를 모아서 전해드립니다.\n\n1. 러시아, 유럽에 핵 위협...미국 \"푸틴이 참고 있다\" (261127 신웅진 기자)\n2. 러-우 전쟁, 유럽 확산 위기감...이번엔 발트해 (261122 신웅진 기자)\n3. '3차대전 수준' 경고 날린 푸틴…\"유럽군 표적될 수도\" …",
+      "title": "미사일보다 무서운 게 있었다…벼랑 끝 내몰린 이란 끝내 '한계 인정' [에디터픽] / YTN",
+      "description": "이란 대통령이 국영 방송에 직접 출연해 미사일이 날아드는 전쟁보다 훨씬 힘든 '소리 없는 전쟁'을 치르고 있다며 절박한 상황을 털어놓았습니다.\n\n미국의 압박에 이란이 정면돌파를 예고한 가운데 트럼프 대통령은 전쟁을 끝낼 시점은 자신이 결정할 것이라며 승리를 장담했습니다.\n\n이란 대통령의 뼈아픈 고백과 트럼프의 초강경 행보, 중동 정세 관련 주요 뉴스를 모아서 전해드립니다.\n\n벼랑 끝에 몰린 이란이 미국과의 협상에서 돌파구를 찾을 수 있을지, 여러분은 앞으로의 중동 정세를 어떻게 전망하시나요? 댓글로 의견을 남겨주세요.\n\n=====…",
       "channelTitle": " YTN",
       "country": "KR",
       "language": "ko",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/XtbkhnCzDH0/default.jpg?v=6b0a752f"
+          "url": "https://i.ytimg.com/vi/N5Ep2017Elw/default.jpg?v=6b0b6909"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/XtbkhnCzDH0/mqdefault.jpg?v=6b0a752f"
+          "url": "https://i.ytimg.com/vi/N5Ep2017Elw/mqdefault.jpg?v=6b0b6909"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/XtbkhnCzDH0/hqdefault.jpg?v=6b0a752f"
+          "url": "https://i.ytimg.com/vi/N5Ep2017Elw/hqdefault.jpg?v=6b0b6909"
         }
       },
-      "concurrentViewers": 788,
-      "startedAt": "2026-11-28T13:00:27Z",
+      "concurrentViewers": 610,
+      "startedAt": "2026-11-29T00:00:29Z",
       "regionRestriction": null
     },
     {
@@ -1434,14 +1558,14 @@
           "url": "https://i.ytimg.com/vi/kp_7ELuXLZY/hqdefault.jpg?v=6b0aaa17"
         }
       },
-      "concurrentViewers": 1753,
+      "concurrentViewers": 917,
       "startedAt": "2026-11-28T11:20:24Z",
       "regionRestriction": null
     },
     {
-      "videoId": "YOQQ2K6KVIE",
+      "videoId": "NMfFw6seL5k",
       "channelId": "UCkinYTS9IHqOEwR1Sze2JTw",
-      "title": "[🔴LIVE] 이재명 대통령, 동해 AI 데이터센터 착공식 참석 / SBS 실시간 라이브",
+      "title": "[🔴속보] '65세 정년 연장' 합의 실패..청년 일자리 대책은? / SBS 실시간 라이브",
       "description": "#SBS뉴스 #8뉴스 #실시간 으로 만나 보세요\n라이브 뉴스 채널 SBS 모바일24\n\nCopyright Ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지",
       "channelTitle": "SBS 뉴스",
       "country": "KR",
@@ -1449,17 +1573,41 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/YOQQ2K6KVIE/default.jpg?v=6b0a9736"
+          "url": "https://i.ytimg.com/vi/NMfFw6seL5k/default.jpg?v=6b0a9684"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/YOQQ2K6KVIE/mqdefault.jpg?v=6b0a9736"
+          "url": "https://i.ytimg.com/vi/NMfFw6seL5k/mqdefault.jpg?v=6b0a9684"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/YOQQ2K6KVIE/hqdefault.jpg?v=6b0a9736"
+          "url": "https://i.ytimg.com/vi/NMfFw6seL5k/hqdefault.jpg?v=6b0a9684"
         }
       },
-      "concurrentViewers": 2,
-      "startedAt": "2026-11-28T08:58:24Z",
+      "concurrentViewers": 53,
+      "startedAt": "2026-11-28T08:55:53Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "q8V7DhWPqkU",
+      "channelId": "UC2VmWn8dAqkzlQqvy02E1PA",
+      "title": "【直播完整版】1129 睽違8年再執掌台中成功反轉! 何欣純謝票車掃行程｜民視快新聞｜",
+      "description": "#快新聞 #即時新聞直播\n\n2026.11.29【民視快新聞】睽違8年再執掌台中成功反轉! 何欣純謝票車掃行程\n\n成為這個頻道的會員並獲得福利：\nhttps://www.youtube.com/channel/UC2VmWn8dAqkzlQqvy02E1PA/join\n\n歡迎收看並訂閱【#民視新聞網】YouTube頻道，另外請記得開啟YouTube🔔小鈴鐺通知！！\n\n👇👇👇民視新聞人氣社群👇👇👇\n◉按讚訂閱《民視新聞FB》，給您最快速優質新聞\n➔https://www.facebook.com/ftvnews53/\n◯歡迎訂閱《民視新聞網》，即時追蹤最有深度新聞\n➔https:…",
+      "channelTitle": "民視新聞網 Formosa TV News network",
+      "country": "TW",
+      "language": "zh",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/q8V7DhWPqkU/default.jpg?v=6b0b5115"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/q8V7DhWPqkU/mqdefault.jpg?v=6b0b5115"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/q8V7DhWPqkU/hqdefault.jpg?v=6b0b5115"
+        }
+      },
+      "concurrentViewers": 747,
+      "startedAt": "2026-11-29T00:47:03Z",
       "regionRestriction": null
     },
     {
@@ -1482,7 +1630,7 @@
           "url": "https://i.ytimg.com/vi/xDXzMjTpHY4/hqdefault.jpg?v=6b0ac598"
         }
       },
-      "concurrentViewers": 4286,
+      "concurrentViewers": 413,
       "startedAt": "2026-11-28T11:59:25Z",
       "regionRestriction": {
         "blocked": [
@@ -1510,56 +1658,32 @@
           "url": "https://i.ytimg.com/vi/ROboUHfPUrU/hqdefault.jpg?v=6ada1dd8"
         }
       },
-      "concurrentViewers": 91,
+      "concurrentViewers": 94,
       "startedAt": "2026-10-22T14:57:23Z",
       "regionRestriction": null
     },
     {
-      "videoId": "16fJS_-DwKY",
+      "videoId": "yrUdQhRIQTM",
       "channelId": "UCNsidkYpIAQ4QaufptQBPHQ",
-      "title": "【ライブ】最新天気ニュース・地震情報 2026年11月29日(日)／北日本の日本海側や北陸を中心に雪や雨〈ウェザーニュースLiVEモーニング・魚住茉由／山口剛央〉",
-      "description": "【今日の天気／明日の天気／週間天気に関する最新情報】\n日々の天気予報や最新気象ニュースをウェザーニュースキャスターと気象予報士がわかりやすく解説。アプリユーザーから共有される天気報告や写真・動画、ライブカメラ映像を用いて、今の天気をリアルタイムにお伝えします。\n\nまた、緊急地震速報が発表された際は地震速報に切り替え、どこよりも早く速報で地震情報・津波情報をお伝えします。\n\n\n📺️番組表 24時間生放送中\nhttps://weathernews.jp/wnl/timetable.html\n\nYouTubeで番組再生ができない場合は、こちらからも番組をご覧いただけます\n・TikTok　http…",
+      "title": "【ライブ】最新天気ニュース・地震情報 2026年11月29日(日) ／冬型が強まり北日本は雪　関東以西は晴れても寒い〈ウェザーニュースLiVEサンシャイン・岡本結子リサ／山口剛央〉",
+      "description": "【今日の天気／明日の天気／週間天気に関する最新情報】\n日々の天気予報や最新気象ニュースをウェザーニュースキャスターと気象予報士がわかりやすく解説。アプリユーザーから共有される天気報告や写真・動画、ライブカメラ映像を用いて、今の天気をリアルタイムにお伝えします。\n\nまた、緊急地震速報が発表された際は地震速報に切り替え、どこよりも早く速報で地震情報・津波情報をお伝えします。\n\n📺️番組表 24時間生放送中\nhttps://weathernews.jp/wnl/timetable.html\n\nYouTubeで番組再生ができない場合は、こちらからも番組をご覧いただけます\n・TikTok　https…",
       "channelTitle": "ウェザーニュース",
       "country": "JP",
       "language": "ja",
       "category": "weather",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/16fJS_-DwKY/default.jpg?v=6b09b25e"
+          "url": "https://i.ytimg.com/vi/yrUdQhRIQTM/default.jpg?v=6b09f2ce"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/16fJS_-DwKY/mqdefault.jpg?v=6b09b25e"
+          "url": "https://i.ytimg.com/vi/yrUdQhRIQTM/mqdefault.jpg?v=6b09f2ce"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/16fJS_-DwKY/hqdefault.jpg?v=6b09b25e"
+          "url": "https://i.ytimg.com/vi/yrUdQhRIQTM/hqdefault.jpg?v=6b09f2ce"
         }
       },
-      "concurrentViewers": 4620,
-      "startedAt": "2026-11-28T19:39:51Z",
-      "regionRestriction": null
-    },
-    {
-      "videoId": "3gy_Z6Eq0z0",
-      "channelId": "UCWw6scNyopJ0yjMu1SyOEyw",
-      "title": "Full Time Fall Out with Max Scott | 28-Nov-26",
-      "description": "The best football discussion. Call the show on 03717 22 33 44.\n\nSubscribe: https://youtube.com/c/talkSPORT?sub_confirmation=1\n\nEnjoyed this YouTube video? 😍\n🖥️ talkSPORT's Website: https://talksport.com/\n📲 talkSPORT's X/Twitter: https://x.com/talkSPORT\n📷 talkSPORT's Instagram: https://www.insta…",
-      "channelTitle": "talkSPORT",
-      "country": "GB",
-      "language": "en",
-      "category": "sports",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/3gy_Z6Eq0z0/default.jpg?v=6b097afb"
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/3gy_Z6Eq0z0/mqdefault.jpg?v=6b097afb"
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/3gy_Z6Eq0z0/hqdefault.jpg?v=6b097afb"
-        }
-      },
-      "concurrentViewers": 298,
-      "startedAt": "2026-11-28T19:30:19Z",
+      "concurrentViewers": 5593,
+      "startedAt": "2026-11-28T22:30:15Z",
       "regionRestriction": null
     }
   ]
