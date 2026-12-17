@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T17:44:22.804Z",
+  "generatedAt": "2026-12-17T21:51:26.866Z",
   "streams": [
     {
       "videoId": "53SxFKpbKDE",
@@ -22,7 +22,7 @@
           "url": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg?v=6ae1adaa"
         }
       },
-      "concurrentViewers": 6305,
+      "concurrentViewers": 3481,
       "startedAt": "2026-10-28T08:10:52Z",
       "regionRestriction": null
     },
@@ -46,7 +46,7 @@
           "url": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg?v=6acce975"
         }
       },
-      "concurrentViewers": 176,
+      "concurrentViewers": 202,
       "startedAt": "2026-10-12T14:09:26Z",
       "regionRestriction": {
         "allowed": [
@@ -74,7 +74,7 @@
           "url": "https://i.ytimg.com/vi/EDbWwVR7i9Q/hqdefault.jpg?v=6b214df3"
         }
       },
-      "concurrentViewers": 3460,
+      "concurrentViewers": 3099,
       "startedAt": "2026-10-12T11:02:06Z",
       "regionRestriction": null
     },
@@ -98,56 +98,8 @@
           "url": "https://i.ytimg.com/vi/3EaWrWqt7dk/hqdefault.jpg?v=6ad0dd19"
         }
       },
-      "concurrentViewers": 333,
+      "concurrentViewers": 131,
       "startedAt": "2026-08-27T12:03:23Z",
-      "regionRestriction": null
-    },
-    {
-      "videoId": "tKzb2zeAFoU",
-      "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
-      "title": "US commerce secretary to face US senate over administration’s approach to AI - watch live",
-      "description": "US commerce secretary Howard Lutnick will appear before the US Senate Banking Committee over his handling of export controls for advanced AI systems.\nSubscribe to Guardian News on YouTube ► https://www.youtube.com/user/guardianwires?sub_confirmation=1\n\nThe Guardian publishes independent journalism,…",
-      "channelTitle": "Guardian News",
-      "country": "GB",
-      "language": "en",
-      "category": "general",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/tKzb2zeAFoU/default.jpg?v=6b23fd61"
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/tKzb2zeAFoU/mqdefault.jpg?v=6b23fd61"
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/tKzb2zeAFoU/hqdefault.jpg?v=6b23fd61"
-        }
-      },
-      "concurrentViewers": 101,
-      "startedAt": "2026-12-17T14:03:23Z",
-      "regionRestriction": null
-    },
-    {
-      "videoId": "041UYcZJyQM",
-      "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "title": "LIVE: Protesters block major junctions across Israel after Netanyahu rally call",
-      "description": "Protesters take to major junctions across Israel after Benjamin Netanyahu, the former prime minister, called on his supporters to rally against the new government of Prime Minister Gadi Eisenkot, who's vowed to crack down on right-wing protests that have turned 'racist' and violent. \n\n#israel #neta…",
-      "channelTitle": "Reuters",
-      "country": "GB",
-      "language": "en",
-      "category": "general",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/041UYcZJyQM/default.jpg?v=6b241f95"
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/041UYcZJyQM/mqdefault.jpg?v=6b241f95"
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/041UYcZJyQM/hqdefault.jpg?v=6b241f95"
-        }
-      },
-      "concurrentViewers": 16,
-      "startedAt": "2026-12-17T17:35:18Z",
       "regionRestriction": null
     },
     {
@@ -170,7 +122,7 @@
           "url": "https://i.ytimg.com/vi/xjkCRAqEJ0Y/hqdefault.jpg?v=6b241a83"
         }
       },
-      "concurrentViewers": 2948,
+      "concurrentViewers": 2389,
       "startedAt": "2026-12-17T11:33:10Z",
       "regionRestriction": null
     },
@@ -194,7 +146,7 @@
           "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg?v=6adc223c"
         }
       },
-      "concurrentViewers": 1222,
+      "concurrentViewers": 965,
       "startedAt": "2026-10-24T03:13:21Z",
       "regionRestriction": null
     },
@@ -218,7 +170,7 @@
           "url": "https://i.ytimg.com/vi/45sC9z0v4jE/hqdefault.jpg?v=6b232593"
         }
       },
-      "concurrentViewers": 1487,
+      "concurrentViewers": 1272,
       "startedAt": "2026-12-17T12:00:41Z",
       "regionRestriction": null
     },
@@ -242,7 +194,7 @@
           "url": "https://i.ytimg.com/vi/f4e2wuqiOU8/hqdefault.jpg?v=6b23ecbb"
         }
       },
-      "concurrentViewers": 892,
+      "concurrentViewers": 678,
       "startedAt": "2026-12-17T11:38:54Z",
       "regionRestriction": null
     },
@@ -266,32 +218,8 @@
           "url": "https://i.ytimg.com/vi/nHHZxkhB8gA/hqdefault.jpg?v=6b1a991d"
         }
       },
-      "concurrentViewers": 1272,
+      "concurrentViewers": 1095,
       "startedAt": "2026-12-10T13:04:00Z",
-      "regionRestriction": null
-    },
-    {
-      "videoId": "SEdiSMFTn7w",
-      "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "title": "LIVE: Senate holds a vote to override Trump’s veto of Epstein files bill",
-      "description": "Watch live as the U.S. Senate holds a vote to override president Trump’s veto of a bill that sought to compel his administration to release more records on Jeffrey Epstein. This follows the House vote earlier today to override the President’s veto.",
-      "channelTitle": "Associated Press",
-      "country": "US",
-      "language": "en",
-      "category": "general",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/SEdiSMFTn7w/default.jpg?v=6b24118d"
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/SEdiSMFTn7w/mqdefault.jpg?v=6b24118d"
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/SEdiSMFTn7w/hqdefault.jpg?v=6b24118d"
-        }
-      },
-      "concurrentViewers": 27619,
-      "startedAt": "2026-12-17T16:46:05Z",
       "regionRestriction": null
     },
     {
@@ -314,7 +242,7 @@
           "url": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg?v=6a2e8319"
         }
       },
-      "concurrentViewers": 10349,
+      "concurrentViewers": 5706,
       "startedAt": "2026-06-14T10:32:22Z",
       "regionRestriction": null
     },
@@ -338,7 +266,7 @@
           "url": "https://i.ytimg.com/vi/9NyxcX3rhQs/hqdefault.jpg?v=693d70bd"
         }
       },
-      "concurrentViewers": 358,
+      "concurrentViewers": 91,
       "startedAt": "2022-11-07T15:56:41Z",
       "regionRestriction": null
     },
@@ -362,7 +290,7 @@
           "url": "https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg?v=640a78c8"
         }
       },
-      "concurrentViewers": 9142,
+      "concurrentViewers": 5697,
       "startedAt": "2023-03-10T00:37:12Z",
       "regionRestriction": {
         "blocked": [
@@ -390,7 +318,7 @@
           "url": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg?v=67ead53f"
         }
       },
-      "concurrentViewers": 482,
+      "concurrentViewers": 383,
       "startedAt": "2025-03-31T17:50:08Z",
       "regionRestriction": null
     },
@@ -414,7 +342,7 @@
           "url": "https://i.ytimg.com/vi/HvZt-nh9sGg/hqdefault.jpg?v=6a15fe65"
         }
       },
-      "concurrentViewers": 1600,
+      "concurrentViewers": 1122,
       "startedAt": "2026-05-27T10:26:21Z",
       "regionRestriction": null
     },
@@ -438,7 +366,7 @@
           "url": "https://i.ytimg.com/vi/a47ckXKZjxI/hqdefault.jpg?v=6a1754ab"
         }
       },
-      "concurrentViewers": 7027,
+      "concurrentViewers": 7137,
       "startedAt": "2026-05-27T20:56:27Z",
       "regionRestriction": null
     },
@@ -462,7 +390,7 @@
           "url": "https://i.ytimg.com/vi/pykpO5kQJ98/hqdefault.jpg?v=63eb92d4"
         }
       },
-      "concurrentViewers": 225,
+      "concurrentViewers": 123,
       "startedAt": "2022-12-12T16:50:08Z",
       "regionRestriction": {
         "blocked": [
@@ -490,7 +418,7 @@
           "url": "https://i.ytimg.com/vi/NiRIbKwAejk/hqdefault.jpg?v=63eb9493"
         }
       },
-      "concurrentViewers": 82,
+      "concurrentViewers": 52,
       "startedAt": "2022-09-19T16:38:52Z",
       "regionRestriction": null
     },
@@ -514,7 +442,7 @@
           "url": "https://i.ytimg.com/vi/inJSphFFhaw/hqdefault.jpg?v=6b07c6f2"
         }
       },
-      "concurrentViewers": 219,
+      "concurrentViewers": 159,
       "startedAt": "2026-11-26T05:54:04Z",
       "regionRestriction": null
     },
@@ -529,16 +457,16 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3c29e"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3c2d0"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3c29e"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3c2d0"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3c29e"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3c2d0"
         }
       },
-      "concurrentViewers": 50,
+      "concurrentViewers": 17,
       "startedAt": "2020-11-18T09:26:34Z",
       "regionRestriction": null
     },
@@ -562,7 +490,7 @@
           "url": "https://i.ytimg.com/vi/7ks62WzDLpc/hqdefault.jpg?v=6b239542"
         }
       },
-      "concurrentViewers": 116,
+      "concurrentViewers": 80,
       "startedAt": "2026-12-17T08:49:39Z",
       "regionRestriction": null
     },
@@ -586,7 +514,7 @@
           "url": "https://i.ytimg.com/vi/IEfocIXPE4o/hqdefault.jpg?v=6b23c66d"
         }
       },
-      "concurrentViewers": 3,
+      "concurrentViewers": 8,
       "startedAt": "2026-12-17T10:16:40Z",
       "regionRestriction": null
     },
@@ -610,15 +538,15 @@
           "url": "https://i.ytimg.com/vi/sYZtOFzM78M/hqdefault.jpg?v=6a1d8502"
         }
       },
-      "concurrentViewers": 478,
+      "concurrentViewers": 96,
       "startedAt": "2022-12-28T07:43:19Z",
       "regionRestriction": null
     },
     {
       "videoId": "Nq2wYlWFucg",
       "channelId": "UCt4t-jeY85JegMlZ-E5UWtA",
-      "title": "Aaj Tak LIVE TV:  PM Modi meets Zelensky| Rahul Gandhi | Priyanka | Sanjay Nishad | Hindi News",
-      "description": "लखनऊ में मुख्यमंत्री योगी आदित्यनाथ और अधिकारियों के साथ बातचीत के बाद निषाद पार्टी के अध्यक्ष संजय निषाद ने अपना धरना खत्म कर दिया. मछुआरा समुदाय को एससी आरक्षण दिलाने की मांग पर कमेटी बनाने का फैसला हुआ है. संजय निषाद ने कहा कि वह एनडीए के साथ बने रहेंगे.\n\nअमेरिका में जेफ्री एपस्टीन से जुड़े दस्त…",
+      "title": "Aaj Tak LIVE TV:  PM Modi | Rahul Gandhi | Priyanka Gandhi | Sanjay Nishad |Donald Trump |Hindi News",
+      "description": "लखनऊ में मुख्यमंत्री योगी आदित्यनाथ और अधिकारियों के साथ बातचीत के बाद निषाद पार्टी के अध्यक्ष संजय निषाद ने अपना धरना खत्म कर दिया. मछुआरा समुदाय को एससी आरक्षण दिलाने की मांग पर कमेटी बनाने का फैसला हुआ है. संजय निषाद ने कहा कि वह एनडीए के साथ बने रहेंगे.\n\nपश्चिम बंगाल के आसनसोल में हुए खदान हादस…",
       "channelTitle": "Aaj Tak",
       "country": "IN",
       "language": "hi",
@@ -634,7 +562,7 @@
           "url": "https://i.ytimg.com/vi/Nq2wYlWFucg/hqdefault.jpg?v=69f08c98"
         }
       },
-      "concurrentViewers": 13659,
+      "concurrentViewers": 1892,
       "startedAt": "2022-11-20T19:08:04Z",
       "regionRestriction": null
     },
@@ -658,7 +586,7 @@
           "url": "https://i.ytimg.com/vi/-PWMxjBgr0k/hqdefault.jpg?v=6acf6a08"
         }
       },
-      "concurrentViewers": 379,
+      "concurrentViewers": 397,
       "startedAt": "2026-10-14T11:40:32Z",
       "regionRestriction": null
     },
@@ -682,7 +610,7 @@
           "url": "https://i.ytimg.com/vi/0i7n3r01L2U/hqdefault.jpg?v=6a7e6d5c"
         }
       },
-      "concurrentViewers": 406,
+      "concurrentViewers": 136,
       "startedAt": "2026-08-14T01:21:12Z",
       "regionRestriction": null
     },
@@ -706,7 +634,7 @@
           "url": "https://i.ytimg.com/vi/vOTiJkg1voo/hqdefault.jpg?v=66d66096"
         }
       },
-      "concurrentViewers": 544,
+      "concurrentViewers": 3160,
       "startedAt": "2022-02-20T00:57:03Z",
       "regionRestriction": null
     },
@@ -730,7 +658,7 @@
           "url": "https://i.ytimg.com/vi/bNyUyrR0PHo/hqdefault.jpg?v=6b00a693"
         }
       },
-      "concurrentViewers": 27850,
+      "concurrentViewers": 22866,
       "startedAt": "2022-11-25T20:04:59Z",
       "regionRestriction": {
         "blocked": [
@@ -758,7 +686,7 @@
           "url": "https://i.ytimg.com/vi/n7eQejkXbnM/hqdefault.jpg?v=69f00ca6"
         }
       },
-      "concurrentViewers": 18015,
+      "concurrentViewers": 13980,
       "startedAt": "2025-01-16T09:55:40Z",
       "regionRestriction": null
     },
@@ -782,7 +710,7 @@
           "url": "https://i.ytimg.com/vi/f6VpkfV7m4Y/hqdefault.jpg?v=6a7c5cd7"
         }
       },
-      "concurrentViewers": 166,
+      "concurrentViewers": 81,
       "startedAt": "2022-11-26T10:31:33Z",
       "regionRestriction": null
     },
@@ -806,7 +734,7 @@
           "url": "https://i.ytimg.com/vi/ppgTP8xQQsM/hqdefault.jpg?v=6a392469"
         }
       },
-      "concurrentViewers": 2091,
+      "concurrentViewers": 1172,
       "startedAt": "2026-06-22T12:03:38Z",
       "regionRestriction": null
     },
@@ -830,7 +758,7 @@
           "url": "https://i.ytimg.com/vi/O1pGmVtj2Y8/hqdefault.jpg?v=6ae74958"
         }
       },
-      "concurrentViewers": 270,
+      "concurrentViewers": 272,
       "startedAt": "2026-01-08T12:30:32Z",
       "regionRestriction": null
     },
@@ -854,7 +782,7 @@
           "url": "https://i.ytimg.com/vi/93g513Uth98/hqdefault.jpg?v=6a168b65"
         }
       },
-      "concurrentViewers": 1203,
+      "concurrentViewers": 1086,
       "startedAt": "2026-05-27T10:26:26Z",
       "regionRestriction": null
     },
@@ -878,7 +806,7 @@
           "url": "https://i.ytimg.com/vi/AGkp2AL8e7o/hqdefault.jpg?v=67ed3ec4"
         }
       },
-      "concurrentViewers": 103,
+      "concurrentViewers": 164,
       "startedAt": "2025-04-02T13:57:36Z",
       "regionRestriction": null
     },
@@ -902,7 +830,7 @@
           "url": "https://i.ytimg.com/vi/b-fcHOnDXDc/hqdefault.jpg?v=6b002e52"
         }
       },
-      "concurrentViewers": 75,
+      "concurrentViewers": 44,
       "startedAt": "2026-11-20T11:28:19Z",
       "regionRestriction": null
     },
@@ -926,7 +854,7 @@
           "url": "https://i.ytimg.com/vi/Qr61waJ6AZg/hqdefault.jpg?v=69f8aafe"
         }
       },
-      "concurrentViewers": 418,
+      "concurrentViewers": 260,
       "startedAt": "2025-10-17T19:12:26Z",
       "regionRestriction": null
     },
@@ -950,7 +878,7 @@
           "url": "https://i.ytimg.com/vi/yZh3xsFqCt8/hqdefault.jpg?v=69f0f7c0"
         }
       },
-      "concurrentViewers": 725,
+      "concurrentViewers": 733,
       "startedAt": "2026-04-28T18:12:42Z",
       "regionRestriction": null
     },
@@ -974,7 +902,7 @@
           "url": "https://i.ytimg.com/vi/zTv0hCakAhg/hqdefault.jpg?v=6a168b14"
         }
       },
-      "concurrentViewers": 613,
+      "concurrentViewers": 415,
       "startedAt": "2026-05-27T10:26:39Z",
       "regionRestriction": null
     },
@@ -998,7 +926,7 @@
           "url": "https://i.ytimg.com/vi/O9mOtdZ-nSk/hqdefault.jpg?v=641883d2"
         }
       },
-      "concurrentViewers": 77,
+      "concurrentViewers": 57,
       "startedAt": "2022-11-17T08:47:07Z",
       "regionRestriction": null
     },
@@ -1022,14 +950,14 @@
           "url": "https://i.ytimg.com/vi/b4tE5aKhtlg/hqdefault.jpg?v=69b8528d"
         }
       },
-      "concurrentViewers": 4303,
+      "concurrentViewers": 3414,
       "startedAt": "2026-03-16T19:01:38Z",
       "regionRestriction": null
     },
     {
       "videoId": "MYZi0THS3B0",
       "channelId": "UC2Xq2PK-got3Rtz9ZJ32hLQ",
-      "title": "🔴 NOTICIAS CARACOL EN VIVO - Emisión mediodía 17 de diciembre de 2026",
+      "title": "🔴 NOTICIAS CARACOL EN VIVO",
       "description": "Siga todos los hechos nacionales e internacionales en Noticias Caracol y Noticias Caracol EN VIVO. Noticias Caracol, primero la gente. \n\n👉 Suscríbete a nuestro canal en YouTube:    / @noticiascaracol  \r\n\r\nMás información en: https://www.noticiascaracol.com/\r\nSíganos en WhatsApp: https://acortar.li…",
       "channelTitle": "Noticias Caracol",
       "country": "CO",
@@ -1046,15 +974,9 @@
           "url": "https://i.ytimg.com/vi/MYZi0THS3B0/hqdefault.jpg?v=6ae13e0b"
         }
       },
-      "concurrentViewers": 44050,
+      "concurrentViewers": 6354,
       "startedAt": "2026-10-27T15:09:51Z",
-      "regionRestriction": {
-        "blocked": [
-          "CA",
-          "PR",
-          "US"
-        ]
-      }
+      "regionRestriction": null
     },
     {
       "videoId": "oPy8a-TCjzA",
@@ -1076,9 +998,46 @@
           "url": "https://i.ytimg.com/vi/oPy8a-TCjzA/hqdefault.jpg?v=6aeac286"
         }
       },
-      "concurrentViewers": 4017,
+      "concurrentViewers": 2250,
       "startedAt": "2026-07-10T12:43:48Z",
       "regionRestriction": null
+    },
+    {
+      "videoId": "R1AbEsaXT4g",
+      "channelId": "UCUsm-fannqOY02PNN67C0KA",
+      "title": "EN VIVO | A Las Tres con Noelia Jiménez: 17 de diciembre 2026",
+      "description": "#ALasTres con Noelia Jiménez te presenta la información más relevante del día de manera clara, sencilla y fresca. Es un espacio ágil en el que podrás informarte y conocer las noticias más relevantes del mundo; deportes, espectáculos, clima, tecnología y más.  \n\n#nmás\n\nSuscríbete aquí: https://www.y…",
+      "channelTitle": "NMás",
+      "country": "MX",
+      "language": "es",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/R1AbEsaXT4g/default.jpg?v=6b244838"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/R1AbEsaXT4g/mqdefault.jpg?v=6b244838"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/R1AbEsaXT4g/hqdefault.jpg?v=6b244838"
+        }
+      },
+      "concurrentViewers": 1345,
+      "startedAt": "2026-12-17T20:59:31Z",
+      "regionRestriction": {
+        "blocked": [
+          "AS",
+          "FM",
+          "GU",
+          "MH",
+          "MP",
+          "PR",
+          "PW",
+          "UM",
+          "US",
+          "VI"
+        ]
+      }
     },
     {
       "videoId": "cb12KmMMDJA",
@@ -1100,7 +1059,7 @@
           "url": "https://i.ytimg.com/vi/cb12KmMMDJA/hqdefault.jpg?v=6b15cd61"
         }
       },
-      "concurrentViewers": 69559,
+      "concurrentViewers": 62969,
       "startedAt": "2023-10-01T19:56:54Z",
       "regionRestriction": null
     },
@@ -1124,32 +1083,32 @@
           "url": "https://i.ytimg.com/vi/rZtTUCxpPuI/hqdefault.jpg?v=6af4afa1"
         }
       },
-      "concurrentViewers": 20314,
+      "concurrentViewers": 27457,
       "startedAt": "2026-10-30T06:43:19Z",
       "regionRestriction": null
     },
     {
-      "videoId": "2J4dQ2ePo3I",
+      "videoId": "VebmAO9nTv4",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: 🚨 LULA ANUNCIA QUE PADILHA SEGUIRÁ NO MINISTÉRIO DA SAÚDE | BASTIDORES CNN",
-      "description": "Assista AO VIVO ao Bastidores CNN desta quinta-feira, 17 de dezembro de 2026. #CNNBrasil \n\nInscreva-se no canal da CNN Brasil no YouTube.\n\nACOMPANHE A CNN BRASIL TAMBÉM NAS OUTRAS PLATAFORMAS:\n\nSite: https://www.cnnbrasil.com.br/\nFacebook: https://www.facebook.com/cnnbrasil\nTwitter: https://www.twi…",
+      "title": "AO VIVO: TSE FORMA MAIORIA E SUSPENDE DIPLOMAÇÃO DE DELTAN DALLAGNOL COMO SENADOR | HORA H",
+      "description": "Assista AO VIVO ao HORA H desta quinta-feira, 17 de dezembro de 2026. #CNNBrasil\n\nInscreva-se no canal da CNN Brasil no YouTube.\n\nACOMPANHE A CNN BRASIL TAMBÉM NAS OUTRAS PLATAFORMAS:\n\nSite: https://www.cnnbrasil.com.br/\nFacebook: https://www.facebook.com/cnnbrasil\nTwitter: https://www.twitter.com/…",
       "channelTitle": "CNN Brasil",
       "country": "BR",
       "language": "pt",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/2J4dQ2ePo3I/default.jpg?v=6b23f623"
+          "url": "https://i.ytimg.com/vi/VebmAO9nTv4/default.jpg?v=6b232092"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/2J4dQ2ePo3I/mqdefault.jpg?v=6b23f623"
+          "url": "https://i.ytimg.com/vi/VebmAO9nTv4/mqdefault.jpg?v=6b232092"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/2J4dQ2ePo3I/hqdefault.jpg?v=6b23f623"
+          "url": "https://i.ytimg.com/vi/VebmAO9nTv4/hqdefault.jpg?v=6b232092"
         }
       },
-      "concurrentViewers": 12748,
-      "startedAt": "2026-12-17T14:50:43Z",
+      "concurrentViewers": 11285,
+      "startedAt": "2026-12-17T20:45:10Z",
       "regionRestriction": null
     },
     {
@@ -1172,56 +1131,56 @@
           "url": "https://i.ytimg.com/vi/88SDK4dITFY/hqdefault.jpg?v=6b2287d6"
         }
       },
-      "concurrentViewers": 4048,
+      "concurrentViewers": 3639,
       "startedAt": "2026-12-17T01:50:51Z",
       "regionRestriction": null
     },
     {
-      "videoId": "vXGe6QMZtKs",
+      "videoId": "WIwoYoEOuMU",
       "channelId": "UCP391YRAjSOdM_bwievgaZA",
-      "title": "TEMPO REAL - 17/12/2026",
-      "description": "Siga o canal \"Jovem Pan News\" no WhatsApp: https://whatsapp.com/channel/0029VaAxUvrGJP8Fz9QZH93S\n\nInscreva-se no nosso canal:\nhttps://www.youtube.com/c/jovempannews\n\nEntre no nosso site:\nhttp://jovempan.com.br/\n\nFacebook:\nhttps://www.facebook.com/jovempannews\n\nSiga no Twitter:\nhttps://twitter.com/J…",
+      "title": "DELTAN É DIPLOMADO SENADOR / MORAES INICIA REVISÃO DE PENAS | OS PINGOS NOS IS - 17/12/2026",
+      "description": "Inscreva-se no nosso canal:\nhttps://www.youtube.com/c/jovempannews\n\nSiga o canal \"Jovem Pan News\" no WhatsApp:\nhttps://whatsapp.com/channel/0029VaAxUvrGJP8Fz9QZH93S\n\nEntre no nosso site:\nhttp://jovempan.com.br/\n\nFacebook:\nhttps://www.facebook.com/jovempannews\n\nSiga no Twitter:\nhttps://twitter.com/J…",
       "channelTitle": "Jovem Pan News",
       "country": "BR",
       "language": "pt",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/vXGe6QMZtKs/default.jpg?v=6b2088b0"
+          "url": "https://i.ytimg.com/vi/WIwoYoEOuMU/default.jpg?v=6b2086a3"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/vXGe6QMZtKs/mqdefault.jpg?v=6b2088b0"
+          "url": "https://i.ytimg.com/vi/WIwoYoEOuMU/mqdefault.jpg?v=6b2086a3"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/vXGe6QMZtKs/hqdefault.jpg?v=6b2088b0"
+          "url": "https://i.ytimg.com/vi/WIwoYoEOuMU/hqdefault.jpg?v=6b2086a3"
         }
       },
-      "concurrentViewers": 10176,
-      "startedAt": "2026-12-17T16:56:16Z",
+      "concurrentViewers": 4594,
+      "startedAt": "2026-12-17T20:54:01Z",
       "regionRestriction": null
     },
     {
-      "videoId": "JDKoXjREYC0",
+      "videoId": "NS6J0_j7CdU",
       "channelId": "UCZMsvbAhhRblVGXmEXW8TSA",
-      "title": "PUTINS KRIEG: Ostsee-Hammer in Tallinn! Wie gefährlich ist die russische Schattenflotte? | LIVE",
-      "description": "PUTINS KRIEG: Ostsee-Hammer in Tallinn! Wie gefährlich ist die russische Schattenflotte? | LIVE\n\nDie russische Schattenflotte und zunehmende hybride Bedrohungen stehen im Mittelpunkt des Ostseegipfels in Estland. Bundesinnenminister Alexander Dobrindt berät mit Vertretern der Anrainerstaaten über e…",
+      "title": "UKRAINE-KRIEG: Ostsee-Rumms! Mega-Gipfel! Jetzt muss Putin um seine Flotte zittern! I STREAM",
+      "description": "UKRAINE-KRIEG: Ostsee-Rumms! Mega-Gipfel! Jetzt muss Putin um seine Flotte zittern! I STREAM\n\nMarode Schiffe unter fremder Flagge helfen Russland, westliche Sanktionen zu umgehen. Bundesinnenminister Dobrindt und seine Kollegen setzen auf einen härteren Kurs gegen Moskaus Schattenflotte.\n\n Die Osts…",
       "channelTitle": "WELT Nachrichtensender",
       "country": "DE",
       "language": "de",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/JDKoXjREYC0/default.jpg?v=6b23aaf0"
+          "url": "https://i.ytimg.com/vi/NS6J0_j7CdU/default.jpg?v=6b242efc"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/JDKoXjREYC0/mqdefault.jpg?v=6b23aaf0"
+          "url": "https://i.ytimg.com/vi/NS6J0_j7CdU/mqdefault.jpg?v=6b242efc"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/JDKoXjREYC0/hqdefault.jpg?v=6b23aaf0"
+          "url": "https://i.ytimg.com/vi/NS6J0_j7CdU/hqdefault.jpg?v=6b242efc"
         }
       },
-      "concurrentViewers": 1907,
-      "startedAt": "2026-12-17T07:54:45Z",
+      "concurrentViewers": 911,
+      "startedAt": "2026-12-17T19:10:47Z",
       "regionRestriction": null
     },
     {
@@ -1235,16 +1194,16 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/C15czQgHSrE/default.jpg?v=6b23e83e"
+          "url": "https://i.ytimg.com/vi/C15czQgHSrE/default.jpg?v=6b245052"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/C15czQgHSrE/mqdefault.jpg?v=6b23e83e"
+          "url": "https://i.ytimg.com/vi/C15czQgHSrE/mqdefault.jpg?v=6b245052"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/C15czQgHSrE/hqdefault.jpg?v=6b23e83e"
+          "url": "https://i.ytimg.com/vi/C15czQgHSrE/hqdefault.jpg?v=6b245052"
         }
       },
-      "concurrentViewers": 52,
+      "concurrentViewers": 36,
       "startedAt": "2026-10-08T09:17:34Z",
       "regionRestriction": null
     },
@@ -1268,7 +1227,7 @@
           "url": "https://i.ytimg.com/vi/NG7ZX42nZKc/hqdefault.jpg?v=6b2067e2"
         }
       },
-      "concurrentViewers": 1776,
+      "concurrentViewers": 1121,
       "startedAt": "2025-10-14T03:02:58Z",
       "regionRestriction": null
     },
@@ -1292,7 +1251,7 @@
           "url": "https://i.ytimg.com/vi/wQyRme4Sans/hqdefault.jpg?v=6b0752b7"
         }
       },
-      "concurrentViewers": 5335,
+      "concurrentViewers": 2268,
       "startedAt": "2026-11-25T21:30:56Z",
       "regionRestriction": null
     },
@@ -1316,7 +1275,7 @@
           "url": "https://i.ytimg.com/vi/RNVNlJSUFoE/hqdefault.jpg?v=694fd5fd"
         }
       },
-      "concurrentViewers": 2326,
+      "concurrentViewers": 1197,
       "startedAt": "2024-08-19T09:17:49Z",
       "regionRestriction": null
     },
@@ -1340,8 +1299,32 @@
           "url": "https://i.ytimg.com/vi/6N8_r2uwLEc/hqdefault.jpg?v=68b9591b"
         }
       },
-      "concurrentViewers": 8749,
+      "concurrentViewers": 8015,
       "startedAt": "2025-09-04T09:15:42Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "nyd-xznCpJc",
+      "channelId": "UCRWFSbif-RFENbBrSiez1DA",
+      "title": "ABP NEWS TV LIVE: India- EU Trade Deal | PM Modi | Rahul Gandhi | Sanjay Nishad | UP Election 2027",
+      "description": "ABP NEWS TV LIVE: India- EU Trade Deal | PM Modi | Rahul Gandhi | Sanjay Nishad | UP Election 2027\n\nएसपी से सीट संग्राम के बीच सहारनपुर में गरजे राहुल-प्रियंका. ट्रेड डील को लेकर PM पर निशाना. वोट चोरी पर BJP को घेरा. जिन्ना जी विवाद पर बोले- गौतम दलित इसलिए टारगेट..\n\nआरक्षण पर अड़े संजय निषाद, लखन…",
+      "channelTitle": "ABP NEWS",
+      "country": "IN",
+      "language": "hi",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/nyd-xznCpJc/default.jpg?v=6948dcd8"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/nyd-xznCpJc/mqdefault.jpg?v=6948dcd8"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/nyd-xznCpJc/hqdefault.jpg?v=6948dcd8"
+        }
+      },
+      "concurrentViewers": 97,
+      "startedAt": "2021-12-09T16:28:44Z",
       "regionRestriction": null
     },
     {
@@ -1364,7 +1347,7 @@
           "url": "https://i.ytimg.com/vi/YIkoXVyVOSI/hqdefault.jpg?v=6a88f3f9"
         }
       },
-      "concurrentViewers": 2611,
+      "concurrentViewers": 259,
       "startedAt": "2026-08-22T00:59:10Z",
       "regionRestriction": null
     },
@@ -1379,16 +1362,16 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/Io-G_aiF8HA/default.jpg?v=6b22da3e"
+          "url": "https://i.ytimg.com/vi/Io-G_aiF8HA/default.jpg?v=6b242aab"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/Io-G_aiF8HA/mqdefault.jpg?v=6b22da3e"
+          "url": "https://i.ytimg.com/vi/Io-G_aiF8HA/mqdefault.jpg?v=6b242aab"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/Io-G_aiF8HA/hqdefault.jpg?v=6b22da3e"
+          "url": "https://i.ytimg.com/vi/Io-G_aiF8HA/hqdefault.jpg?v=6b242aab"
         }
       },
-      "concurrentViewers": 998,
+      "concurrentViewers": 243,
       "startedAt": "2024-11-01T12:49:51Z",
       "regionRestriction": null
     },
@@ -1412,7 +1395,7 @@
           "url": "https://i.ytimg.com/vi/4wRK_VKoQWA/hqdefault.jpg?v=6b240268"
         }
       },
-      "concurrentViewers": 1527,
+      "concurrentViewers": 399,
       "startedAt": "2026-12-17T15:43:16Z",
       "regionRestriction": null
     },
@@ -1436,7 +1419,7 @@
           "url": "https://i.ytimg.com/vi/2YRG84lxdYQ/hqdefault.jpg?v=6b23fcbd"
         }
       },
-      "concurrentViewers": 922,
+      "concurrentViewers": 272,
       "startedAt": "2026-12-17T15:17:59Z",
       "regionRestriction": null
     },
@@ -1460,7 +1443,7 @@
           "url": "https://i.ytimg.com/vi/seahRYG8Y7c/hqdefault.jpg?v=6b24051a"
         }
       },
-      "concurrentViewers": 229,
+      "concurrentViewers": 40,
       "startedAt": "2026-12-17T15:52:38Z",
       "regionRestriction": null
     },
@@ -1484,7 +1467,7 @@
           "url": "https://i.ytimg.com/vi/qD6GkaU2lD0/hqdefault.jpg?v=69e1e755"
         }
       },
-      "concurrentViewers": 595,
+      "concurrentViewers": 71,
       "startedAt": "2026-04-17T07:55:31Z",
       "regionRestriction": null
     },
@@ -1508,7 +1491,7 @@
           "url": "https://i.ytimg.com/vi/t3fvgmDDmdc/hqdefault.jpg?v=6a529394"
         }
       },
-      "concurrentViewers": 11961,
+      "concurrentViewers": 2380,
       "startedAt": "2026-06-23T19:31:16Z",
       "regionRestriction": {
         "blocked": [
@@ -1536,7 +1519,7 @@
           "url": "https://i.ytimg.com/vi/aiod9yHW7kU/hqdefault.jpg?v=6b086ef3"
         }
       },
-      "concurrentViewers": 1035,
+      "concurrentViewers": 343,
       "startedAt": "2026-11-26T11:27:28Z",
       "regionRestriction": {
         "blocked": [
@@ -1564,7 +1547,7 @@
           "url": "https://i.ytimg.com/vi/jtK7ZV9Zwz8/hqdefault.jpg?v=6b20c178"
         }
       },
-      "concurrentViewers": 648,
+      "concurrentViewers": 154,
       "startedAt": "2026-12-15T04:29:01Z",
       "regionRestriction": {
         "blocked": [
@@ -1592,7 +1575,7 @@
           "url": "https://i.ytimg.com/vi/DOOrIxw5xOw/hqdefault.jpg?v=6a0e972c"
         }
       },
-      "concurrentViewers": 2219,
+      "concurrentViewers": 1864,
       "startedAt": "2024-02-06T12:37:34Z",
       "regionRestriction": null
     },
@@ -1616,7 +1599,7 @@
           "url": "https://i.ytimg.com/vi/tiIOHgDI3Ow/hqdefault.jpg?v=6ae6ebab"
         }
       },
-      "concurrentViewers": 699,
+      "concurrentViewers": 639,
       "startedAt": "2026-11-01T07:38:57Z",
       "regionRestriction": null
     },
@@ -1640,14 +1623,14 @@
           "url": "https://i.ytimg.com/vi/dzolfwJqS-E/hqdefault.jpg?v=6b1b69fc"
         }
       },
-      "concurrentViewers": 1918,
+      "concurrentViewers": 2837,
       "startedAt": "2026-12-11T03:23:18Z",
       "regionRestriction": null
     },
     {
-      "videoId": "vK2pKffHTG8",
+      "videoId": "rM7OwJMgsWA",
       "channelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-      "title": "【ライブ】12/17 深夜ニュースまとめ 最新情報を厳選してお届け ANN/テレ朝【LIVE】",
+      "title": "【ライブ】12/18 朝ニュースまとめ 最新情報を厳選してお届け ANN/テレ朝【LIVE】",
       "description": "■テレ朝NEWS24 日本のニュースを24時間配信\r\nhttps://youtube.com/live/coYw-eVU0Ks\r\n\r\n■テレ朝ニュース公式HP\r\nhttps://news.tv-asahi.co.jp/\r\n\r\n#ニュース #ライブ #ann",
       "channelTitle": "ANNnewsCH",
       "country": "JP",
@@ -1655,65 +1638,89 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/vK2pKffHTG8/default.jpg?v=6b20b34d"
+          "url": "https://i.ytimg.com/vi/rM7OwJMgsWA/default.jpg?v=6b20f555"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/vK2pKffHTG8/mqdefault.jpg?v=6b20b34d"
+          "url": "https://i.ytimg.com/vi/rM7OwJMgsWA/mqdefault.jpg?v=6b20f555"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/vK2pKffHTG8/hqdefault.jpg?v=6b20b34d"
+          "url": "https://i.ytimg.com/vi/rM7OwJMgsWA/hqdefault.jpg?v=6b20f555"
         }
       },
-      "concurrentViewers": 665,
-      "startedAt": "2026-12-17T14:59:37Z",
+      "concurrentViewers": 2604,
+      "startedAt": "2026-12-17T19:59:37Z",
       "regionRestriction": null
     },
     {
-      "videoId": "wKxDS67icr4",
+      "videoId": "_tduswfJKkk",
       "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-      "title": "【ニュースライブ】最新ニュースまとめ（Japan News Digest）（12月17日）｜TBS NEWS DIG",
-      "description": "TBS / JNNの最新ニュースをダイジェストでお届けします。\n\n#ニュースライブ #ニュース  #tbs #japan #live #news #newsdig #まとめ #最新ニュース\n\n▼TBS NEWS DIG 公式サイト\nhttps://newsdig.tbs.co.jp/\n\n▼チャンネル登録をお願いします！\nhttp://www.youtube.com/channel/UC6AG81pAkf6Lbi_1VC5NmPA?sub_confirmation=1\n\n▼情報提供はこちらから「TBSインサイダーズ」\nhttps://www.tbs.co.jp/news_sp/tbs-insi…",
+      "title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月18日）｜TBS NEWS DIG",
+      "description": "12月18日（金）の早朝から TBS NEWS で放送された最新のニュースをダイジェストでお届けします。\n\n「THE TIME」総合司会：江藤愛アナウンサー\n\n▼TBS NEWS DIG 公式サイト\nhttps://newsdig.tbs.co.jp/\n\n▼チャンネル登録をお願いします！\nhttp://www.youtube.com/channel/UC6AG81pAkf6Lbi_1VC5NmPA?sub_confirmation=1\n\n▼情報提供はこちらから「TBSインサイダーズ」\nhttps://www.tbs.co.jp/news_sp/tbs-insiders.html\n\n▼映像提供…",
       "channelTitle": "TBS NEWS DIG Powered by JNN",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/wKxDS67icr4/default.jpg?v=6b23bfcc"
+          "url": "https://i.ytimg.com/vi/_tduswfJKkk/default.jpg?v=6b238766"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/wKxDS67icr4/mqdefault.jpg?v=6b23bfcc"
+          "url": "https://i.ytimg.com/vi/_tduswfJKkk/mqdefault.jpg?v=6b238766"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/wKxDS67icr4/hqdefault.jpg?v=6b23bfcc"
+          "url": "https://i.ytimg.com/vi/_tduswfJKkk/hqdefault.jpg?v=6b238766"
         }
       },
-      "concurrentViewers": 466,
-      "startedAt": "2026-12-17T12:00:25Z",
+      "concurrentViewers": 5165,
+      "startedAt": "2026-12-17T20:05:15Z",
       "regionRestriction": null
     },
     {
-      "videoId": "ML0yFFnxDrA",
+      "videoId": "dfVK7ld38Ys",
+      "channelId": "UCoQBJMzcwmXrRSHBFAlTsIw",
+      "title": "【ライブ】いまの渋谷・スクランブル交差点　ライブカメラ　Shibuya Scramble Crossing - Tokyo, Japan　 Live Cam",
+      "description": "#渋谷 #Shibuya ＃東京 ＃Shibuya Scramble Crossing #LiveCam\n\nFNNプライムオンライン\nhttps://www.fnn.jp/\n\nチャンネル登録をお願いします！\nhttp://www.youtube.com/subscription_center?add_user=FNNnewsCH",
+      "channelTitle": "FNNプライムオンライン",
+      "country": "JP",
+      "language": "ja",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/dfVK7ld38Ys/default.jpg?v=69143e19"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/dfVK7ld38Ys/mqdefault.jpg?v=69143e19"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/dfVK7ld38Ys/hqdefault.jpg?v=69143e19"
+        }
+      },
+      "concurrentViewers": 156,
+      "startedAt": "2025-11-12T07:59:17Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "M7BL8THCOss",
       "channelId": "UCuTAXTexrhetbOe3zgskJBQ",
-      "title": "【夜ニュースライブ】最新ニュースと生活情報（12月17日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
-      "description": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひダウンロードをよろしくお願いします。\n\n【ラインアップ】\n・“私的訓練”で死亡　自衛官ら5人を傷害の疑いで逮捕　遺族がコメント「息子が殺されたと思っている」\n・“私的訓練”死亡事件　自衛官ら5人逮捕　傷害致死ではなく傷害容疑で…理由は\n・容疑者の母「親御さんに申し訳ない」　“私的訓練”で死亡　自衛官ら5人を傷害の疑いで逮捕\n・“私的訓練”で「私が受けた報告…",
+      "title": "【朝ニュースライブ】最新ニュースと生活情報（12月18日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
+      "description": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひダウンロードをよろしくお願いします。\n\n【ラインアップ】\n・容疑者の母「親御さんに申し訳ない」　“私的訓練”で死亡　自衛官ら5人を傷害の疑いで逮捕\n・“私的訓練”で「私が受けた報告は計3回」小泉防衛相の対応は適切か…進退は？【解説】\n・“私的訓練”陸自トップ会見　小泉防衛相への3回目報告後「追加報告の有無」明言せず　特別防衛監察中など理由に\n・“ひき逃げ”…",
       "channelTitle": "日テレNEWS",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/ML0yFFnxDrA/default.jpg?v=6b23c624"
+          "url": "https://i.ytimg.com/vi/M7BL8THCOss/default.jpg?v=6b23c5af"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/ML0yFFnxDrA/mqdefault.jpg?v=6b23c624"
+          "url": "https://i.ytimg.com/vi/M7BL8THCOss/mqdefault.jpg?v=6b23c5af"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/ML0yFFnxDrA/hqdefault.jpg?v=6b23c624"
+          "url": "https://i.ytimg.com/vi/M7BL8THCOss/hqdefault.jpg?v=6b23c5af"
         }
       },
-      "concurrentViewers": 827,
-      "startedAt": "2026-12-17T13:59:58Z",
+      "concurrentViewers": 10710,
+      "startedAt": "2026-12-17T19:59:11Z",
       "regionRestriction": null
     },
     {
@@ -1736,7 +1743,7 @@
           "url": "https://i.ytimg.com/vi/aZyD6EPl6KU/hqdefault.jpg?v=6ac446b4"
         }
       },
-      "concurrentViewers": 3340,
+      "concurrentViewers": 8432,
       "startedAt": "2026-03-20T06:42:09Z",
       "regionRestriction": null
     },
@@ -1760,7 +1767,7 @@
           "url": "https://i.ytimg.com/vi/kBMikpjcpYs/hqdefault.jpg?v=6b23be64"
         }
       },
-      "concurrentViewers": 972,
+      "concurrentViewers": 477,
       "startedAt": "2026-12-17T11:30:47Z",
       "regionRestriction": null
     },
@@ -1784,7 +1791,7 @@
           "url": "https://i.ytimg.com/vi/2BQ87UZInZU/hqdefault.jpg?v=6b240fb1"
         }
       },
-      "concurrentViewers": 99,
+      "concurrentViewers": 17,
       "startedAt": "2026-12-17T15:40:11Z",
       "regionRestriction": null
     },
@@ -1808,7 +1815,7 @@
           "url": "https://i.ytimg.com/vi/ylYJSBUgaMA/hqdefault.jpg?v=662a2e10"
         }
       },
-      "concurrentViewers": 1146,
+      "concurrentViewers": 1380,
       "startedAt": "2022-09-13T04:42:38Z",
       "regionRestriction": null
     },
@@ -1832,38 +1839,42 @@
           "url": "https://i.ytimg.com/vi/KQp-e_XQnDE/hqdefault.jpg?v=69c6a8cc"
         }
       },
-      "concurrentViewers": 284,
+      "concurrentViewers": 160,
       "startedAt": "2024-12-18T17:37:01Z",
       "regionRestriction": null
     },
     {
-      "videoId": "hKG-08KsSAE",
-      "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
-      "title": "Commerce Secretary Howard Lutnick testifies before Senate",
-      "description": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee.\n\n\nExplore C-SPAN's Free Educational Resources at https://www.c-span.org/classroom/\n\nC-SPAN: Created by Cable in 1979. Offered as a public service.\n\nSupport C-SPAN by Donating Today: https://donorbox.org/support-c-span?…",
-      "channelTitle": "C-SPAN",
-      "country": "US",
+      "videoId": "SsuN2nn4PGU",
+      "channelId": "UCmRbHAgG2k2vDUvb3xsEunQ",
+      "title": "US Senate LIVE: Senate Votes After House Votes To Override Trump's Veto of Epstein Bill Act | N18G",
+      "description": "🔴US House LIVE: House Votes on Overriding Trump Veto on 2nd Epstein Files Transparency Act | CNBC TV18\nU.S. Senate to vote on the override of President Donald Trump's veto of Epstein transparency bill.\nThe U.S. House of Representatives voted 415–5 on December 17, 2026, to override President Donald…",
+      "channelTitle": "CNBC-TV18",
+      "country": "IN",
       "language": "en",
-      "category": "politics",
+      "category": "business",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/hKG-08KsSAE/default.jpg?v=6b202953"
+          "url": "https://i.ytimg.com/vi/SsuN2nn4PGU/default.jpg?v=6b240d8e"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/hKG-08KsSAE/mqdefault.jpg?v=6b202953"
+          "url": "https://i.ytimg.com/vi/SsuN2nn4PGU/mqdefault.jpg?v=6b240d8e"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/hKG-08KsSAE/hqdefault.jpg?v=6b202953"
+          "url": "https://i.ytimg.com/vi/SsuN2nn4PGU/hqdefault.jpg?v=6b240d8e"
         }
       },
-      "concurrentViewers": 7135,
-      "startedAt": "2026-12-17T12:00:35Z",
-      "regionRestriction": null
+      "concurrentViewers": 50,
+      "startedAt": "2026-12-17T16:29:58Z",
+      "regionRestriction": {
+        "blocked": [
+          "IN"
+        ]
+      }
     },
     {
       "videoId": "XnIylGpLI-Q",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "title": "LIVE: Senators Hold Vote To Override Trump Veto Of Epstein Files Transparency Act II",
+      "title": "LIVE: Senate Overrides Trump Veto Of Epstein Files Transparency Act II",
       "description": "Lawmakers take to the Senate floor in Washington, D.C.\n\nStay Connected\nTikTok: https://www.tiktok.com/@forbesbreakingnews\nX: https://x.com/ForbesTVNews\nMore From Forbes: http://forbes.com",
       "channelTitle": "Forbes Breaking News",
       "country": "US",
@@ -1880,14 +1891,14 @@
           "url": "https://i.ytimg.com/vi/XnIylGpLI-Q/hqdefault.jpg?v=6b241c46"
         }
       },
-      "concurrentViewers": 571,
+      "concurrentViewers": 1092,
       "startedAt": "2026-12-17T17:33:32Z",
       "regionRestriction": null
     },
     {
       "videoId": "FfYF2idYdnU",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "title": "WATCH LIVE: Senate expected to vote on override of Trump veto on Epstein bill",
+      "title": "WATCH LIVE: Senate overrides Trump veto on Epstein bill, continues work on farm bill",
       "description": "Watch PBS News for daily, breaking and live news, plus special coverage. We are home to PBS News Hour, ranked the most credible and objective TV news show.\n\nSign up for Here's The Deal with Lisa Desjardins: https://to.pbs.org/41q6E8i\nSubscribe for exclusive content in our newsletters: https://www.p…",
       "channelTitle": "PBS NewsHour",
       "country": "US",
@@ -1904,7 +1915,7 @@
           "url": "https://i.ytimg.com/vi/FfYF2idYdnU/hqdefault.jpg?v=6b23e9df"
         }
       },
-      "concurrentViewers": 1831,
+      "concurrentViewers": 309,
       "startedAt": "2026-12-17T14:57:28Z",
       "regionRestriction": null
     },
@@ -1928,8 +1939,32 @@
           "url": "https://i.ytimg.com/vi/1NnJYU17ulc/hqdefault.jpg?v=6b16c44d"
         }
       },
-      "concurrentViewers": 141,
+      "concurrentViewers": 127,
       "startedAt": "2026-12-07T14:40:44Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "mhJRzQsLZGg",
+      "channelId": "UCSUu1lih2RifWkKtDOJdsBA",
+      "title": "Starbase Live: 24/7 Starship & Super Heavy Development From SpaceX's Boca Chica Facility",
+      "description": "Starship is SpaceX's fully reusable launch system which is being developed at Starbase in Cameron County, Texas. Starbase LIVE provides 24/7 coverage of the exciting developments and testing progress.\n\nFor the best hotel rooms with views of Starbase and NSF's preferred place to stay on SPI, click h…",
+      "channelTitle": "NASASpaceflight",
+      "country": "US",
+      "language": "en",
+      "category": "science",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/mhJRzQsLZGg/default.jpg?v=670be011"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/mhJRzQsLZGg/mqdefault.jpg?v=670be011"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/mhJRzQsLZGg/hqdefault.jpg?v=670be011"
+        }
+      },
+      "concurrentViewers": 1753,
+      "startedAt": "2021-07-12T17:57:08Z",
       "regionRestriction": null
     },
     {
@@ -1952,7 +1987,7 @@
           "url": "https://i.ytimg.com/vi/fO9e9jnhYK8/hqdefault.jpg?v=6b0da572"
         }
       },
-      "concurrentViewers": 361,
+      "concurrentViewers": 333,
       "startedAt": "2025-01-24T17:00:18Z",
       "regionRestriction": null
     },
@@ -1976,14 +2011,14 @@
           "url": "https://i.ytimg.com/vi/wt6SIE7BXS8/hqdefault.jpg?v=68ac21dc"
         }
       },
-      "concurrentViewers": 624,
+      "concurrentViewers": 503,
       "startedAt": "2024-07-03T21:26:30Z",
       "regionRestriction": null
     },
     {
-      "videoId": "QyP0Kt4nXtw",
+      "videoId": "etR7B0J4Knk",
       "channelId": "UCNsidkYpIAQ4QaufptQBPHQ",
-      "title": "【ライブ】最新天気ニュース・地震情報 2026年12月17日(木)23:00〜／関東は晴れて気温上昇　北日本は雪や雨〈ウェザーニュースLiVE〉",
+      "title": "【ライブ】最新天気ニュース・地震情報 2026年12月18日(金) ／関東は晴れて気温上昇 北日本は暴風に加えて雪や雨〈ウェザーニュースLiVEモーニング・松本真央／有賀哲夫〉",
       "description": "【今日の天気／明日の天気／週間天気に関する最新情報】\n日々の天気予報や最新気象ニュースをウェザーニュースキャスターと気象予報士がわかりやすく解説。アプリユーザーから共有される天気報告や写真・動画、ライブカメラ映像を用いて、今の天気をリアルタイムにお伝えします。\n\nまた、緊急地震速報が発表された際は地震速報に切り替え、どこよりも早く速報で地震情報・津波情報をお伝えします。\n\n緊急地震速報とは: \nhttps://weathernews.jp/ip/help5/menu_quake_what_eew.html\n緊急地震速報ガイドライン: \nhttps://weathernews.jp/ip/he…",
       "channelTitle": "ウェザーニュース",
       "country": "JP",
@@ -1991,41 +2026,17 @@
       "category": "weather",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/QyP0Kt4nXtw/default.jpg?v=6b229d32"
+          "url": "https://i.ytimg.com/vi/etR7B0J4Knk/default.jpg?v=6b22b820"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/QyP0Kt4nXtw/mqdefault.jpg?v=6b229d32"
+          "url": "https://i.ytimg.com/vi/etR7B0J4Knk/mqdefault.jpg?v=6b22b820"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/QyP0Kt4nXtw/hqdefault.jpg?v=6b229d32"
+          "url": "https://i.ytimg.com/vi/etR7B0J4Knk/hqdefault.jpg?v=6b22b820"
         }
       },
-      "concurrentViewers": 1651,
-      "startedAt": "2026-12-17T14:04:43Z",
-      "regionRestriction": null
-    },
-    {
-      "videoId": "JxlzWfvvEio",
-      "channelId": "UCWw6scNyopJ0yjMu1SyOEyw",
-      "title": "talkSPORT Drive LIVE | 17-Dec-26",
-      "description": "Join Andy Goldstein & Darren Bent LIVE on talkSPORT as they react to the BIGGEST sports stories of the day!\n\nSubscribe: https://youtube.com/c/talkSPORT?sub_confirmation=1\n\nEnjoyed this YouTube video? 😍\n🖥️ talkSPORT's Website: https://talksport.com/\n📲 talkSPORT's X/Twitter: https://x.com/talkSPOR…",
-      "channelTitle": "talkSPORT",
-      "country": "GB",
-      "language": "en",
-      "category": "sports",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/JxlzWfvvEio/default.jpg?v=6b240747"
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/JxlzWfvvEio/mqdefault.jpg?v=6b240747"
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/JxlzWfvvEio/hqdefault.jpg?v=6b240747"
-        }
-      },
-      "concurrentViewers": 2627,
-      "startedAt": "2026-12-17T16:01:24Z",
+      "concurrentViewers": 8682,
+      "startedAt": "2026-12-17T19:39:51Z",
       "regionRestriction": null
     }
   ]
