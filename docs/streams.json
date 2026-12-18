@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T06:59:04.701Z",
+  "generatedAt": "2026-12-18T13:44:46.858Z",
   "streams": [
     {
       "videoId": "53SxFKpbKDE",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "title": "Watch Sky News live",
-      "description": "Watch Sky News live to find out the latest on what is happening around the world and what is coming up throughout the day ⬇️\n\n🔴 LIVE | Politics: Palace intervenes in Burnham's plan to abolish Lords - https://news.sky.com/story/politics-latest-burnham-10-year-plan-labour-commons-mps-badenoch-125933…",
+      "description": "Watch Sky News live to find out the latest on what is happening around the world and what is coming up throughout the day ⬇️\n\n🔴 Former death row prisoner who faced nine execution dates walks free from court  - https://news.sky.com/story/richard-glossip-death-row-inmate-served-three-last-meals-is-a…",
       "channelTitle": "Sky News",
       "country": "GB",
       "language": "en",
@@ -22,7 +22,7 @@
           "url": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg?v=6ae1adaa"
         }
       },
-      "concurrentViewers": 5785,
+      "concurrentViewers": 6074,
       "startedAt": "2026-10-28T08:10:52Z",
       "regionRestriction": null
     },
@@ -46,7 +46,7 @@
           "url": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg?v=6acce975"
         }
       },
-      "concurrentViewers": 101,
+      "concurrentViewers": 218,
       "startedAt": "2026-10-12T14:09:26Z",
       "regionRestriction": {
         "allowed": [
@@ -74,7 +74,7 @@
           "url": "https://i.ytimg.com/vi/EDbWwVR7i9Q/hqdefault.jpg?v=6b214df3"
         }
       },
-      "concurrentViewers": 3109,
+      "concurrentViewers": 3333,
       "startedAt": "2026-10-12T11:02:06Z",
       "regionRestriction": null
     },
@@ -98,14 +98,38 @@
           "url": "https://i.ytimg.com/vi/3EaWrWqt7dk/hqdefault.jpg?v=6ad0dd19"
         }
       },
-      "concurrentViewers": 437,
+      "concurrentViewers": 432,
       "startedAt": "2026-08-27T12:03:23Z",
       "regionRestriction": null
     },
     {
-      "videoId": "rUIBfI8AZxM",
+      "videoId": "JQ3kajkM538",
+      "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
+      "title": "LIVE: Funeral for chef ‘Jacky’ Liang killed in New York subway attack",
+      "description": "A funeral is held in Brooklyn, New York, for “Jacky” Jie Cai Liang, a Chinese immigrant chef who was brutally beaten at a Brooklyn subway station on November 25 and died from his injuries on December 4.\n\n#jackyliang #jiecailiang #funeral #brooklyn #newyork #immigrant #crime #live #Reuters #News\n\nKe…",
+      "channelTitle": "Reuters",
+      "country": "GB",
+      "language": "en",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/JQ3kajkM538/default.jpg?v=6b25306a"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/JQ3kajkM538/mqdefault.jpg?v=6b25306a"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/JQ3kajkM538/hqdefault.jpg?v=6b25306a"
+        }
+      },
+      "concurrentViewers": 234,
+      "startedAt": "2026-12-18T12:34:51Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "7r0nbR3nnaA",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
-      "title": "LIVE: NBC News NOW",
+      "title": "LIVE: NBC News NOW - Dec. 18",
       "description": "NBC News NOW is live, reporting breaking news and developing stories in real time. We are on the scene, covering the most important stories of the day and taking deep dives on issues you care about.\n\nFor more context and news coverage of the most important stories of our day, click here: https://ww…",
       "channelTitle": "NBC News",
       "country": "US",
@@ -113,45 +137,45 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/rUIBfI8AZxM/default.jpg?v=6b243382"
+          "url": "https://i.ytimg.com/vi/7r0nbR3nnaA/default.jpg?v=6b243456"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/rUIBfI8AZxM/mqdefault.jpg?v=6b243382"
+          "url": "https://i.ytimg.com/vi/7r0nbR3nnaA/mqdefault.jpg?v=6b243456"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/rUIBfI8AZxM/hqdefault.jpg?v=6b243382"
+          "url": "https://i.ytimg.com/vi/7r0nbR3nnaA/hqdefault.jpg?v=6b243456"
         }
       },
-      "concurrentViewers": 567,
-      "startedAt": "2026-12-17T22:58:49Z",
+      "concurrentViewers": 5174,
+      "startedAt": "2026-12-18T11:33:28Z",
       "regionRestriction": null
     },
     {
-      "videoId": "KQhNZQ_Uag8",
+      "videoId": "rXf1YlxrP9s",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "description": "ABC News Live is ABC News’ award-winning 24/7 streaming news channel with live coverage as news breaks, up-to- the-minute reports, powerful interviews and special features produced by world-class storytellers. \n\nLATEST NEWS: https://abcnews.com\nSUBSCRIBE to ABC News on YouTube: https://trib.al/2ijN…",
+      "title": "LIVE: ABC News Live - Friday, December 18",
+      "description": "Subscribe to ABC News on YouTube: https://abcnews.visitlink.me/59aJ1G\n\nABC News is your daily source of breaking national and world news, exclusive interviews and 24/7 live streaming coverage. https://abcnews.com\n\nDownload the ABC News app for the latest headlines and alerts: https://abcnews.com/de…",
       "channelTitle": "ABC News",
       "country": "US",
       "language": "en",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/default.jpg?v=6adc223c"
+          "url": "https://i.ytimg.com/vi/rXf1YlxrP9s/default.jpg?v=6b1e1194"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/mqdefault.jpg?v=6adc223c"
+          "url": "https://i.ytimg.com/vi/rXf1YlxrP9s/mqdefault.jpg?v=6b1e1194"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg?v=6adc223c"
+          "url": "https://i.ytimg.com/vi/rXf1YlxrP9s/hqdefault.jpg?v=6b1e1194"
         }
       },
-      "concurrentViewers": 869,
-      "startedAt": "2026-10-24T03:13:21Z",
+      "concurrentViewers": 2761,
+      "startedAt": "2026-12-18T10:58:42Z",
       "regionRestriction": null
     },
     {
-      "videoId": "-_D2x5vSXNE",
+      "videoId": "RJz_Fy8L36s",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
       "description": "Get today's top stories, breaking news and original reporting on CBS News 24/7.\n\n#news #livenews #breakingnews \n\nCBS News 24/7 is the premier anchored streaming news service from CBS News and Stations that is available free to everyone with access to the internet and is the destination for breaking…",
@@ -161,17 +185,17 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/-_D2x5vSXNE/default.jpg?v=6b2453f1"
+          "url": "https://i.ytimg.com/vi/RJz_Fy8L36s/default.jpg?v=6b2453b0"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/-_D2x5vSXNE/mqdefault.jpg?v=6b2453f1"
+          "url": "https://i.ytimg.com/vi/RJz_Fy8L36s/mqdefault.jpg?v=6b2453b0"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/-_D2x5vSXNE/hqdefault.jpg?v=6b2453f1"
+          "url": "https://i.ytimg.com/vi/RJz_Fy8L36s/hqdefault.jpg?v=6b2453b0"
         }
       },
-      "concurrentViewers": 256,
-      "startedAt": "2026-12-17T23:59:46Z",
+      "concurrentViewers": 1219,
+      "startedAt": "2026-12-18T11:59:34Z",
       "regionRestriction": null
     },
     {
@@ -194,7 +218,7 @@
           "url": "https://i.ytimg.com/vi/f4e2wuqiOU8/hqdefault.jpg?v=6b249752"
         }
       },
-      "concurrentViewers": 237,
+      "concurrentViewers": 424,
       "startedAt": "2026-12-17T11:38:54Z",
       "regionRestriction": null
     },
@@ -218,8 +242,32 @@
           "url": "https://i.ytimg.com/vi/nHHZxkhB8gA/hqdefault.jpg?v=6b1a991d"
         }
       },
-      "concurrentViewers": 235,
+      "concurrentViewers": 1087,
       "startedAt": "2026-12-10T13:04:00Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "9u93L-NuMTY",
+      "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
+      "title": "LIVE: Luigi Mangione sentencing in UnitedHealthcare CEO killing",
+      "description": "Luigi Mangione is set to be sentenced Friday on federal stalking charges in the killing of UnitedHealthcare CEO Brian Thompson.\n\nFederal prosecutors are seeking a life sentence for what they called “a heinous act of violence” and a crime akin to terrorism. Mangione’s lawyers have asked for 25 years…",
+      "channelTitle": "Associated Press",
+      "country": "US",
+      "language": "en",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/9u93L-NuMTY/default.jpg?v=6b24f980"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/9u93L-NuMTY/mqdefault.jpg?v=6b24f980"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/9u93L-NuMTY/hqdefault.jpg?v=6b24f980"
+        }
+      },
+      "concurrentViewers": 745,
+      "startedAt": "2026-12-18T12:00:24Z",
       "regionRestriction": null
     },
     {
@@ -242,7 +290,7 @@
           "url": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg?v=6a2e8319"
         }
       },
-      "concurrentViewers": 3656,
+      "concurrentViewers": 10537,
       "startedAt": "2026-06-14T10:32:22Z",
       "regionRestriction": null
     },
@@ -266,7 +314,7 @@
           "url": "https://i.ytimg.com/vi/9NyxcX3rhQs/hqdefault.jpg?v=693d70bd"
         }
       },
-      "concurrentViewers": 57,
+      "concurrentViewers": 34,
       "startedAt": "2022-11-07T15:56:41Z",
       "regionRestriction": null
     },
@@ -290,7 +338,7 @@
           "url": "https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg?v=640a78c8"
         }
       },
-      "concurrentViewers": 6498,
+      "concurrentViewers": 8284,
       "startedAt": "2023-03-10T00:37:12Z",
       "regionRestriction": {
         "blocked": [
@@ -318,7 +366,7 @@
           "url": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg?v=67ead53f"
         }
       },
-      "concurrentViewers": 391,
+      "concurrentViewers": 435,
       "startedAt": "2025-03-31T17:50:08Z",
       "regionRestriction": null
     },
@@ -342,7 +390,7 @@
           "url": "https://i.ytimg.com/vi/HvZt-nh9sGg/hqdefault.jpg?v=6a15fe65"
         }
       },
-      "concurrentViewers": 1405,
+      "concurrentViewers": 1401,
       "startedAt": "2026-05-27T10:26:21Z",
       "regionRestriction": null
     },
@@ -366,7 +414,7 @@
           "url": "https://i.ytimg.com/vi/a47ckXKZjxI/hqdefault.jpg?v=6a1754ab"
         }
       },
-      "concurrentViewers": 6729,
+      "concurrentViewers": 6905,
       "startedAt": "2026-05-27T20:56:27Z",
       "regionRestriction": null
     },
@@ -390,7 +438,7 @@
           "url": "https://i.ytimg.com/vi/pykpO5kQJ98/hqdefault.jpg?v=63eb92d4"
         }
       },
-      "concurrentViewers": 261,
+      "concurrentViewers": 230,
       "startedAt": "2022-12-12T16:50:08Z",
       "regionRestriction": {
         "blocked": [
@@ -418,7 +466,7 @@
           "url": "https://i.ytimg.com/vi/NiRIbKwAejk/hqdefault.jpg?v=63eb9493"
         }
       },
-      "concurrentViewers": 76,
+      "concurrentViewers": 90,
       "startedAt": "2022-09-19T16:38:52Z",
       "regionRestriction": null
     },
@@ -442,7 +490,7 @@
           "url": "https://i.ytimg.com/vi/inJSphFFhaw/hqdefault.jpg?v=6b07c6f2"
         }
       },
-      "concurrentViewers": 217,
+      "concurrentViewers": 189,
       "startedAt": "2026-11-26T05:54:04Z",
       "regionRestriction": null
     },
@@ -457,16 +505,16 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3c33d"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3c38e"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3c33d"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3c38e"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3c33d"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3c38e"
         }
       },
-      "concurrentViewers": 45,
+      "concurrentViewers": 40,
       "startedAt": "2020-11-18T09:26:34Z",
       "regionRestriction": null
     },
@@ -490,7 +538,7 @@
           "url": "https://i.ytimg.com/vi/7ks62WzDLpc/hqdefault.jpg?v=6b239542"
         }
       },
-      "concurrentViewers": 136,
+      "concurrentViewers": 237,
       "startedAt": "2026-12-17T08:49:39Z",
       "regionRestriction": null
     },
@@ -514,15 +562,15 @@
           "url": "https://i.ytimg.com/vi/yVhdscVCbv4/hqdefault.jpg?v=6b2407f2"
         }
       },
-      "concurrentViewers": 3857,
+      "concurrentViewers": 3138,
       "startedAt": "2026-12-18T05:30:32Z",
       "regionRestriction": null
     },
     {
       "videoId": "sYZtOFzM78M",
       "channelId": "UCYPvAwZP8pZhSMW8qs7cVCw",
-      "title": "India Today Live: Bengal Mine Tragedy | PM Modi News | Rahul Gandhi | BJP vs Cong | Delimitation",
-      "description": "India Today Live: Bengal Mine Tragedy | PM Modi News | Rahul Gandhi | BJP vs Cong | Delimitation\n\nWest Bengal's Asansol coal mine tragedy raises serious questions over workers' safety as rescue operations continue. PM Modi announces assistance for affected families. Meanwhile, Rahul Gandhi, BJP and…",
+      "title": "India Today Live: Japan Earthquake | Mine Tragedy | PM Modi | Rahul Gandhi | Amit Shah-Pawar Meet",
+      "description": "India Today Live: Japan Earthquake | Mine Tragedy | PM Modi | Rahul Gandhi | Amit Shah-Pawar Meet \n\nWest Bengal's Asansol coal mine tragedy raises serious questions over workers' safety as rescue operations continue. PM Modi announces assistance for affected families. Meanwhile, Rahul Gandhi, BJP a…",
       "channelTitle": "India Today",
       "country": "IN",
       "language": "en",
@@ -538,15 +586,15 @@
           "url": "https://i.ytimg.com/vi/sYZtOFzM78M/hqdefault.jpg?v=6a1d8502"
         }
       },
-      "concurrentViewers": 781,
+      "concurrentViewers": 826,
       "startedAt": "2022-12-28T07:43:19Z",
       "regionRestriction": null
     },
     {
       "videoId": "Nq2wYlWFucg",
       "channelId": "UCt4t-jeY85JegMlZ-E5UWtA",
-      "title": "Aaj Tak LIVE TV: PM Modi | Rahul Gandhi | UP Election | Sanjay Nishad | Asansol | Hindi News",
-      "description": "4 देशों के दौरे के बाद दिल्ली लौट रहे प्रधानमंत्री मोदी, ब्रसेल्स से भरी उड़ान, EU नेताओं के साथ वीडियो पोस्ट कर बोले पीएम-ट्रेड डील का उत्साह एजेंडे में सबसे ऊपर था\n\nयूपी सरकार ने निषाद समाज के आरक्षण की मांग को लेकर बनाई कमेटी, मंत्री संजय निषाद ने बयान जारी कर सीएम योगी पर जताया भरोसा, अब आज दोप…",
+      "title": "Aaj Tak LIVE TV: Amit Shah | Sharad Pawar | PM Modi | Rahul Gandhi | UP | Asansol Mines | Hindi News",
+      "description": "ब्रसेल्स से लौटते ही कैबिनेट मंत्री पीयूष गोयल ने देश को बताया- डील की हैट्रिक से पड़ी विकसित और उज्ज्वल भारत की नींव..तीनों एग्रीमेंट से भारत को सबसे ज्यादा फायदा..लाखों रोजगार के अवसर मिलेंगे\n\n4 देशों के दौरे में 3 ऐतिहासिक ट्रेड डील कर स्वदेश लौटे प्रधानमंत्री मोदी, एयरपोर्ट पर लिया बंगाल खदान ह…",
       "channelTitle": "Aaj Tak",
       "country": "IN",
       "language": "hi",
@@ -562,7 +610,7 @@
           "url": "https://i.ytimg.com/vi/Nq2wYlWFucg/hqdefault.jpg?v=69f08c98"
         }
       },
-      "concurrentViewers": 10779,
+      "concurrentViewers": 32327,
       "startedAt": "2022-11-20T19:08:04Z",
       "regionRestriction": null
     },
@@ -586,7 +634,7 @@
           "url": "https://i.ytimg.com/vi/-PWMxjBgr0k/hqdefault.jpg?v=6acf6a08"
         }
       },
-      "concurrentViewers": 1115,
+      "concurrentViewers": 375,
       "startedAt": "2026-10-14T11:40:32Z",
       "regionRestriction": null
     },
@@ -610,7 +658,7 @@
           "url": "https://i.ytimg.com/vi/0i7n3r01L2U/hqdefault.jpg?v=6a7e6d5c"
         }
       },
-      "concurrentViewers": 168,
+      "concurrentViewers": 169,
       "startedAt": "2026-08-14T01:21:12Z",
       "regionRestriction": null
     },
@@ -634,7 +682,7 @@
           "url": "https://i.ytimg.com/vi/vOTiJkg1voo/hqdefault.jpg?v=66d66096"
         }
       },
-      "concurrentViewers": 1625,
+      "concurrentViewers": 788,
       "startedAt": "2022-02-20T00:57:03Z",
       "regionRestriction": null
     },
@@ -658,7 +706,7 @@
           "url": "https://i.ytimg.com/vi/bNyUyrR0PHo/hqdefault.jpg?v=6b00a693"
         }
       },
-      "concurrentViewers": 14558,
+      "concurrentViewers": 25075,
       "startedAt": "2022-11-25T20:04:59Z",
       "regionRestriction": {
         "blocked": [
@@ -686,7 +734,7 @@
           "url": "https://i.ytimg.com/vi/n7eQejkXbnM/hqdefault.jpg?v=69f00ca6"
         }
       },
-      "concurrentViewers": 13081,
+      "concurrentViewers": 15955,
       "startedAt": "2025-01-16T09:55:40Z",
       "regionRestriction": null
     },
@@ -710,7 +758,7 @@
           "url": "https://i.ytimg.com/vi/f6VpkfV7m4Y/hqdefault.jpg?v=6a7c5cd7"
         }
       },
-      "concurrentViewers": 95,
+      "concurrentViewers": 128,
       "startedAt": "2022-11-26T10:31:33Z",
       "regionRestriction": null
     },
@@ -734,7 +782,7 @@
           "url": "https://i.ytimg.com/vi/ppgTP8xQQsM/hqdefault.jpg?v=6a392469"
         }
       },
-      "concurrentViewers": 1072,
+      "concurrentViewers": 2172,
       "startedAt": "2026-06-22T12:03:38Z",
       "regionRestriction": null
     },
@@ -742,7 +790,7 @@
       "videoId": "O1pGmVtj2Y8",
       "channelId": "UCelk6aHijZq-GJBBB9YpReA",
       "title": "| BBC News Arabic Live | البث الحي لبي بي سي نيوز عربي|",
-      "description": "آخر التطورات من بي بي سي نيوز عربي:\n🔴 التحالف الذي تقوده السعودية في اليمن يعلن إسقاط صاروخين باليستيين شرقي المملكة\n🔴 الحوثيون يتهمون السعودية باستهداف سوق في صنعاء وشن غارات على ثماني محافظات يمنية\n🔴 الحكومة اليمنية تحذر من \"التهديد الحوثي\" للملاحة الدولية\n🔴 رئيس الوزراء العراقي يوجه بتحرك ال…",
+      "description": "آخر التطورات من بي بي سي نيوز عربي:\n🔴 التحالف يعلن اعتراض طائرتين مسيرتين كانتا تتجهان نحو الرياض.\n🔴 الأمم المتحدة تحذر من \"كارثة إنسانية\" في تعز\n🔴 انتهاء مهلة الحكومة العراقية لكتائب حزب الله العراقية اليوم مع اكتمال انسحاب مقاتليها من جرف الصخر وتسلم الشرطة للمنطقة\n🔴 مصر توقع مذكرة تفاهم مع م…",
       "channelTitle": "BBC News عربي",
       "country": "GB",
       "language": "ar",
@@ -758,7 +806,7 @@
           "url": "https://i.ytimg.com/vi/O1pGmVtj2Y8/hqdefault.jpg?v=6ae74958"
         }
       },
-      "concurrentViewers": 250,
+      "concurrentViewers": 497,
       "startedAt": "2026-01-08T12:30:32Z",
       "regionRestriction": null
     },
@@ -782,7 +830,7 @@
           "url": "https://i.ytimg.com/vi/93g513Uth98/hqdefault.jpg?v=6a168b65"
         }
       },
-      "concurrentViewers": 873,
+      "concurrentViewers": 1169,
       "startedAt": "2026-05-27T10:26:26Z",
       "regionRestriction": null
     },
@@ -806,7 +854,7 @@
           "url": "https://i.ytimg.com/vi/AGkp2AL8e7o/hqdefault.jpg?v=67ed3ec4"
         }
       },
-      "concurrentViewers": 91,
+      "concurrentViewers": 163,
       "startedAt": "2025-04-02T13:57:36Z",
       "regionRestriction": null
     },
@@ -830,7 +878,7 @@
           "url": "https://i.ytimg.com/vi/b-fcHOnDXDc/hqdefault.jpg?v=6b002e52"
         }
       },
-      "concurrentViewers": 35,
+      "concurrentViewers": 61,
       "startedAt": "2026-11-20T11:28:19Z",
       "regionRestriction": null
     },
@@ -854,7 +902,7 @@
           "url": "https://i.ytimg.com/vi/Qr61waJ6AZg/hqdefault.jpg?v=69f8aafe"
         }
       },
-      "concurrentViewers": 122,
+      "concurrentViewers": 379,
       "startedAt": "2025-10-17T19:12:26Z",
       "regionRestriction": null
     },
@@ -878,7 +926,7 @@
           "url": "https://i.ytimg.com/vi/yZh3xsFqCt8/hqdefault.jpg?v=69f0f7c0"
         }
       },
-      "concurrentViewers": 276,
+      "concurrentViewers": 582,
       "startedAt": "2026-04-28T18:12:42Z",
       "regionRestriction": null
     },
@@ -902,7 +950,7 @@
           "url": "https://i.ytimg.com/vi/zTv0hCakAhg/hqdefault.jpg?v=6a168b14"
         }
       },
-      "concurrentViewers": 224,
+      "concurrentViewers": 787,
       "startedAt": "2026-05-27T10:26:39Z",
       "regionRestriction": null
     },
@@ -926,7 +974,7 @@
           "url": "https://i.ytimg.com/vi/O9mOtdZ-nSk/hqdefault.jpg?v=641883d2"
         }
       },
-      "concurrentViewers": 44,
+      "concurrentViewers": 80,
       "startedAt": "2022-11-17T08:47:07Z",
       "regionRestriction": null
     },
@@ -950,7 +998,7 @@
           "url": "https://i.ytimg.com/vi/b4tE5aKhtlg/hqdefault.jpg?v=69b8528d"
         }
       },
-      "concurrentViewers": 6253,
+      "concurrentViewers": 5953,
       "startedAt": "2026-03-16T19:01:38Z",
       "regionRestriction": null
     },
@@ -974,7 +1022,7 @@
           "url": "https://i.ytimg.com/vi/MYZi0THS3B0/hqdefault.jpg?v=6ae13e0b"
         }
       },
-      "concurrentViewers": 622,
+      "concurrentViewers": 16252,
       "startedAt": "2026-10-27T15:09:51Z",
       "regionRestriction": {
         "blocked": [
@@ -1004,8 +1052,32 @@
           "url": "https://i.ytimg.com/vi/oPy8a-TCjzA/hqdefault.jpg?v=6aeac286"
         }
       },
-      "concurrentViewers": 1208,
+      "concurrentViewers": 3282,
       "startedAt": "2026-07-10T12:43:48Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "ER7I5wWUALI",
+      "channelId": "UCUsm-fannqOY02PNN67C0KA",
+      "title": "Despierta - 18 de diciembre 2026",
+      "description": "Historias a profundidad, reportajes y desglose de las noticias clave en #Despierta con Danielle Dithurbide y Enrique Campos.\n\n- Norma Otilia Hernández Martínez anunció su regreso a la política y su intención de buscar nuevamente la alcaldía de Chilpancingo, Guerrero, ahora bajo las siglas del Parti…",
+      "channelTitle": "NMás",
+      "country": "MX",
+      "language": "es",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ER7I5wWUALI/default.jpg?v=6b251cb9"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/ER7I5wWUALI/mqdefault.jpg?v=6b251cb9"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/ER7I5wWUALI/hqdefault.jpg?v=6b251cb9"
+        }
+      },
+      "concurrentViewers": 8142,
+      "startedAt": "2026-12-18T12:57:13Z",
       "regionRestriction": null
     },
     {
@@ -1028,7 +1100,7 @@
           "url": "https://i.ytimg.com/vi/cb12KmMMDJA/hqdefault.jpg?v=6b15cd61"
         }
       },
-      "concurrentViewers": 17523,
+      "concurrentViewers": 81558,
       "startedAt": "2023-10-01T19:56:54Z",
       "regionRestriction": null
     },
@@ -1052,32 +1124,32 @@
           "url": "https://i.ytimg.com/vi/rZtTUCxpPuI/hqdefault.jpg?v=6af4afa1"
         }
       },
-      "concurrentViewers": 5968,
+      "concurrentViewers": 21162,
       "startedAt": "2026-10-30T06:43:19Z",
       "regionRestriction": null
     },
     {
-      "videoId": "o4hDIxVh9RQ",
+      "videoId": "NWaVI2SQuiI",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: CNN MADRUGADA - 18/12/2026",
-      "description": "Assista AO VIVO à programação da CNN nesta madrugada. #cnnbrasil \n\nInscreva-se no canal da CNN Brasil no YouTube.\n\nACOMPANHE A CNN BRASIL TAMBÉM NAS OUTRAS PLATAFORMAS:\n\nSite: https://www.cnnbrasil.com.br/\nFacebook: https://www.facebook.com/cnnbrasil\nTwitter: https://www.twitter.com/cnnbrasil\nInsta…",
+      "title": "AO VIVO: GOVERNO ANUNCIA SALÁRIO MÍNIMO DE R$ 1.743 | LIVE CNN",
+      "description": "Assista AO VIVO ao LIVE CNN desta sexta-feira, 18 de dezembro de 2026. #CNNBrasil\n\nInscreva-se no canal da CNN Brasil no YouTube. \n\nACOMPANHE A CNN BRASIL TAMBÉM NAS OUTRAS PLATAFORMAS: \n\nSite: https://www.cnnbrasil.com.br/ \nFacebook: https://www.facebook.com/cnnbrasil \nTwitter: https://www.twitter…",
       "channelTitle": "CNN Brasil",
       "country": "BR",
       "language": "pt",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/o4hDIxVh9RQ/default.jpg?v=6b2400c9"
+          "url": "https://i.ytimg.com/vi/NWaVI2SQuiI/default.jpg?v=6b252148"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/o4hDIxVh9RQ/mqdefault.jpg?v=6b2400c9"
+          "url": "https://i.ytimg.com/vi/NWaVI2SQuiI/mqdefault.jpg?v=6b252148"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/o4hDIxVh9RQ/hqdefault.jpg?v=6b2400c9"
+          "url": "https://i.ytimg.com/vi/NWaVI2SQuiI/hqdefault.jpg?v=6b252148"
         }
       },
-      "concurrentViewers": 1243,
-      "startedAt": "2026-12-18T03:07:09Z",
+      "concurrentViewers": 15934,
+      "startedAt": "2026-12-18T11:54:41Z",
       "regionRestriction": null
     },
     {
@@ -1100,7 +1172,7 @@
           "url": "https://i.ytimg.com/vi/zlmF08eHz80/hqdefault.jpg?v=6b23dd81"
         }
       },
-      "concurrentViewers": 1369,
+      "concurrentViewers": 3634,
       "startedAt": "2026-12-18T01:37:07Z",
       "regionRestriction": null
     },
@@ -1124,15 +1196,15 @@
           "url": "https://i.ytimg.com/vi/eTz4XgOQaAE/hqdefault.jpg?v=658ae6ef"
         }
       },
-      "concurrentViewers": 105,
+      "concurrentViewers": 123,
       "startedAt": "2023-12-22T22:38:33Z",
       "regionRestriction": null
     },
     {
       "videoId": "qPcaJ-ikNVQ",
       "channelId": "UCZMsvbAhhRblVGXmEXW8TSA",
-      "title": "AFD-VERBOTSVERFAHREN: Dobrindts neuer brisanter Plan! Weidel schießt zurück! Hammer! | LIVE",
-      "description": "AFD-VERBOTSVERFAHREN: Dobrindts neuer brisanter Plan! Weidel schießt zurück! Hammer! | LIVE\n\nin unabhängiges Expertengremium aus sechs Richtern mit Erfahrung an obersten Gerichten soll nach dem Willen von Bundesinnenminister Alexander Dobrindt künftig die Verfassungstreue einzelner Parteien hierzul…",
+      "title": "AFD-VERBOT: Bundesrat beschließt Verbotsprüfverfahren! Abstimmungs-Schock! Mega-Rumms! | LIVE",
+      "description": "AFD-VERBOT: Bundesrat beschließt Verbotsprüfverfahren! Abstimmungs-Schock! Mega-Rumms! | LIVE\n\nDer Bundesrat hat die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beschlossen. Für einen entsprechenden Entschließungsantrag stimmte eine Mehrheit der insgesamt 16 …",
       "channelTitle": "WELT Nachrichtensender",
       "country": "DE",
       "language": "de",
@@ -1148,8 +1220,32 @@
           "url": "https://i.ytimg.com/vi/qPcaJ-ikNVQ/hqdefault.jpg?v=6b24c193"
         }
       },
-      "concurrentViewers": 3120,
+      "concurrentViewers": 2345,
       "startedAt": "2026-12-18T05:18:18Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "II6HTHlKEZ0",
+      "channelId": "UCwyiPnNlT8UABRmGmU0T9jg",
+      "title": "Neue SPD-Spitze: Statements von Manuela Schwesig und Hubertus Heil | 18.12.26",
+      "description": "SPD-Pressekonferenz mit den designierten neuen Parteivorsitzenden Manuela Schwesig und Hubertus Heil sowie dem amtierenden Parteivorsitzenden Lars Klingbeil, Generalsekretär Tim Klüssendorf und dem Fraktionsvorsitzenden Matthias Miersch.\n__\n\n👉 phoenix abonnieren: https://www.youtube.com/@phoenix?s…",
+      "channelTitle": "phoenix",
+      "country": "DE",
+      "language": "de",
+      "category": "politics",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/II6HTHlKEZ0/default.jpg?v=6b23f810"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/II6HTHlKEZ0/mqdefault.jpg?v=6b23f810"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/II6HTHlKEZ0/hqdefault.jpg?v=6b23f810"
+        }
+      },
+      "concurrentViewers": 132,
+      "startedAt": "2026-12-18T13:33:55Z",
       "regionRestriction": null
     },
     {
@@ -1163,16 +1259,16 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/C15czQgHSrE/default.jpg?v=6b245052"
+          "url": "https://i.ytimg.com/vi/C15czQgHSrE/default.jpg?v=6b250b72"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/C15czQgHSrE/mqdefault.jpg?v=6b245052"
+          "url": "https://i.ytimg.com/vi/C15czQgHSrE/mqdefault.jpg?v=6b250b72"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/C15czQgHSrE/hqdefault.jpg?v=6b245052"
+          "url": "https://i.ytimg.com/vi/C15czQgHSrE/hqdefault.jpg?v=6b250b72"
         }
       },
-      "concurrentViewers": 33,
+      "concurrentViewers": 59,
       "startedAt": "2026-10-08T09:17:34Z",
       "regionRestriction": null
     },
@@ -1196,7 +1292,7 @@
           "url": "https://i.ytimg.com/vi/NG7ZX42nZKc/hqdefault.jpg?v=6b2067e2"
         }
       },
-      "concurrentViewers": 1978,
+      "concurrentViewers": 1311,
       "startedAt": "2025-10-14T03:02:58Z",
       "regionRestriction": null
     },
@@ -1220,7 +1316,7 @@
           "url": "https://i.ytimg.com/vi/wQyRme4Sans/hqdefault.jpg?v=6b0752b7"
         }
       },
-      "concurrentViewers": 5360,
+      "concurrentViewers": 3805,
       "startedAt": "2026-11-25T21:30:56Z",
       "regionRestriction": null
     },
@@ -1244,7 +1340,7 @@
           "url": "https://i.ytimg.com/vi/RNVNlJSUFoE/hqdefault.jpg?v=694fd5fd"
         }
       },
-      "concurrentViewers": 3260,
+      "concurrentViewers": 2701,
       "startedAt": "2024-08-19T09:17:49Z",
       "regionRestriction": null
     },
@@ -1268,15 +1364,15 @@
           "url": "https://i.ytimg.com/vi/6N8_r2uwLEc/hqdefault.jpg?v=68b9591b"
         }
       },
-      "concurrentViewers": 7859,
+      "concurrentViewers": 8149,
       "startedAt": "2025-09-04T09:15:42Z",
       "regionRestriction": null
     },
     {
       "videoId": "nyd-xznCpJc",
       "channelId": "UCRWFSbif-RFENbBrSiez1DA",
-      "title": "ABP NEWS TV LIVE: Nishad Party | Seat Sharing | Rahul Gandhi | Akhilesh Yadav | UP Election |PM Modi",
-      "description": "ABP NEWS TV LIVE: Nishad Party | Seat Sharing | Rahul Gandhi | Akhilesh Yadav | UP Election |PM Modi\n\nसंजय निषाद की मांग पर आरक्षण के लिए यूपी सरकार ने किया कमेटी बनाने का एलान, आज पार्टी की बैठक में संजय निषाद बनाएंगे रणनीति, सीएम योगी से भी होगी मुलाकात\n\nडेडलाइन खत्म होने के बाद आज से यूपी में का…",
+      "title": "ABP NEWS TV LIVE: Seedha Sawal | UP Election 2027 | Sanjay Nishad | Rahul Gandhi | PM Modi | Asansol",
+      "description": "ABP NEWS TV LIVE: Seedha Sawal | UP Election 2027 | Sanjay Nishad | Rahul Gandhi | PM Modi | Asansol\n\nयूपी चुनाव से पहले पीएम मोदी का 22 दिसंबर को वाराणसी दौरा, सीएम कमल योजना की महिला लाभार्थियों को दे सकते हैं 10 हजार की पहली किस्त..\n\nसीटों को लेकर कांग्रेस-एसपी में तनातनी जारी, समाजवादी पार्टी ब…",
       "channelTitle": "ABP NEWS",
       "country": "IN",
       "language": "hi",
@@ -1292,15 +1388,15 @@
           "url": "https://i.ytimg.com/vi/nyd-xznCpJc/hqdefault.jpg?v=6948dcd8"
         }
       },
-      "concurrentViewers": 1257,
+      "concurrentViewers": 7685,
       "startedAt": "2021-12-09T16:28:44Z",
       "regionRestriction": null
     },
     {
       "videoId": "YIkoXVyVOSI",
       "channelId": "UCttspZesZIDEwwpVIgoZtWQ",
-      "title": "India TV LIVE: PM Modi Back to India | Asansol Mine Latest | SC on Sambhal Masjid | UP Election 2027",
-      "description": "India TV LIVE: PM Modi Back to India | Asansol Mine Latest | SC on Sambhal Masjid | UP Election 2027\n\n4 देशों की यात्रा सफलतापूर्वक पूरी कर पीएम मोदी आज लौट रहे हैं दिल्ली... एयरपोर्ट पर पीएम मोदी के स्वागत के लिए होने वाला था भव्य समारोह... आसनसोल कोयला खदान हादसे की वजह से स्वागत समारोह किया गया …",
+      "title": "India TV LIVE: Dharmyudh | Piyush Goyal | Sambhal Masjid | Rahul Gandhi | Asansol Mine Accident",
+      "description": "India TV LIVE: Dharmyudh | Piyush Goyal | Sambhal Masjid | Rahul Gandhi | Asansol Mine Accident \n\nसुप्रीम कोर्ट ने संभल शाही जामा मस्जिद इंतजामिया कमेटी को झटका देते हुए एडवोकेट कमिश्नर नियुक्त करने के निचली अदालत के फैसले पर मुहर लगाई है. सुप्रीम कोर्ट के दो जजों की बेंच ने सिविल कोर्ट के आदेश में…",
       "channelTitle": "IndiaTV",
       "country": "IN",
       "language": "hi",
@@ -1316,7 +1412,7 @@
           "url": "https://i.ytimg.com/vi/YIkoXVyVOSI/hqdefault.jpg?v=6a88f3f9"
         }
       },
-      "concurrentViewers": 3479,
+      "concurrentViewers": 5850,
       "startedAt": "2026-08-22T00:59:10Z",
       "regionRestriction": null
     },
@@ -1340,32 +1436,32 @@
           "url": "https://i.ytimg.com/vi/pjpOi8RkK9k/hqdefault.jpg?v=6b242b5a"
         }
       },
-      "concurrentViewers": 1074,
+      "concurrentViewers": 1591,
       "startedAt": "2026-12-17T23:39:58Z",
       "regionRestriction": null
     },
     {
-      "videoId": "HRUYLOgv78U",
+      "videoId": "kRYoBP-ArdU",
       "channelId": "UCOutOIcn_oho8pyVN3Ng-Pg",
-      "title": "Chhattisgarh Protest Live: तोड़फोड़ के तीसरे दिन Amit Shah की ताबड़तोड़ कार्रवाई |Assembly Violence",
-      "description": "#RaipurProtest #AdivasiSamaj #Chhattisgarh #ChhattisgarhNews #VidhanSabha #AmitShah #CMVishnuDeoSai #VishnuDeoSai #AdivasiProtest #RaipurNews #BreakingNews #PoliticalNews #IndiaNews #TV9Cut ##gaurav.dixit@tv9.com##\n\nChhattisgarh Protest Live: तोड़फोड़ के तीसरे दिन Amit Shah की ताबड़तोड़ कार्रवाई |A…",
+      "title": "Iran-America War Update: अभी-अभी अमेरिकी ड्रोन पर ईरान का हमला! Trump | Mojtaba | Hormuz | IRGC",
+      "description": "#IranAmericaWar #IranWar #USIranWar #DonaldTrump #MojtabaKhamenei #IRGC #IranUpdates #AmericaIranTension #USIranTension #TrumpNews #IranMilitary #MiddleEastCrisis #IranAttack #USMilitary #IsraelIranWar #BreakingNews #WarUpdates #IranNews #TrumpStrategy #Tehran #Washington #HormuzStrait #MilitaryNew…",
       "channelTitle": "TV9 Bharatvarsh",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/HRUYLOgv78U/default.jpg?v=6b24ac8d"
+          "url": "https://i.ytimg.com/vi/kRYoBP-ArdU/default.jpg?v=6b252bf4"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/HRUYLOgv78U/mqdefault.jpg?v=6b24ac8d"
+          "url": "https://i.ytimg.com/vi/kRYoBP-ArdU/mqdefault.jpg?v=6b252bf4"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/HRUYLOgv78U/hqdefault.jpg?v=6b24ac8d"
+          "url": "https://i.ytimg.com/vi/kRYoBP-ArdU/hqdefault.jpg?v=6b252bf4"
         }
       },
-      "concurrentViewers": 622,
-      "startedAt": "2026-12-18T03:45:01Z",
+      "concurrentViewers": 298,
+      "startedAt": "2026-12-18T12:52:39Z",
       "regionRestriction": null
     },
     {
@@ -1388,32 +1484,32 @@
           "url": "https://i.ytimg.com/vi/q7Pl8p5SYxk/hqdefault.jpg?v=6b2254e5"
         }
       },
-      "concurrentViewers": 4246,
+      "concurrentViewers": 3318,
       "startedAt": "2026-12-18T05:26:13Z",
       "regionRestriction": null
     },
     {
-      "videoId": "2COdWGMwtEo",
+      "videoId": "px0TBUpj-z0",
       "channelId": "UCIvaYmXn910QMdemBG3v1pQ",
-      "title": "CM Kamal Yojana Big News LIVE: 'CM कमल' योजना के लिए यूपी में मुस्लिम महिलाओं की भारी भीड़! |CM Yogi",
-      "description": "CM Kamal Yojana Big News LIVE: 'CM कमल' योजना के लिए यूपी में मुस्लिम महिलाओं की भारी भीड़! |CM Yogi\n\n\n #breakingnews \n#CMKamalYojana #CMKarmasheelAtmanirbharMahilaLabhYojana #YogiAdityanath #UPNews #MuslimWomen #MahilaYojana #Lucknow #JanSevaKendra #UPBreakingNews #zeenews \n\n\nzee news,hindi news,b…",
+      "title": "Today Big Breaking News LIVE:आज की 100 बड़ी खबरें LIVE | India Trade Deal| PM Modi| UP Election 2027",
+      "description": "Today Big Breaking News LIVE:आज की 100 बड़ी खबरें LIVE | India Trade Deal| PM Modi| UP Election 2027 \n\n#zeenewslive #indiatradedeal #indiaustradedeal #pmmodi #narendramodi #upelection2027 #cmyogi #yogiadityanath #sanjaynishad #nishadreservation #rahulgandhi #akhileshyadav #uppolitics #gururandhawa …",
       "channelTitle": "Zee News",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/2COdWGMwtEo/default.jpg?v=6b24c289"
+          "url": "https://i.ytimg.com/vi/px0TBUpj-z0/default.jpg?v=6b24cc08"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/2COdWGMwtEo/mqdefault.jpg?v=6b24c289"
+          "url": "https://i.ytimg.com/vi/px0TBUpj-z0/mqdefault.jpg?v=6b24cc08"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/2COdWGMwtEo/hqdefault.jpg?v=6b24c289"
+          "url": "https://i.ytimg.com/vi/px0TBUpj-z0/hqdefault.jpg?v=6b24cc08"
         }
       },
-      "concurrentViewers": 240,
-      "startedAt": "2026-12-18T05:21:21Z",
+      "concurrentViewers": 786,
+      "startedAt": "2026-12-18T06:01:47Z",
       "regionRestriction": null
     },
     {
@@ -1436,7 +1532,7 @@
           "url": "https://i.ytimg.com/vi/qD6GkaU2lD0/hqdefault.jpg?v=69e1e755"
         }
       },
-      "concurrentViewers": 379,
+      "concurrentViewers": 610,
       "startedAt": "2026-04-17T07:55:31Z",
       "regionRestriction": null
     },
@@ -1460,7 +1556,7 @@
           "url": "https://i.ytimg.com/vi/t3fvgmDDmdc/hqdefault.jpg?v=6a529394"
         }
       },
-      "concurrentViewers": 751,
+      "concurrentViewers": 9994,
       "startedAt": "2026-06-23T19:31:16Z",
       "regionRestriction": {
         "blocked": [
@@ -1488,7 +1584,7 @@
           "url": "https://i.ytimg.com/vi/aiod9yHW7kU/hqdefault.jpg?v=6b086ef3"
         }
       },
-      "concurrentViewers": 1021,
+      "concurrentViewers": 1121,
       "startedAt": "2026-11-26T11:27:28Z",
       "regionRestriction": {
         "blocked": [
@@ -1516,7 +1612,7 @@
           "url": "https://i.ytimg.com/vi/jtK7ZV9Zwz8/hqdefault.jpg?v=6b20c178"
         }
       },
-      "concurrentViewers": 764,
+      "concurrentViewers": 1782,
       "startedAt": "2026-12-15T04:29:01Z",
       "regionRestriction": {
         "blocked": [
@@ -1544,7 +1640,7 @@
           "url": "https://i.ytimg.com/vi/DOOrIxw5xOw/hqdefault.jpg?v=6a0e972c"
         }
       },
-      "concurrentViewers": 4855,
+      "concurrentViewers": 5899,
       "startedAt": "2024-02-06T12:37:34Z",
       "regionRestriction": null
     },
@@ -1568,7 +1664,7 @@
           "url": "https://i.ytimg.com/vi/tiIOHgDI3Ow/hqdefault.jpg?v=6ae6ebab"
         }
       },
-      "concurrentViewers": 1206,
+      "concurrentViewers": 2436,
       "startedAt": "2026-11-01T07:38:57Z",
       "regionRestriction": null
     },
@@ -1592,56 +1688,56 @@
           "url": "https://i.ytimg.com/vi/dzolfwJqS-E/hqdefault.jpg?v=6b1b69fc"
         }
       },
-      "concurrentViewers": 4168,
+      "concurrentViewers": 7370,
       "startedAt": "2026-12-11T03:23:18Z",
       "regionRestriction": null
     },
     {
-      "videoId": "ID9rn2FJ0Jw",
+      "videoId": "-m0HBFnL_kc",
       "channelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-      "title": "【ライブ】日銀・植田総裁 会見 金融政策決定会合｜チャットで生解説 為替情報も【LIVE】(2026年12月18日) ANN/テレ朝",
-      "description": "15:30から日本銀行・植田和男総裁の会見をライブで配信します。\nチャット欄で記者による解説も行います。\n\n【外山薫　プロフィール】\n経済部で日銀や財務省など担当経てニューヨーク特派員も。ABEMAニュース週刊BUZZ動画プロデューサー。特技は柿の種の踊り食いとラピュタのセリフ暗記。\n\n【速報・最新ニュース】24時間ライブ配信中⇒https://youtube.com/live/coYw-eVU0Ks\n\n【最新記事】テレ朝NEWSはこちら⇒https://news.tv-asahi.co.jp/\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\n ■テレ朝NEWS公…",
+      "title": "【高市政権】新たな安保3文書を閣議決定 非核三原則「政策上の方針堅持」例外明記は見送り/など【ニュースまとめ】(2026年12月17日～18日) ANN/テレ朝 LIVE",
+      "description": "政府は外交・安全保障や防衛力整備の基本方針となる新たな安全保障関連3文書を閣議決定しました。\n関連するニュースをお伝えします。\n\n【高市政権まとめ】\nhttps://news.tv-asahi.co.jp/feature/timeline/66.html\n-----------------------------------------------------------------------------------\n\n■テレ朝NEWS24 日本のニュースを24時間配信\nhttps://youtube.com/live/coYw-eVU0Ks\n\n■テレ朝NEWS公式HP\nhttps://n…",
       "channelTitle": "ANNnewsCH",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/ID9rn2FJ0Jw/default.jpg?v=6b22428a"
+          "url": "https://i.ytimg.com/vi/-m0HBFnL_kc/default.jpg?v=6b250756"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/ID9rn2FJ0Jw/mqdefault.jpg?v=6b22428a"
+          "url": "https://i.ytimg.com/vi/-m0HBFnL_kc/mqdefault.jpg?v=6b250756"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/ID9rn2FJ0Jw/hqdefault.jpg?v=6b22428a"
+          "url": "https://i.ytimg.com/vi/-m0HBFnL_kc/hqdefault.jpg?v=6b250756"
         }
       },
-      "concurrentViewers": 5685,
-      "startedAt": "2026-12-18T05:15:25Z",
+      "concurrentViewers": 20,
+      "startedAt": "2026-12-18T10:25:11Z",
       "regionRestriction": null
     },
     {
-      "videoId": "1lvLYeQwJRk",
+      "videoId": "a1SG-kNyxNk",
       "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-      "title": "【リプレイ】内倉統合幕僚長が会見 “私的な訓練”で隊員死亡 現役自衛官を含む5人逮捕（2026年12月18日 LIVE配信）｜TBS NEWS DIG",
-      "description": "長野県の山中で“私的訓練”に参加した陸上自衛隊員が死亡し、訓練を企画した陸上自衛隊OBと現役の自衛官ら合わせて5人が、12月17日傷害の疑いで逮捕されました。\n\n内倉統合幕僚長の会見をライブ配信します。\n\n▼TBS NEWS DIG 公式サイト\nhttps://newsdig.tbs.co.jp/\n\n▼チャンネル登録【最新ニュース見つけやすく】\nhttp://www.youtube.com/channel/UC6AG81pAkf6Lbi_1VC5NmPA?sub_confirmation=1\n\n▼NEWS DIG最新ニュース【大事な情報を身近に】\nhttps://www.google.com…",
+      "title": "【緊急地震速報・緊急ライブ】北海道・別海町で最大震度5強の強い地震 津波の心配なし｜TBS NEWS DIG",
+      "description": "18日午後9時55分ごろ、北海道で最大震度5強を観測する強い地震がありました。この地震による津波の心配はありません。\n\n震源は北海道東方沖、深さは40キロ、地震の規模示すマグニチュードは7.2と推定されます。\n\n震度5強　別海町\n震度5弱　根室市　清里町　浜中町　中標津町　標津町\n\n今後の情報に注意してください。\n\n\n\n▼TBS NEWS DIG 公式サイト　https://newsdig.tbs.co.jp/\n\n▼チャンネル登録【最新ニュース見つけやすく】\nhttp://www.youtube.com/channel/UC6AG81pAkf6Lbi_1VC5NmPA?sub_confirm…",
       "channelTitle": "TBS NEWS DIG Powered by JNN",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/1lvLYeQwJRk/default.jpg?v=6b24bf3b"
+          "url": "https://i.ytimg.com/vi/a1SG-kNyxNk/default.jpg?v=6b253258"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/1lvLYeQwJRk/mqdefault.jpg?v=6b24bf3b"
+          "url": "https://i.ytimg.com/vi/a1SG-kNyxNk/mqdefault.jpg?v=6b253258"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/1lvLYeQwJRk/hqdefault.jpg?v=6b24bf3b"
+          "url": "https://i.ytimg.com/vi/a1SG-kNyxNk/hqdefault.jpg?v=6b253258"
         }
       },
-      "concurrentViewers": 1950,
-      "startedAt": "2026-12-18T04:50:16Z",
+      "concurrentViewers": 3534,
+      "startedAt": "2026-12-18T12:55:57Z",
       "regionRestriction": null
     },
     {
@@ -1664,32 +1760,32 @@
           "url": "https://i.ytimg.com/vi/dfVK7ld38Ys/hqdefault.jpg?v=69143e19"
         }
       },
-      "concurrentViewers": 175,
+      "concurrentViewers": 156,
       "startedAt": "2025-11-12T07:59:17Z",
       "regionRestriction": null
     },
     {
-      "videoId": "ANRGAF2joxo",
+      "videoId": "8aum46Ii3ts",
       "channelId": "UCuTAXTexrhetbOe3zgskJBQ",
-      "title": "【ライブ】日銀・植田総裁会見　1.5％程度に利上げ決定　約31年ぶりの高水準 ──経済ニュースライブ［2026年12月18日午後］（日テレNEWS LIVE）",
-      "description": "日銀政策決定会合後に行われる日銀・植田総裁による記者会見の模様をライブ配信します。\n\n\n◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひダウンロードをよろしくお願いします。\n\n◇メンバーシップ「日テレNEWSクラブ」始まりました\n月額290円で所属歴に応じ色が変化しステータスアップしていくバッジ特典や、ライブ配信のチャットで使えるスタンプなどの基本機能が特典となります。 \nhttps://www.you…",
+      "title": "【夜ニュースライブ】最新ニュースと生活情報（12月18日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
+      "description": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひダウンロードをよろしくお願いします。\n\n【ラインアップ】\n・“私的訓練”死亡事件めぐり…3回の報告、全て「秘書官を通じメールで」　小泉防衛相へ追及続く\n・【解説】小泉防衛相への報告は「メールで」　対応に問題は？　特別防衛監察に「私の責任も含めて明らかに」　“私的訓練”陸自隊員死亡\n・【警戒】“爆弾低気圧”北日本で大荒れ　屋根はがれ、倒木も…被害相次ぐ　関東…",
       "channelTitle": "日テレNEWS",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/ANRGAF2joxo/default.jpg?v=6b24b222"
+          "url": "https://i.ytimg.com/vi/8aum46Ii3ts/default.jpg?v=6b24f4de"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/ANRGAF2joxo/mqdefault.jpg?v=6b24b222"
+          "url": "https://i.ytimg.com/vi/8aum46Ii3ts/mqdefault.jpg?v=6b24f4de"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/ANRGAF2joxo/hqdefault.jpg?v=6b24b222"
+          "url": "https://i.ytimg.com/vi/8aum46Ii3ts/hqdefault.jpg?v=6b24f4de"
         }
       },
-      "concurrentViewers": 1441,
-      "startedAt": "2026-12-18T06:01:12Z",
+      "concurrentViewers": 1569,
+      "startedAt": "2026-12-18T09:02:01Z",
       "regionRestriction": null
     },
     {
@@ -1712,7 +1808,7 @@
           "url": "https://i.ytimg.com/vi/aZyD6EPl6KU/hqdefault.jpg?v=6ac446b4"
         }
       },
-      "concurrentViewers": 5255,
+      "concurrentViewers": 3693,
       "startedAt": "2026-03-20T06:42:09Z",
       "regionRestriction": null
     },
@@ -1736,14 +1832,14 @@
           "url": "https://i.ytimg.com/vi/xOY2wp5H3Oo/hqdefault.jpg?v=6b24b550"
         }
       },
-      "concurrentViewers": 38,
+      "concurrentViewers": 13,
       "startedAt": "2026-12-18T04:15:30Z",
       "regionRestriction": null
     },
     {
-      "videoId": "YIViIRZ5OYc",
+      "videoId": "Lr2zbUdwvus",
       "channelId": "UCkinYTS9IHqOEwR1Sze2JTw",
-      "title": "[🔴이슈] \"사흘 치 비상용품·현금 준비\" 공격 대비하는 캐나다 /\"60일 안에 식량·물·전기 끊길 수도\"…MS 사장의 섬뜩 경고 '대재앙' 시나리오 / SBS 실시간 라이브",
+      "title": "[🔴이슈] 자정 넘겨 새벽까지 학생총회 '탄핵 규탄'..\"민주주의 전제는 사법부 독립\" / SBS 실시간 라이브",
       "description": "#SBS뉴스 #8뉴스 #실시간 으로 만나 보세요\n라이브 뉴스 채널 SBS 모바일24\n\nCopyright Ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지",
       "channelTitle": "SBS 뉴스",
       "country": "KR",
@@ -1751,17 +1847,17 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/YIViIRZ5OYc/default.jpg?v=6b2469d5"
+          "url": "https://i.ytimg.com/vi/Lr2zbUdwvus/default.jpg?v=6b24f85c"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/YIViIRZ5OYc/mqdefault.jpg?v=6b2469d5"
+          "url": "https://i.ytimg.com/vi/Lr2zbUdwvus/mqdefault.jpg?v=6b24f85c"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/YIViIRZ5OYc/hqdefault.jpg?v=6b2469d5"
+          "url": "https://i.ytimg.com/vi/Lr2zbUdwvus/hqdefault.jpg?v=6b24f85c"
         }
       },
-      "concurrentViewers": 51,
-      "startedAt": "2026-12-17T23:02:47Z",
+      "concurrentViewers": 103,
+      "startedAt": "2026-12-18T12:00:52Z",
       "regionRestriction": null
     },
     {
@@ -1784,7 +1880,7 @@
           "url": "https://i.ytimg.com/vi/ylYJSBUgaMA/hqdefault.jpg?v=662a2e10"
         }
       },
-      "concurrentViewers": 2075,
+      "concurrentViewers": 3793,
       "startedAt": "2022-09-13T04:42:38Z",
       "regionRestriction": null
     },
@@ -1808,32 +1904,56 @@
           "url": "https://i.ytimg.com/vi/KQp-e_XQnDE/hqdefault.jpg?v=69c6a8cc"
         }
       },
-      "concurrentViewers": 88,
+      "concurrentViewers": 184,
       "startedAt": "2024-12-18T17:37:01Z",
       "regionRestriction": null
     },
     {
-      "videoId": "XWH5Tr09CNM",
+      "videoId": "5sbfgaA4T8I",
       "channelId": "UCmRbHAgG2k2vDUvb3xsEunQ",
-      "title": "Stock Market LIVE Updates: Nifty & Sensex Live | Dec 18  Share Market | Business News Live",
-      "description": "Stock Market LIVE Updates: Nifty & Sensex Live | Nvidia | Dec 18th | Share Market LIVE\n\nU.S. markets closed higher on Thursday, with the Dow Jones Industrial Average rising 2.21%. The Nasdaq Composite gained 4.14%, while the S&P 500 advanced 3.19%, extending the recovery in technology and AI-linked…",
+      "title": "LIVE | Tracking Latest Stock Market Headlines & Top Developments | India Business Hour",
+      "description": "Live On #IndiaBusinessHour\n\n* #PSU #Banks set for 49% FDI cap; New legislation coming soon\n\n* ₹56,000 cr selling spree; PEs cash in on new-age firms\n\n* #Atomberg swings it; #OYO ekes a listing premium\n\n* #Adani #Gangwal #airline venture? #Indigo slides, BSE sends query\n\n* No preset policy path: #RB…",
       "channelTitle": "CNBC-TV18",
       "country": "IN",
       "language": "en",
       "category": "business",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/XWH5Tr09CNM/default.jpg?v=6b24b0a8"
+          "url": "https://i.ytimg.com/vi/5sbfgaA4T8I/default.jpg?v=6b2534b1"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/XWH5Tr09CNM/mqdefault.jpg?v=6b24b0a8"
+          "url": "https://i.ytimg.com/vi/5sbfgaA4T8I/mqdefault.jpg?v=6b2534b1"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/XWH5Tr09CNM/hqdefault.jpg?v=6b24b0a8"
+          "url": "https://i.ytimg.com/vi/5sbfgaA4T8I/hqdefault.jpg?v=6b2534b1"
         }
       },
-      "concurrentViewers": 376,
-      "startedAt": "2026-12-18T04:04:31Z",
+      "concurrentViewers": 42,
+      "startedAt": "2026-12-18T13:32:24Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "4glK1Xwpt0E",
+      "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
+      "title": "LIVE: Luigi Mangione Faces Sentencing In New York",
+      "description": "A sentencing hearing is held for Luigi Mangione in New York.\n\nStay Connected\nTikTok: https://www.tiktok.com/@forbesbreakingnews\nX: https://x.com/ForbesTVNews\nMore From Forbes: http://forbes.com",
+      "channelTitle": "Forbes Breaking News",
+      "country": "US",
+      "language": "en",
+      "category": "politics",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/4glK1Xwpt0E/default.jpg?v=6b25352d"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/4glK1Xwpt0E/mqdefault.jpg?v=6b25352d"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/4glK1Xwpt0E/hqdefault.jpg?v=6b25352d"
+        }
+      },
+      "concurrentViewers": 295,
+      "startedAt": "2026-12-18T13:32:43Z",
       "regionRestriction": null
     },
     {
@@ -1856,7 +1976,7 @@
           "url": "https://i.ytimg.com/vi/1NnJYU17ulc/hqdefault.jpg?v=6b16c44d"
         }
       },
-      "concurrentViewers": 87,
+      "concurrentViewers": 126,
       "startedAt": "2026-12-07T14:40:44Z",
       "regionRestriction": null
     },
@@ -1880,7 +2000,7 @@
           "url": "https://i.ytimg.com/vi/mhJRzQsLZGg/hqdefault.jpg?v=670be011"
         }
       },
-      "concurrentViewers": 1606,
+      "concurrentViewers": 1955,
       "startedAt": "2021-07-12T17:57:08Z",
       "regionRestriction": null
     },
@@ -1904,7 +2024,7 @@
           "url": "https://i.ytimg.com/vi/fO9e9jnhYK8/hqdefault.jpg?v=6b0da572"
         }
       },
-      "concurrentViewers": 311,
+      "concurrentViewers": 347,
       "startedAt": "2025-01-24T17:00:18Z",
       "regionRestriction": null
     },
@@ -1928,14 +2048,14 @@
           "url": "https://i.ytimg.com/vi/wt6SIE7BXS8/hqdefault.jpg?v=68ac21dc"
         }
       },
-      "concurrentViewers": 212,
+      "concurrentViewers": 561,
       "startedAt": "2024-07-03T21:26:30Z",
       "regionRestriction": null
     },
     {
-      "videoId": "f5DhMkyIiaw",
+      "videoId": "1nezELq-o80",
       "channelId": "UCNsidkYpIAQ4QaufptQBPHQ",
-      "title": "【ライブ】最新天気ニュース・地震情報 2026年12月18日(金)／関東久しぶりの晴天　夜は北海道吹雪で視界不良のおそれ〈ウェザーニュースLiVEアフタヌーン・小林李衣奈／宇野沢達也〉",
+      "title": "【ライブ】北海道東方沖でM7.2の地震 別海町で震度5強 最新天気ニュース・地震情報 2026年12月18日(金)20:00〜 ／〈ウェザーニュースLiVEムーン・山岸愛梨／宇野沢達也〉",
       "description": "【今日の天気／明日の天気／週間天気に関する最新情報】\n日々の天気予報や最新気象ニュースをウェザーニュースキャスターと気象予報士がわかりやすく解説。アプリユーザーから共有される天気報告や写真・動画、ライブカメラ映像を用いて、今の天気をリアルタイムにお伝えします。\n\nまた、緊急地震速報が発表された際は地震速報に切り替え、どこよりも早く速報で地震情報・津波情報をお伝えします。\n\n緊急地震速報とは: \nhttps://weathernews.jp/ip/help5/menu_quake_what_eew.html\n緊急地震速報ガイドライン: \nhttps://weathernews.jp/ip/he…",
       "channelTitle": "ウェザーニュース",
       "country": "JP",
@@ -1943,41 +2063,41 @@
       "category": "weather",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/f5DhMkyIiaw/default.jpg?v=6b233cc6"
+          "url": "https://i.ytimg.com/vi/1nezELq-o80/default.jpg?v=6b25300c"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/f5DhMkyIiaw/mqdefault.jpg?v=6b233cc6"
+          "url": "https://i.ytimg.com/vi/1nezELq-o80/mqdefault.jpg?v=6b25300c"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/f5DhMkyIiaw/hqdefault.jpg?v=6b233cc6"
+          "url": "https://i.ytimg.com/vi/1nezELq-o80/hqdefault.jpg?v=6b25300c"
         }
       },
-      "concurrentViewers": 4121,
-      "startedAt": "2026-12-18T04:39:32Z",
+      "concurrentViewers": 15821,
+      "startedAt": "2026-12-18T10:51:58Z",
       "regionRestriction": null
     },
     {
-      "videoId": "qs8o-MzoJYE",
+      "videoId": "KuLH_KFbFi4",
       "channelId": "UCWw6scNyopJ0yjMu1SyOEyw",
-      "title": "talkSPORT Breakfast with Alan Brazil & Ray Parlour | 18-Dec-26",
-      "description": "Join us as we bring you a breakfast buffet of sport.\n\nSubscribe: https://youtube.com/c/talkSPORT?sub_confirmation=1\n\nEnjoyed this YouTube video? 😍\n🖥️ talkSPORT's Website: https://talksport.com/\n📲 talkSPORT's X/Twitter: https://x.com/talkSPORT\n📷 talkSPORT's Instagram: https://www.instagram.com/t…",
+      "title": "talkSPORT Live: Hawksbee & Jacobs | 18-Dec-26",
+      "description": "A serving of sports news, guests and a sideways look at the big stories of the day, with Paul Hawksbee and Andy Jacobs.\n\nSubscribe: https://youtube.com/c/talkSPORT?sub_confirmation=1\n\nEnjoyed this YouTube video? 😍\n🖥️ talkSPORT's Website: https://talksport.com/\n📲 talkSPORT's X/Twitter: https://x.…",
       "channelTitle": "talkSPORT",
       "country": "GB",
       "language": "en",
       "category": "sports",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/qs8o-MzoJYE/default.jpg?v=6b24cc27"
+          "url": "https://i.ytimg.com/vi/KuLH_KFbFi4/default.jpg?v=6b252e9a"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/qs8o-MzoJYE/mqdefault.jpg?v=6b24cc27"
+          "url": "https://i.ytimg.com/vi/KuLH_KFbFi4/mqdefault.jpg?v=6b252e9a"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/qs8o-MzoJYE/hqdefault.jpg?v=6b24cc27"
+          "url": "https://i.ytimg.com/vi/KuLH_KFbFi4/hqdefault.jpg?v=6b252e9a"
         }
       },
-      "concurrentViewers": 957,
-      "startedAt": "2026-12-18T06:01:22Z",
+      "concurrentViewers": 317,
+      "startedAt": "2026-12-18T13:01:22Z",
       "regionRestriction": null
     }
   ]
