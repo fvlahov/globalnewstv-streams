@@ -1,16 +1,17 @@
 // Builds docs/news.json from the RSS/Atom/RDF feeds in feeds.json. No dependencies: feeds are parsed
 // with a small tolerant extractor, which is enough for news feeds and never throws on bad markup.
 //
-// Only the headline, a short plain-text summary, the image URL and the link are kept. The app shows
-// those and always opens the original article on the publisher's site.
+// Only the headline, a short plain-text summary and the link are kept. The app shows those and always
+// opens the original article on the publisher's site. Images are left out on purpose: the sources'
+// open licences usually don't cover their photos. `imageUrl` stays in the output as null for the app.
 
 import { createHash } from 'node:crypto';
 
 export const NEWS_DEFAULTS = {
   maxPerFeed: 20,
-  // Older articles are dropped (feeds like Index.hr list days of items).
+  // Older articles are dropped. A feed that posts rarely can set its own `maxAgeHours`.
   maxAgeHours: 48,
-  // A feed that fails keeps its previous articles for this long.
+  // A feed that fails keeps its previous articles for this long (or for its own `maxAgeHours`).
   keepOnFailureHours: 24,
   summaryLength: 280,
   timeoutMs: 15_000,
@@ -30,6 +31,8 @@ export function validateFeeds(feeds) {
       if (!f[key]) throw new Error(`Feed ${f.id} is missing "${key}"`);
     }
     if (!/^https:\/\//.test(f.url)) throw new Error(`Feed ${f.id} must use https`);
+    if (f.maxAgeHours !== undefined && !(f.maxAgeHours > 0)) throw new Error(`Feed ${f.id} has an invalid maxAgeHours`);
+    if (f.exclude !== undefined) new RegExp(f.exclude, 'iu'); // throws on a bad pattern
   }
   return feeds;
 }
@@ -127,43 +130,15 @@ function itemLink(item) {
   return isHttpUrl(guid) ? guid : null;
 }
 
-function itemImage(item) {
-  const candidates = [];
-  for (const t of [...tags(item, 'media:content'), ...tags(item, 'media:thumbnail')]) {
-    const url = attr(t, 'url');
-    const type = attr(t, 'type') ?? '';
-    const medium = attr(t, 'medium') ?? '';
-    const looksLikeImage =
-      medium === 'image' || type.startsWith('image/') || t.startsWith('<media:thumbnail') ||
-      /\.(jpe?g|png|webp|gif)(\?|$)/i.test(url ?? '');
-    if (url && looksLikeImage) candidates.push({ url, width: Number(attr(t, 'width')) || 0 });
-  }
-  for (const t of tags(item, 'enclosure')) {
-    const url = attr(t, 'url');
-    if (url && (attr(t, 'type') ?? '').startsWith('image/')) candidates.push({ url, width: 0 });
-  }
-  const itunes = tags(item, 'itunes:image').map((t) => attr(t, 'href')).find(Boolean);
-  if (itunes) candidates.push({ url: itunes, width: 0 });
-
-  // Prefer the largest declared size, but nothing absurdly large for a list card.
-  candidates.sort((a, b) => score(b.width) - score(a.width));
-  let url = candidates.map((c) => c.url).find(isHttpUrl);
-
-  if (!url) {
-    // Fall back to the first <img> inside the description/content.
-    const html = [text(item, ['content:encoded']), text(item, ['description', 'summary', 'content'])].join(' ');
-    const img = html.match(/<img\b[^>]*>/i);
-    if (img) url = attr(img[0], 'src');
-  }
-  if (!isHttpUrl(url)) return null;
-  // iOS blocks plain http (App Transport Security); most CDNs serve the same path over https.
-  return upgradeImageSize(url.replace(/^http:\/\//i, 'https://'));
+/**
+ * Everyone to credit. Global Voices lists the writer and any translators in a footer; its dc:creator
+ * is only the translator on translated posts.
+ */
+function itemCredit(item) {
+  const names = [...stripCdata(item).matchAll(/<a\b[^>]*class=['"]user-link['"][^>]*>([\s\S]*?)<\/a>/gi)].map((m) => toPlainText(m[1]));
+  const credited = [...new Set(names.filter(Boolean))];
+  return credited.length ? credited.join(', ') : toPlainText(text(item, ['dc:creator', 'author']) ?? '');
 }
-
-// BBC feeds point at 240 px thumbnails; the same image exists at 800 px.
-const upgradeImageSize = (url) => url.replace(/^(https:\/\/ichef\.bbci\.co\.uk\/(?:ace\/)?(?:ws|standard)\/)(\d+)\//, (m, prefix, w) => (Number(w) < 800 ? `${prefix}800/` : m));
-
-const score = (width) => (width === 0 ? 1 : width > 1600 ? 2 : width + 10);
 
 function itemDate(item) {
   const raw = text(item, ['pubDate', 'published', 'dc:date', 'updated', 'a10:updated']);
@@ -191,7 +166,8 @@ export const articleId = (url) => createHash('sha1').update(canonicalUrl(url)).d
 export function parseFeed(xml, feed, { now = new Date(), ...options } = {}) {
   const o = { ...NEWS_DEFAULTS, ...options };
   const items = xml.match(/<(item|entry)\b[^>]*>[\s\S]*?<\/\1>/gi) ?? [];
-  const minTime = now.getTime() - o.maxAgeHours * 3_600_000;
+  const minTime = now.getTime() - (feed.maxAgeHours ?? o.maxAgeHours) * 3_600_000;
+  const exclude = feed.exclude ? new RegExp(feed.exclude, 'iu') : null;
   const maxTime = now.getTime() + 3_600_000; // tolerate small clock skew, drop far-future dates
 
   const articles = [];
@@ -199,14 +175,23 @@ export function parseFeed(xml, feed, { now = new Date(), ...options } = {}) {
     const title = toPlainText(text(item, ['title']) ?? '');
     const link = itemLink(item);
     if (!title || !isHttpUrl(link)) continue;
+    // Matches the whole item, so notes in the full text count (e.g. "republished under an agreement").
+    if (exclude?.test(toPlainText(stripCdata(item)))) continue;
     const publishedAt = itemDate(item);
     if (publishedAt) {
       const t = Date.parse(publishedAt);
       if (t < minTime || t > maxTime) continue;
     }
     const summaryHtml = text(item, ['description', 'summary', 'content:encoded', 'content']) ?? '';
-    let summary = truncateAtWord(toPlainText(summaryHtml), o.summaryLength);
+    let summary = toPlainText(summaryHtml);
     if (summary === title) summary = '';
+    if (feed.creditAuthor) {
+      // The licence requires naming the author. First, because the app only shows two lines.
+      const author = itemCredit(item);
+      if (!author) continue;
+      summary = summary ? `${author} – ${summary}` : author;
+    }
+    summary = truncateAtWord(summary, o.summaryLength);
     const url = canonicalUrl(link);
     articles.push({
       id: articleId(url),
@@ -215,7 +200,7 @@ export function parseFeed(xml, feed, { now = new Date(), ...options } = {}) {
       title,
       summary: summary || null,
       url,
-      imageUrl: itemImage(item),
+      imageUrl: null,
       publishedAt,
       language: feed.language,
       country: feed.country,
@@ -290,7 +275,7 @@ export async function buildNews({ feeds, previous = [], fetchImpl = fetch, now =
     } catch (e) {
       report.failed.push(feed.id);
       log(`warn: ${feed.id} failed: ${e.message}`);
-      const keepAfter = now.getTime() - o.keepOnFailureHours * 3_600_000;
+      const keepAfter = now.getTime() - (feed.maxAgeHours ?? o.keepOnFailureHours) * 3_600_000;
       return previous
         .filter((a) => a.feedId === feed.id)
         .filter((a) => !a.publishedAt || Date.parse(a.publishedAt) >= keepAfter)

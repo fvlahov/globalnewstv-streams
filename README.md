@@ -108,11 +108,20 @@ npm run news           # writes docs/news.json
 | `url` | The feed (https only). RSS 2.0, Atom and RDF all work. |
 | `country`, `language`, `category` | Same meaning as in `channels.json`; the app filters articles with the same chips. |
 | `channelId` | Optional, the YouTube channel of the same publisher, so the app can show its headlines while that stream plays. |
+| `maxAgeHours` | Optional, how old this feed's articles may be (default 48). Also how long they are kept when the feed fails. |
+| `creditAuthor` | Optional, `true` puts the author's name at the start of the summary, for licences that require it. Items without an author are skipped. |
+| `exclude` | Optional, a case-insensitive regular expression. Items matching it anywhere (full text included) are skipped. |
 
-Each run keeps the newest 20 articles per feed from the last 48 hours. A feed that fails keeps its previous
-articles for 24 hours, and the file is never replaced with an empty one. Only the headline, a plain-text
-summary (at most 280 characters), the image URL and the link are published; the app always opens the
-original article on the publisher's site.
+**Only add a source whose licence allows commercial use**, because the app shows ads. Most news publishers' feeds
+are for personal, non-commercial use only. The current sources and their licences are listed in the
+[privacy policy](docs/privacy.html#sources), which the app links to; keep that list in step with `feeds.json`. The
+`exclude` patterns drop Global Voices posts republished from partner outlets, and NASA's Astronomy Picture of the Day,
+because their open licence may not cover those.
+
+Each run keeps the newest 20 articles per feed from the last 48 hours (or `maxAgeHours`). A feed that fails keeps its
+previous articles for 24 hours (or `maxAgeHours`), and the file is never replaced with an empty one. Only the headline,
+a plain-text summary (at most 280 characters) and the link are published; the app always opens the original article
+on the publisher's site. `imageUrl` is always null, because the sources' licences usually don't cover their photos.
 
 ```json
 {
@@ -120,10 +129,10 @@ original article on the publisher's site.
   "generatedAt": "2026-11-28T12:15:00.000Z",
   "articles": [
     {
-      "id": "19b41ac6830fcbaa", "feedId": "bbc-world", "source": "BBC News",
-      "title": "…", "summary": "…", "url": "https://www.bbc.com/news/…", "imageUrl": "https://ichef.bbci.co.uk/…",
+      "id": "19b41ac6830fcbaa", "feedId": "gov-uk", "source": "GOV.UK",
+      "title": "…", "summary": "…", "url": "https://www.gov.uk/…", "imageUrl": null,
       "publishedAt": "2026-11-28T11:23:31.000Z",
-      "language": "en", "country": "GB", "category": "general", "channelId": "UC16niRr50-MSBwiO3YDb3RA"
+      "language": "en", "country": "GB", "category": "politics", "channelId": null
     }
   ]
 }

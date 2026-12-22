@@ -37,6 +37,8 @@ describe('validateFeeds', () => {
     assert.throws(() => validateFeeds([feed(), feed()]), /Duplicate/);
     assert.throws(() => validateFeeds([feed({ language: '' })]), /language/);
     assert.throws(() => validateFeeds([feed({ url: 'http://example.com' })]), /https/);
+    assert.throws(() => validateFeeds([feed({ maxAgeHours: 0 })]), /maxAgeHours/);
+    assert.throws(() => validateFeeds([feed({ exclude: '(' })]));
   });
 });
 
@@ -63,7 +65,7 @@ describe('text helpers', () => {
 });
 
 describe('parseFeed', () => {
-  it('parses RSS items with CDATA, HTML descriptions and media images', () => {
+  it('parses RSS items with CDATA and HTML descriptions, and leaves images out', () => {
     const xml = rss(
       item({
         title: '<![CDATA[Big <news> today]]>',
@@ -76,7 +78,7 @@ describe('parseFeed', () => {
     const [a] = parseFeed(xml, feed({ channelId: 'UCx' }), { now: NOW });
     assert.equal(a.title, 'Big today');
     assert.equal(a.summary, 'The summary.');
-    assert.equal(a.imageUrl, 'https://img.example.com/big.jpg');
+    assert.equal(a.imageUrl, null);
     assert.equal(a.url, 'https://example.com/a');
     assert.equal(a.source, 'Test News');
     assert.equal(a.channelId, 'UCx');
@@ -95,16 +97,32 @@ describe('parseFeed', () => {
     assert.equal(a.summary, 'Short');
   });
 
-  it('falls back to an <img> in the description and upgrades http to https', () => {
-    const xml = rss(item({ extra: '<description>&lt;img src="http://cdn.example.com/p.jpg"&gt; Text</description>' }));
-    const [a] = parseFeed(xml, feed(), { now: NOW });
-    assert.equal(a.imageUrl, 'https://cdn.example.com/p.jpg');
-    assert.equal(a.summary, 'Text');
+  it('names the author first when the licence asks for it, and skips items without one', () => {
+    const xml = rss(
+      item({ extra: '<dc:creator><![CDATA[Ana Horvat]]></dc:creator><description>Text</description>' }) +
+        item({ title: 'No author', link: 'https://example.com/b' }),
+    );
+    const articles = parseFeed(xml, feed({ creditAuthor: true }), { now: NOW });
+    assert.deepEqual(articles.map((a) => a.summary), ['Ana Horvat – Text']);
   });
 
-  it('asks BBC for a larger image', () => {
-    const xml = rss(item({ extra: '<media:thumbnail width="240" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/x.jpg"/>' }));
-    assert.equal(parseFeed(xml, feed(), { now: NOW })[0].imageUrl, 'https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/x.jpg');
+  it('credits the writer and the translator from a Global Voices footer', () => {
+    const footer = "<a href='#' class='user-link'>Jean Sovon</a> <a href='#' class='user-link'>Els Whittle</a>";
+    const xml = rss(item({ extra: `<dc:creator>Els Whittle</dc:creator><description>Text</description><content:encoded><![CDATA[${footer}]]></content:encoded>` }));
+    assert.equal(parseFeed(xml, feed({ creditAuthor: true }), { now: NOW })[0].summary, 'Jean Sovon, Els Whittle – Text');
+  });
+
+  it('skips items matching the feed’s exclude pattern anywhere in the item', () => {
+    const xml = rss(
+      item({ extra: '<content:encoded><![CDATA[<p>It is <a href="#">republished</a> by us.</p>]]></content:encoded>' }) +
+        item({ title: 'Own story', link: 'https://example.com/b' }),
+    );
+    assert.deepEqual(parseFeed(xml, feed({ exclude: 'republished by' }), { now: NOW }).map((a) => a.title), ['Own story']);
+  });
+
+  it('uses the feed’s own maxAgeHours', () => {
+    const xml = rss(item({ date: hoursAgo(72) }));
+    assert.equal(parseFeed(xml, feed({ maxAgeHours: 96 }), { now: NOW }).length, 1);
   });
 
   it('drops old, future, untitled and linkless items, and an empty summary equal to the title', () => {

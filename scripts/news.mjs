@@ -41,8 +41,7 @@ if (articles.length === 0) {
 if (dryRun) {
   for (const feed of feeds) {
     const list = articles.filter((a) => a.feedId === feed.id);
-    const withImage = list.filter((a) => a.imageUrl).length;
-    console.log(`${feed.id.padEnd(16)} ${String(list.length).padStart(3)} articles, ${withImage} with image`);
+    console.log(`${feed.id.padEnd(16)} ${String(list.length).padStart(3)} articles`);
   }
   console.log('--dry-run: nothing written');
   process.exit(0);
