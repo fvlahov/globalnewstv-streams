@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T11:37:47.227Z",
+  "generatedAt": "2026-12-27T17:51:02.769Z",
   "streams": [
     {
       "videoId": "53SxFKpbKDE",
@@ -22,7 +22,7 @@
           "url": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg?v=6ae1adaa"
         }
       },
-      "concurrentViewers": 6187,
+      "concurrentViewers": 4408,
       "startedAt": "2026-10-28T08:10:52Z",
       "regionRestriction": null
     },
@@ -46,7 +46,7 @@
           "url": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg?v=6acce975"
         }
       },
-      "concurrentViewers": 116,
+      "concurrentViewers": 239,
       "startedAt": "2026-10-12T14:09:26Z",
       "regionRestriction": {
         "allowed": [
@@ -74,7 +74,7 @@
           "url": "https://i.ytimg.com/vi/EDbWwVR7i9Q/hqdefault.jpg?v=6b214df3"
         }
       },
-      "concurrentViewers": 3268,
+      "concurrentViewers": 2195,
       "startedAt": "2026-10-12T11:02:06Z",
       "regionRestriction": null
     },
@@ -98,7 +98,7 @@
           "url": "https://i.ytimg.com/vi/3EaWrWqt7dk/hqdefault.jpg?v=6ad0dd19"
         }
       },
-      "concurrentViewers": 249,
+      "concurrentViewers": 102,
       "startedAt": "2026-08-27T12:03:23Z",
       "regionRestriction": null
     },
@@ -122,7 +122,7 @@
           "url": "https://i.ytimg.com/vi/NgpfFUWr7Z0/hqdefault.jpg?v=6b2e6965"
         }
       },
-      "concurrentViewers": 459,
+      "concurrentViewers": 1166,
       "startedAt": "2026-12-25T23:26:43Z",
       "regionRestriction": null
     },
@@ -146,32 +146,32 @@
           "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg?v=6adc223c"
         }
       },
-      "concurrentViewers": 883,
+      "concurrentViewers": 973,
       "startedAt": "2026-10-24T03:13:21Z",
       "regionRestriction": null
     },
     {
-      "videoId": "wD1SgNMa0I4",
+      "videoId": "shzHk3RKDpg",
       "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-      "title": "LIVE: Holiday travel, Russia-Ukraine war, US-Cuba tensions, Iran war latest, more top stories",
-      "description": "Severe winter storms are disrupting holiday travel across the U.S., triggering thousands of flight delays, road closures, and widespread power outages. \n\nRussian forces launched a major wave of missile and drone attacks across Ukraine early Saturday, December 26, 2026, just one hour after a U.S.-br…",
+      "title": "TOP STORIES: NASA spacewalk continues, Israel protest turns violent",
+      "description": "NASA is streaming live coverage as two astronauts prepare for the second in a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops. The loops help regulate temperatures aboard the orbiting laboratory, and one shut down unexpectedl…",
       "channelTitle": "LiveNOW from FOX",
       "country": "US",
       "language": "en",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/wD1SgNMa0I4/default.jpg?v=6b2fd1ce"
+          "url": "https://i.ytimg.com/vi/shzHk3RKDpg/default.jpg?v=6b30fd2a"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/wD1SgNMa0I4/mqdefault.jpg?v=6b2fd1ce"
+          "url": "https://i.ytimg.com/vi/shzHk3RKDpg/mqdefault.jpg?v=6b30fd2a"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/wD1SgNMa0I4/hqdefault.jpg?v=6b2fd1ce"
+          "url": "https://i.ytimg.com/vi/shzHk3RKDpg/hqdefault.jpg?v=6b30fd2a"
         }
       },
-      "concurrentViewers": 319,
-      "startedAt": "2026-12-26T14:41:05Z",
+      "concurrentViewers": 475,
+      "startedAt": "2026-12-27T11:59:02Z",
       "regionRestriction": null
     },
     {
@@ -194,7 +194,7 @@
           "url": "https://i.ytimg.com/vi/nHHZxkhB8gA/hqdefault.jpg?v=6b1a991d"
         }
       },
-      "concurrentViewers": 126,
+      "concurrentViewers": 463,
       "startedAt": "2026-12-10T13:04:00Z",
       "regionRestriction": null
     },
@@ -218,7 +218,7 @@
           "url": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg?v=6a2e8319"
         }
       },
-      "concurrentViewers": 1158,
+      "concurrentViewers": 1079,
       "startedAt": "2026-06-14T10:32:22Z",
       "regionRestriction": null
     },
@@ -242,7 +242,7 @@
           "url": "https://i.ytimg.com/vi/9NyxcX3rhQs/hqdefault.jpg?v=693d70bd"
         }
       },
-      "concurrentViewers": 13,
+      "concurrentViewers": 18,
       "startedAt": "2022-11-07T15:56:41Z",
       "regionRestriction": null
     },
@@ -266,7 +266,7 @@
           "url": "https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg?v=640a78c8"
         }
       },
-      "concurrentViewers": 7690,
+      "concurrentViewers": 8318,
       "startedAt": "2023-03-10T00:37:12Z",
       "regionRestriction": {
         "blocked": [
@@ -294,7 +294,7 @@
           "url": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg?v=67ead53f"
         }
       },
-      "concurrentViewers": 451,
+      "concurrentViewers": 477,
       "startedAt": "2025-03-31T17:50:08Z",
       "regionRestriction": null
     },
@@ -318,7 +318,7 @@
           "url": "https://i.ytimg.com/vi/HvZt-nh9sGg/hqdefault.jpg?v=6a15fe65"
         }
       },
-      "concurrentViewers": 1145,
+      "concurrentViewers": 1387,
       "startedAt": "2026-05-27T10:26:21Z",
       "regionRestriction": null
     },
@@ -342,7 +342,7 @@
           "url": "https://i.ytimg.com/vi/a47ckXKZjxI/hqdefault.jpg?v=6a1754ab"
         }
       },
-      "concurrentViewers": 6590,
+      "concurrentViewers": 5879,
       "startedAt": "2026-05-27T20:56:27Z",
       "regionRestriction": null
     },
@@ -366,7 +366,7 @@
           "url": "https://i.ytimg.com/vi/pykpO5kQJ98/hqdefault.jpg?v=63eb92d4"
         }
       },
-      "concurrentViewers": 174,
+      "concurrentViewers": 137,
       "startedAt": "2022-12-12T16:50:08Z",
       "regionRestriction": {
         "blocked": [
@@ -394,7 +394,7 @@
           "url": "https://i.ytimg.com/vi/NiRIbKwAejk/hqdefault.jpg?v=63eb9493"
         }
       },
-      "concurrentViewers": 89,
+      "concurrentViewers": 72,
       "startedAt": "2022-09-19T16:38:52Z",
       "regionRestriction": null
     },
@@ -418,7 +418,7 @@
           "url": "https://i.ytimg.com/vi/inJSphFFhaw/hqdefault.jpg?v=6b07c6f2"
         }
       },
-      "concurrentViewers": 251,
+      "concurrentViewers": 191,
       "startedAt": "2026-11-26T05:54:04Z",
       "regionRestriction": null
     },
@@ -433,16 +433,16 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3cd99"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3cde3"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3cd99"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3cde3"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3cd99"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3cde3"
         }
       },
-      "concurrentViewers": 41,
+      "concurrentViewers": 60,
       "startedAt": "2020-11-18T09:26:34Z",
       "regionRestriction": null
     },
@@ -466,7 +466,7 @@
           "url": "https://i.ytimg.com/vi/vfszY1JYbMc/hqdefault.jpg?v=68899881"
         }
       },
-      "concurrentViewers": 243,
+      "concurrentViewers": 272,
       "startedAt": "2025-07-30T04:03:26Z",
       "regionRestriction": null
     },
@@ -490,15 +490,15 @@
           "url": "https://i.ytimg.com/vi/LXEzfA4wZXs/hqdefault.jpg?v=6b3061f7"
         }
       },
-      "concurrentViewers": 166,
+      "concurrentViewers": 182,
       "startedAt": "2026-12-27T01:28:39Z",
       "regionRestriction": null
     },
     {
       "videoId": "sYZtOFzM78M",
       "channelId": "UCYPvAwZP8pZhSMW8qs7cVCw",
-      "title": "India Today LIVE: Sheikh Hasina Return | J&K-Ladakh Avalanches | Meghalaya Mine Blast | King Row",
-      "description": "India Today LIVE: Sheikh Hasina Return | J&K-Ladakh Avalanches | Meghalaya Mine Blast | King Row \n\nAt least nine people have been killed and 25 others rescued after multiple avalanches and a massive boulder strike triggered by heavy snowfall and incessant rain hit Jammu and Kashmir and Ladakh.\n\nA c…",
+      "title": "India Today LIVE: Sheikh Hasina Bangladesh Return | Virat Kohli Mobbed | Parliament Winter Session",
+      "description": "India Today LIVE: Sheikh Hasina Bangladesh Return | Virat Kohli Mobbed | Parliament Winter Session \n\nAt least nine people have been killed and 25 others rescued after multiple avalanches and a massive boulder strike triggered by heavy snowfall and incessant rain hit Jammu and Kashmir and Ladakh.\n\nA…",
       "channelTitle": "India Today",
       "country": "IN",
       "language": "en",
@@ -514,14 +514,14 @@
           "url": "https://i.ytimg.com/vi/sYZtOFzM78M/hqdefault.jpg?v=6a1d8502"
         }
       },
-      "concurrentViewers": 557,
+      "concurrentViewers": 437,
       "startedAt": "2022-12-28T07:43:19Z",
       "regionRestriction": null
     },
     {
       "videoId": "Nq2wYlWFucg",
       "channelId": "UCt4t-jeY85JegMlZ-E5UWtA",
-      "title": "Aaj Tak LIVE TV: Dangal | Sheikh Hasina | Mohammed Shami | PM Modi | UP Election 2027 | CM Yogi |",
+      "title": "Aaj Tak LIVE TV: Sheikh Hasina | Mohammed Shami | PM Modi | UP Election  CM Yogi | Hindi News",
       "description": "यूपी से उत्तराखंड तक बीजेपी का चुनावी एक्शन- बाराबंकी में सीएम योगी शुरू करेंगे जन आशीर्वाद यात्रा ...- चंपावत में जेपी नड्डा से संभाली कमान...अखिलेश यादव ने सरकारी विज्ञापनों पर बीजेपी-चुनावी आयोग को घेरा \n\nसियासी पिच पर उतरे क्रिकेटर शमी...जयंत चौधरी ने दिलाई RLD की सदस्यता...समाजवादी पार्टी के ग…",
       "channelTitle": "Aaj Tak",
       "country": "IN",
@@ -538,7 +538,7 @@
           "url": "https://i.ytimg.com/vi/Nq2wYlWFucg/hqdefault.jpg?v=69f08c98"
         }
       },
-      "concurrentViewers": 19953,
+      "concurrentViewers": 7891,
       "startedAt": "2022-11-20T19:08:04Z",
       "regionRestriction": null
     },
@@ -562,7 +562,7 @@
           "url": "https://i.ytimg.com/vi/-PWMxjBgr0k/hqdefault.jpg?v=6acf6a08"
         }
       },
-      "concurrentViewers": 619,
+      "concurrentViewers": 250,
       "startedAt": "2026-10-14T11:40:32Z",
       "regionRestriction": null
     },
@@ -586,7 +586,7 @@
           "url": "https://i.ytimg.com/vi/0i7n3r01L2U/hqdefault.jpg?v=6a7e6d5c"
         }
       },
-      "concurrentViewers": 221,
+      "concurrentViewers": 204,
       "startedAt": "2026-08-14T01:21:12Z",
       "regionRestriction": null
     },
@@ -610,7 +610,7 @@
           "url": "https://i.ytimg.com/vi/vOTiJkg1voo/hqdefault.jpg?v=66d66096"
         }
       },
-      "concurrentViewers": 922,
+      "concurrentViewers": 523,
       "startedAt": "2022-02-20T00:57:03Z",
       "regionRestriction": null
     },
@@ -634,7 +634,7 @@
           "url": "https://i.ytimg.com/vi/bNyUyrR0PHo/hqdefault.jpg?v=6b00a693"
         }
       },
-      "concurrentViewers": 30569,
+      "concurrentViewers": 34075,
       "startedAt": "2022-11-25T20:04:59Z",
       "regionRestriction": {
         "blocked": [
@@ -662,7 +662,7 @@
           "url": "https://i.ytimg.com/vi/n7eQejkXbnM/hqdefault.jpg?v=69f00ca6"
         }
       },
-      "concurrentViewers": 15471,
+      "concurrentViewers": 16527,
       "startedAt": "2025-01-16T09:55:40Z",
       "regionRestriction": null
     },
@@ -686,7 +686,7 @@
           "url": "https://i.ytimg.com/vi/f6VpkfV7m4Y/hqdefault.jpg?v=6a7c5cd7"
         }
       },
-      "concurrentViewers": 171,
+      "concurrentViewers": 127,
       "startedAt": "2022-11-26T10:31:33Z",
       "regionRestriction": null
     },
@@ -710,7 +710,7 @@
           "url": "https://i.ytimg.com/vi/ppgTP8xQQsM/hqdefault.jpg?v=6a392469"
         }
       },
-      "concurrentViewers": 1607,
+      "concurrentViewers": 2075,
       "startedAt": "2026-06-22T12:03:38Z",
       "regionRestriction": null
     },
@@ -734,7 +734,7 @@
           "url": "https://i.ytimg.com/vi/O1pGmVtj2Y8/hqdefault.jpg?v=6ae74958"
         }
       },
-      "concurrentViewers": 332,
+      "concurrentViewers": 412,
       "startedAt": "2026-01-08T12:30:32Z",
       "regionRestriction": null
     },
@@ -758,7 +758,7 @@
           "url": "https://i.ytimg.com/vi/93g513Uth98/hqdefault.jpg?v=6a168b65"
         }
       },
-      "concurrentViewers": 1020,
+      "concurrentViewers": 1157,
       "startedAt": "2026-05-27T10:26:26Z",
       "regionRestriction": null
     },
@@ -782,7 +782,7 @@
           "url": "https://i.ytimg.com/vi/AGkp2AL8e7o/hqdefault.jpg?v=67ed3ec4"
         }
       },
-      "concurrentViewers": 143,
+      "concurrentViewers": 178,
       "startedAt": "2025-04-02T13:57:36Z",
       "regionRestriction": null
     },
@@ -806,7 +806,7 @@
           "url": "https://i.ytimg.com/vi/b-fcHOnDXDc/hqdefault.jpg?v=6b002e52"
         }
       },
-      "concurrentViewers": 55,
+      "concurrentViewers": 72,
       "startedAt": "2026-11-20T11:28:19Z",
       "regionRestriction": null
     },
@@ -830,7 +830,7 @@
           "url": "https://i.ytimg.com/vi/Qr61waJ6AZg/hqdefault.jpg?v=69f8aafe"
         }
       },
-      "concurrentViewers": 333,
+      "concurrentViewers": 421,
       "startedAt": "2025-10-17T19:12:26Z",
       "regionRestriction": null
     },
@@ -854,7 +854,7 @@
           "url": "https://i.ytimg.com/vi/yZh3xsFqCt8/hqdefault.jpg?v=69f0f7c0"
         }
       },
-      "concurrentViewers": 564,
+      "concurrentViewers": 995,
       "startedAt": "2026-04-28T18:12:42Z",
       "regionRestriction": null
     },
@@ -878,7 +878,7 @@
           "url": "https://i.ytimg.com/vi/zTv0hCakAhg/hqdefault.jpg?v=6a168b14"
         }
       },
-      "concurrentViewers": 484,
+      "concurrentViewers": 668,
       "startedAt": "2026-05-27T10:26:39Z",
       "regionRestriction": null
     },
@@ -902,7 +902,7 @@
           "url": "https://i.ytimg.com/vi/O9mOtdZ-nSk/hqdefault.jpg?v=641883d2"
         }
       },
-      "concurrentViewers": 56,
+      "concurrentViewers": 48,
       "startedAt": "2022-11-17T08:47:07Z",
       "regionRestriction": null
     },
@@ -926,7 +926,7 @@
           "url": "https://i.ytimg.com/vi/b4tE5aKhtlg/hqdefault.jpg?v=69b8528d"
         }
       },
-      "concurrentViewers": 5645,
+      "concurrentViewers": 4004,
       "startedAt": "2026-03-16T19:01:38Z",
       "regionRestriction": null
     },
@@ -950,7 +950,7 @@
           "url": "https://i.ytimg.com/vi/MYZi0THS3B0/hqdefault.jpg?v=6ae13e0b"
         }
       },
-      "concurrentViewers": 1741,
+      "concurrentViewers": 31520,
       "startedAt": "2026-10-27T15:09:51Z",
       "regionRestriction": {
         "blocked": [
@@ -980,7 +980,7 @@
           "url": "https://i.ytimg.com/vi/oPy8a-TCjzA/hqdefault.jpg?v=6b2c3ef3"
         }
       },
-      "concurrentViewers": 1186,
+      "concurrentViewers": 3088,
       "startedAt": "2026-07-10T12:43:48Z",
       "regionRestriction": null
     },
@@ -1004,7 +1004,7 @@
           "url": "https://i.ytimg.com/vi/cb12KmMMDJA/hqdefault.jpg?v=6b2bed8d"
         }
       },
-      "concurrentViewers": 54377,
+      "concurrentViewers": 45520,
       "startedAt": "2023-10-01T19:56:54Z",
       "regionRestriction": null
     },
@@ -1028,32 +1028,32 @@
           "url": "https://i.ytimg.com/vi/rZtTUCxpPuI/hqdefault.jpg?v=6af4afa1"
         }
       },
-      "concurrentViewers": 14915,
+      "concurrentViewers": 22538,
       "startedAt": "2026-10-30T06:43:19Z",
       "regionRestriction": null
     },
     {
-      "videoId": "G47iWui3g7I",
+      "videoId": "lhv3wPdlf34",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: CNN NEWSROOM - 27/12/2026",
-      "description": "Assista AO VIVO ao CNN Newsroom deste domingo, 27 de dezembro de 2026. #CNNBrasil\n\nInscreva-se no canal da CNN Brasil no YouTube.\n\nACOMPANHE A CNN BRASIL TAMBÉM NAS OUTRAS PLATAFORMAS:\n\nPodcasts: https://www.cnnbrasil.com.br/podcasts/\nNewsletters: https://newsletter.cnnbrasil.com.br\nFacebook: https…",
+      "title": "AO VIVO: RESENHA DO DINHEIRO - 27/12/2026",
+      "description": "Acompanhe o programa semanal \"Resenha do Dinheiro\", do CNN Money, em parceria com a B3 e a gestora de investimentos BlackRock. Apresentado por Thiago Godoy (Papai Financeiro), Bernardo Pascowitch, fundador e CEO do Yubb, e Marília Fontes, sócia-fundadora da Nord Investimentos, o programa propõe uma…",
       "channelTitle": "CNN Brasil",
       "country": "BR",
       "language": "pt",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/G47iWui3g7I/default.jpg?v=6b2b9720"
+          "url": "https://i.ytimg.com/vi/lhv3wPdlf34/default.jpg?v=6b2bda3d"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/G47iWui3g7I/mqdefault.jpg?v=6b2b9720"
+          "url": "https://i.ytimg.com/vi/lhv3wPdlf34/mqdefault.jpg?v=6b2bda3d"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/G47iWui3g7I/hqdefault.jpg?v=6b2b9720"
+          "url": "https://i.ytimg.com/vi/lhv3wPdlf34/hqdefault.jpg?v=6b2bda3d"
         }
       },
-      "concurrentViewers": 5396,
-      "startedAt": "2026-12-27T09:00:44Z",
+      "concurrentViewers": 1663,
+      "startedAt": "2026-12-27T16:56:39Z",
       "regionRestriction": null
     },
     {
@@ -1076,7 +1076,7 @@
           "url": "https://i.ytimg.com/vi/8zTfUXSf9WI/hqdefault.jpg?v=6b303ac5"
         }
       },
-      "concurrentViewers": 3715,
+      "concurrentViewers": 4664,
       "startedAt": "2026-12-26T22:07:47Z",
       "regionRestriction": null
     },
@@ -1100,33 +1100,39 @@
           "url": "https://i.ytimg.com/vi/eTz4XgOQaAE/hqdefault.jpg?v=658ae6ef"
         }
       },
-      "concurrentViewers": 149,
+      "concurrentViewers": 118,
       "startedAt": "2023-12-22T22:38:33Z",
       "regionRestriction": null
     },
     {
-      "videoId": "vpXmFu1RA0U",
+      "videoId": "ulN840tmEWM",
       "channelId": "UCZMsvbAhhRblVGXmEXW8TSA",
-      "title": "UKRAINE-KRIEG: Putin lässt Bomben regnen – heftige russische Luftschläge an der Ostfront  LIVESTREAM",
-      "description": "UKRAINE-KRIEG: Putin lässt Bomben regnen – heftige russische Luftschläge an der Ostfront  LIVESTREAM\n\nDie ukrainische Millionenstadt Dnipro und die weitere Umgebung sind nach einem russischen Angriff auf die Energieversorgung ohne Strom.\n\nÜber eine Million Menschen sind in Dunkelheit, haben keinen …",
+      "title": "ZEITENWENDE BEI MIGRATION: Pässe im Müll ‒ Erstmals Mutter mit Kind nach Syrien abgeschoben | LIVE",
+      "description": "ZEITENWENDE BEI MIGRATION: Pässe im Müll ‒ Erstmals Mutter mit Kind nach Syrien abgeschoben | LIVE\n\nDie Zurückweisung einer syrischen Mutter und ihrer vierjährigen Tochter sorgt für eine politische Debatte. Nach sechs Wochen im Transitbereich des Münchner Flughafens wurden beide nach Damaskus zurüc…",
       "channelTitle": "WELT Nachrichtensender",
       "country": "DE",
       "language": "de",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/vpXmFu1RA0U/default.jpg?v=6b30af6f"
+          "url": "https://i.ytimg.com/vi/ulN840tmEWM/default.jpg?v=6b3132f7"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/vpXmFu1RA0U/mqdefault.jpg?v=6b30af6f"
+          "url": "https://i.ytimg.com/vi/ulN840tmEWM/mqdefault.jpg?v=6b3132f7"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/vpXmFu1RA0U/hqdefault.jpg?v=6b30af6f"
+          "url": "https://i.ytimg.com/vi/ulN840tmEWM/hqdefault.jpg?v=6b3132f7"
         }
       },
-      "concurrentViewers": 1971,
-      "startedAt": "2026-12-27T06:40:32Z",
-      "regionRestriction": null
+      "concurrentViewers": 1261,
+      "startedAt": "2026-12-27T15:59:25Z",
+      "regionRestriction": {
+        "allowed": [
+          "AT",
+          "CH",
+          "DE"
+        ]
+      }
     },
     {
       "videoId": "C15czQgHSrE",
@@ -1148,7 +1154,7 @@
           "url": "https://i.ytimg.com/vi/C15czQgHSrE/hqdefault.jpg?v=6b2e858b"
         }
       },
-      "concurrentViewers": 57,
+      "concurrentViewers": 53,
       "startedAt": "2026-10-08T09:17:34Z",
       "regionRestriction": null
     },
@@ -1172,7 +1178,7 @@
           "url": "https://i.ytimg.com/vi/NG7ZX42nZKc/hqdefault.jpg?v=6b26dd7b"
         }
       },
-      "concurrentViewers": 2244,
+      "concurrentViewers": 1787,
       "startedAt": "2025-10-14T03:02:58Z",
       "regionRestriction": null
     },
@@ -1196,7 +1202,7 @@
           "url": "https://i.ytimg.com/vi/wQyRme4Sans/hqdefault.jpg?v=6b0752b7"
         }
       },
-      "concurrentViewers": 5183,
+      "concurrentViewers": 5453,
       "startedAt": "2026-11-25T21:30:56Z",
       "regionRestriction": null
     },
@@ -1220,7 +1226,7 @@
           "url": "https://i.ytimg.com/vi/RNVNlJSUFoE/hqdefault.jpg?v=694fd5fd"
         }
       },
-      "concurrentViewers": 1937,
+      "concurrentViewers": 1930,
       "startedAt": "2024-08-19T09:17:49Z",
       "regionRestriction": null
     },
@@ -1244,39 +1250,15 @@
           "url": "https://i.ytimg.com/vi/6N8_r2uwLEc/hqdefault.jpg?v=68b9591b"
         }
       },
-      "concurrentViewers": 7991,
+      "concurrentViewers": 10491,
       "startedAt": "2025-09-04T09:15:42Z",
-      "regionRestriction": null
-    },
-    {
-      "videoId": "8xqPK77B8n8",
-      "channelId": "UCRWFSbif-RFENbBrSiez1DA",
-      "title": "Chandigarh Nagar Nigam Election Results LIVE: कांग्रेस को मिले बीजे पीसे ज्यादा वोट, 12 सीट जीती",
-      "description": "Chandigarh Nagar Nigam Election Results LIVE: कांग्रेस को मिले बीजे पीसे ज्यादा वोट, 12 सीट जीती\n\nचंडीगढ़ नगर निगम चुनाव में भारतीय जनता पार्टी ने 17 वार्डों में जीत हासिल की है जबकि बीजेपी की सहयोगी शिरोमणि अकाली दल ने एक वार्ड में जीत हासिल की है. 35 वार्डों में से 34 के चुनाव नतीजे घोषित हो चुके…",
-      "channelTitle": "ABP NEWS",
-      "country": "IN",
-      "language": "hi",
-      "category": "general",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/8xqPK77B8n8/default.jpg?v=6b30f39d"
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/8xqPK77B8n8/mqdefault.jpg?v=6b30f39d"
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/8xqPK77B8n8/hqdefault.jpg?v=6b30f39d"
-        }
-      },
-      "concurrentViewers": 320,
-      "startedAt": "2026-12-27T11:17:25Z",
       "regionRestriction": null
     },
     {
       "videoId": "YIkoXVyVOSI",
       "channelId": "UCttspZesZIDEwwpVIgoZtWQ",
-      "title": "India TV LIVE: Aaj Ki Badi Khabar | BJP's Jan Ashirwad Yatra | UP Election | Sheikh Hasina Latest",
-      "description": "India TV LIVE: Aaj Ki Badi Khabar | BJP's Jan Ashirwad Yatra | UP Election | Sheikh Hasina Latest \n\nअयोध्या दौरे पर सीएम योगी. हनुमानगढ़ी और राम मंदिर में किए दर्शन. सीएम योगी ने जन आशीर्वाद यात्रा की शुरुआत भी की. वाराणसी में सीएम फडणवीस तो मथुरा में सीएम रेखा गुप्ता ने की शुरूआत.\nCM Yogi visits A…",
+      "title": "India TV LIVE: Anupam Kher In Aapki Adalat | UP Election 2027 | Sheikh Hasina Latest | Awami League",
+      "description": "India TV LIVE: Anupam Kher In Aapki Adalat | UP Election 2027 | Sheikh Hasina Latest | Awami League\n\nअयोध्या दौरे पर सीएम योगी. हनुमानगढ़ी और राम मंदिर में किए दर्शन. सीएम योगी ने जन आशीर्वाद यात्रा की शुरुआत भी की. वाराणसी में सीएम फडणवीस तो मथुरा में सीएम रेखा गुप्ता ने की शुरूआत.\nCM Yogi visits …",
       "channelTitle": "IndiaTV",
       "country": "IN",
       "language": "hi",
@@ -1292,7 +1274,7 @@
           "url": "https://i.ytimg.com/vi/YIkoXVyVOSI/hqdefault.jpg?v=6a88f3f9"
         }
       },
-      "concurrentViewers": 3285,
+      "concurrentViewers": 1969,
       "startedAt": "2026-08-22T00:59:10Z",
       "regionRestriction": null
     },
@@ -1316,7 +1298,7 @@
           "url": "https://i.ytimg.com/vi/ATEPJol4qzE/hqdefault.jpg?v=6b30f2f7"
         }
       },
-      "concurrentViewers": 1251,
+      "concurrentViewers": 136,
       "startedAt": "2026-12-27T11:20:46Z",
       "regionRestriction": null
     },
@@ -1340,56 +1322,56 @@
           "url": "https://i.ytimg.com/vi/FCjyOHzgZmw/hqdefault.jpg?v=6b30e6ab"
         }
       },
-      "concurrentViewers": 735,
+      "concurrentViewers": 491,
       "startedAt": "2026-12-27T10:33:27Z",
       "regionRestriction": null
     },
     {
-      "videoId": "Xjs88PYdf9Q",
+      "videoId": "xDQ-DsXG65g",
       "channelId": "UC9CYT9gSNLevX5ey2_6CK0Q",
-      "title": "शेख हसीना की बांग्लादेश वापसी? बॉर्डर से सीधा LIVE | Sheikh Hasina Return | Bangladesh Border | NDTV",
-      "description": "बांग्लादेश की राजनीति में एक बार फिर बड़ी हलचल तेज हो गई है। पूर्व प्रधानमंत्री शेख हसीना की बांग्लादेश वापसी को लेकर उनकी पार्टी अवामी लीग ने बड़ा दावा किया है। शुक्रवार को पार्टी ने बताया कि शेख हसीना कब और किस रास्ते से बांग्लादेश लौट सकती हैं।\n\nआखिर शेख हसीना की वापसी का पूरा प्लान क्या है? किस…",
+      "title": "शेख हसीना, कोलकाता से सीधा LIVE | बांग्लादेश में 'तख्तापलट'? | Sheikh Hasina | Bangladesh Protest",
+      "description": "शेख हसीना, कोलकाता से सीधा LIVE | बांग्लादेश में 'तख्तापलट'? | Sheikh Hasina | Bangladesh Protest\n\n\n#bangladesh #shaikhhasina #bangladeshprotests  #live #sheikhhasina #india \n\nBangladesh Violence, Bangladesh News, Bangladesh News Live, Bangladesh Violence Live, Bangladesh Protest, Bangladesh Crisis…",
       "channelTitle": "NDTV India",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/Xjs88PYdf9Q/default.jpg?v=6b30db4c"
+          "url": "https://i.ytimg.com/vi/xDQ-DsXG65g/default.jpg?v=6b313c4a"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/Xjs88PYdf9Q/mqdefault.jpg?v=6b30db4c"
+          "url": "https://i.ytimg.com/vi/xDQ-DsXG65g/mqdefault.jpg?v=6b313c4a"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/Xjs88PYdf9Q/hqdefault.jpg?v=6b30db4c"
+          "url": "https://i.ytimg.com/vi/xDQ-DsXG65g/hqdefault.jpg?v=6b313c4a"
         }
       },
-      "concurrentViewers": 461,
-      "startedAt": "2026-12-27T09:37:38Z",
+      "concurrentViewers": 512,
+      "startedAt": "2026-12-27T16:27:47Z",
       "regionRestriction": null
     },
     {
-      "videoId": "g_aeQdX5-oM",
+      "videoId": "gzydL_VZntA",
       "channelId": "UCIvaYmXn910QMdemBG3v1pQ",
-      "title": "Big News On Sheikh Hasina Bangladesh Return LIVE : थोड़ी देर में बांग्लादेश पहुंचेगी शेख हसीना?",
-      "description": "पूर्व PM शेख हसीना की वतन वापसी की तारीख एक बार फिर बदल गई है. अवामी लीग ने ऐलान किया है कि हसीना 28 दिसंबर की सुबह भारत-बांग्लादेश सीमा पर बेनापोल लैंड पोर्ट के रास्ते देश लौटेंगी. हालांकि, बांग्लादेश सरकार उनकी वापसी के ऐलान को गंभीरता से नहीं ले रही है.\n\nFormer Prime Minister Sheikh Hasina's ret…",
+      "title": "Sheikh Hasina Bangladesh Return LIVE: बांग्लादेशी बॉर्डर पर शेख हसीना के लिए भयंकर बवाल! Tarique",
+      "description": "बांग्लादेश के प्रधानमंत्री तारिक रहमान की सरकार ने पूर्व प्रधानमंत्री शेख हसीना की संभावित वापसी की खबरों के बीच सीमा और देश के भीतर सुरक्षा सख्त कर दी है, साथ ही उनके कानूनी और दस्तावेजी दर्जे को लेकर कड़ा रुख अपनाया है।\n\nBangladesh Prime Minister Tariq Rahman's government has tightened security a…",
       "channelTitle": "Zee News",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/g_aeQdX5-oM/default.jpg?v=6b30eaa5"
+          "url": "https://i.ytimg.com/vi/gzydL_VZntA/default.jpg?v=6b313f4c"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/g_aeQdX5-oM/mqdefault.jpg?v=6b30eaa5"
+          "url": "https://i.ytimg.com/vi/gzydL_VZntA/mqdefault.jpg?v=6b313f4c"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/g_aeQdX5-oM/hqdefault.jpg?v=6b30eaa5"
+          "url": "https://i.ytimg.com/vi/gzydL_VZntA/hqdefault.jpg?v=6b313f4c"
         }
       },
-      "concurrentViewers": 290,
-      "startedAt": "2026-12-27T10:41:40Z",
+      "concurrentViewers": 153,
+      "startedAt": "2026-12-27T16:40:19Z",
       "regionRestriction": null
     },
     {
@@ -1412,7 +1394,7 @@
           "url": "https://i.ytimg.com/vi/qD6GkaU2lD0/hqdefault.jpg?v=69e1e755"
         }
       },
-      "concurrentViewers": 394,
+      "concurrentViewers": 329,
       "startedAt": "2026-04-17T07:55:31Z",
       "regionRestriction": null
     },
@@ -1436,7 +1418,7 @@
           "url": "https://i.ytimg.com/vi/t3fvgmDDmdc/hqdefault.jpg?v=6a529394"
         }
       },
-      "concurrentViewers": 5620,
+      "concurrentViewers": 8285,
       "startedAt": "2026-06-23T19:31:16Z",
       "regionRestriction": {
         "blocked": [
@@ -1464,7 +1446,7 @@
           "url": "https://i.ytimg.com/vi/aiod9yHW7kU/hqdefault.jpg?v=6b086ef3"
         }
       },
-      "concurrentViewers": 720,
+      "concurrentViewers": 1240,
       "startedAt": "2026-11-26T11:27:28Z",
       "regionRestriction": {
         "blocked": [
@@ -1492,7 +1474,7 @@
           "url": "https://i.ytimg.com/vi/oMEN4rhz-Zc/hqdefault.jpg?v=6b2b9c72"
         }
       },
-      "concurrentViewers": 2442,
+      "concurrentViewers": 2151,
       "startedAt": "2026-12-23T10:04:06Z",
       "regionRestriction": {
         "blocked": [
@@ -1520,7 +1502,7 @@
           "url": "https://i.ytimg.com/vi/DOOrIxw5xOw/hqdefault.jpg?v=6a0e972c"
         }
       },
-      "concurrentViewers": 6400,
+      "concurrentViewers": 1892,
       "startedAt": "2024-02-06T12:37:34Z",
       "regionRestriction": null
     },
@@ -1544,7 +1526,7 @@
           "url": "https://i.ytimg.com/vi/tiIOHgDI3Ow/hqdefault.jpg?v=6ae6ebab"
         }
       },
-      "concurrentViewers": 2853,
+      "concurrentViewers": 619,
       "startedAt": "2026-11-01T07:38:57Z",
       "regionRestriction": null
     },
@@ -1568,14 +1550,14 @@
           "url": "https://i.ytimg.com/vi/dzolfwJqS-E/hqdefault.jpg?v=6b1b69fc"
         }
       },
-      "concurrentViewers": 8107,
+      "concurrentViewers": 1471,
       "startedAt": "2026-12-11T03:23:18Z",
       "regionRestriction": null
     },
     {
-      "videoId": "p_r7BmYnieQ",
+      "videoId": "OguVZWSrOmY",
       "channelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-      "title": "【ライブ】12/27 夜ニュースまとめ 最新情報を厳選してお届け ANN/テレ朝【LIVE】",
+      "title": "【ライブ】12/27 深夜ニュースまとめ 最新情報を厳選してお届け ANN/テレ朝【LIVE】",
       "description": "■テレ朝NEWS24 日本のニュースを24時間配信\r\nhttps://youtube.com/live/coYw-eVU0Ks\r\n\r\n■テレ朝ニュース公式HP\r\nhttps://news.tv-asahi.co.jp/\r\n\r\n#ニュース #ライブ #ann",
       "channelTitle": "ANNnewsCH",
       "country": "JP",
@@ -1583,41 +1565,41 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/p_r7BmYnieQ/default.jpg?v=6b2de237"
+          "url": "https://i.ytimg.com/vi/OguVZWSrOmY/default.jpg?v=6b2de272"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/p_r7BmYnieQ/mqdefault.jpg?v=6b2de237"
+          "url": "https://i.ytimg.com/vi/OguVZWSrOmY/mqdefault.jpg?v=6b2de272"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/p_r7BmYnieQ/hqdefault.jpg?v=6b2de237"
+          "url": "https://i.ytimg.com/vi/OguVZWSrOmY/hqdefault.jpg?v=6b2de272"
         }
       },
-      "concurrentViewers": 2100,
-      "startedAt": "2026-12-27T08:59:38Z",
+      "concurrentViewers": 402,
+      "startedAt": "2026-12-27T14:59:20Z",
       "regionRestriction": null
     },
     {
-      "videoId": "qECqmTnCyNY",
+      "videoId": "CsxXYRC9GeE",
       "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-      "title": "【ニュースライブ】夜のニュース（Japan News Digest Live）最新情報など（12月27日）｜TBS NEWS DIG",
-      "description": "12月27日（日）の夕方から放送された最新のニュースをダイジェストでお届けします。\n\n▼TBS NEWS DIG 公式サイト\nhttps://newsdig.tbs.co.jp/\n\n▼チャンネル登録をお願いします！\nhttp://www.youtube.com/channel/UC6AG81pAkf6Lbi_1VC5NmPA?sub_confirmation=1\n\n▼情報提供はこちらから「TBSインサイダーズ」\nhttps://www.tbs.co.jp/news_sp/tbs-insiders.html\n\n▼映像提供はこちらから「TBSスクープ投稿」\nhttps://www.tbs.co.…",
+      "title": "【ニュースライブ】最新ニュースまとめ（Japan News Digest）（12月27日）｜TBS NEWS DIG",
+      "description": "TBS / JNNの最新ニュースをダイジェストでお届けします。\n\n#ニュースライブ #ニュース  #tbs #japan #live #news #newsdig #まとめ #最新ニュース\n\n▼TBS NEWS DIG 公式サイト\nhttps://newsdig.tbs.co.jp/\n\n▼チャンネル登録をお願いします！\nhttp://www.youtube.com/channel/UC6AG81pAkf6Lbi_1VC5NmPA?sub_confirmation=1\n\n▼情報提供はこちらから「TBSインサイダーズ」\nhttps://www.tbs.co.jp/news_sp/tbs-insi…",
       "channelTitle": "TBS NEWS DIG Powered by JNN",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/qECqmTnCyNY/default.jpg?v=6b3096e9"
+          "url": "https://i.ytimg.com/vi/CsxXYRC9GeE/default.jpg?v=6b30974a"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/qECqmTnCyNY/mqdefault.jpg?v=6b3096e9"
+          "url": "https://i.ytimg.com/vi/CsxXYRC9GeE/mqdefault.jpg?v=6b30974a"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/qECqmTnCyNY/hqdefault.jpg?v=6b3096e9"
+          "url": "https://i.ytimg.com/vi/CsxXYRC9GeE/hqdefault.jpg?v=6b30974a"
         }
       },
-      "concurrentViewers": 1241,
-      "startedAt": "2026-12-27T08:55:24Z",
+      "concurrentViewers": 385,
+      "startedAt": "2026-12-27T11:57:16Z",
       "regionRestriction": null
     },
     {
@@ -1640,32 +1622,32 @@
           "url": "https://i.ytimg.com/vi/dfVK7ld38Ys/hqdefault.jpg?v=69143e19"
         }
       },
-      "concurrentViewers": 208,
+      "concurrentViewers": 130,
       "startedAt": "2025-11-12T07:59:17Z",
       "regionRestriction": null
     },
     {
-      "videoId": "TNQiLRgKKC0",
+      "videoId": "HEq6KQhb_lg",
       "channelId": "UCuTAXTexrhetbOe3zgskJBQ",
-      "title": "【昼ニュースライブ】最新ニュースと生活情報（12月27日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
-      "description": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひダウンロードをよろしくお願いします。\n\n【ラインアップ】\n・【速報】路線バスが建物に突っ込む事故　15人が重軽傷　兵庫・神戸市\n・【速報】新聞販売店で火事…2人死亡、ほかにも逃げ遅れか　北海道岩内町\n・日本海側中心に広く雪降り続く　夜にかけ交通障害に警戒を\n・側溝で発見の3歳男児、死亡確認　幼稚園の課外活動で新潟県湯沢町へ…事件・事故の両面で捜査\n・ロシア…",
+      "title": "【夜ニュースライブ】最新ニュースと生活情報（12月27日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
+      "description": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひダウンロードをよろしくお願いします。\n\n【ラインアップ】\n・高速道路が雪で通行止めも…年末年始の高速道路渋滞と新幹線のピークは？\n・橋の欄干にシカが挟まる　約5時間後に救出され山へ　静岡市\n・ヒズボラ「イスラエル軍が幹部を殺害」　レバノンで反政府デモが激化する中\n・路線バスが建物に突っ込む　15人重軽傷　兵庫・神戸市\n・【速報】新聞販売店で火事…2人死亡、…",
       "channelTitle": "日テレNEWS",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/TNQiLRgKKC0/default.jpg?v=6b304836"
+          "url": "https://i.ytimg.com/vi/HEq6KQhb_lg/default.jpg?v=6b308ead"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/TNQiLRgKKC0/mqdefault.jpg?v=6b304836"
+          "url": "https://i.ytimg.com/vi/HEq6KQhb_lg/mqdefault.jpg?v=6b308ead"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/TNQiLRgKKC0/hqdefault.jpg?v=6b304836"
+          "url": "https://i.ytimg.com/vi/HEq6KQhb_lg/hqdefault.jpg?v=6b308ead"
         }
       },
-      "concurrentViewers": 579,
-      "startedAt": "2026-12-27T02:58:54Z",
+      "concurrentViewers": 925,
+      "startedAt": "2026-12-27T12:00:50Z",
       "regionRestriction": null
     },
     {
@@ -1688,7 +1670,7 @@
           "url": "https://i.ytimg.com/vi/aZyD6EPl6KU/hqdefault.jpg?v=6ac446b4"
         }
       },
-      "concurrentViewers": 3731,
+      "concurrentViewers": 2646,
       "startedAt": "2026-03-20T06:42:09Z",
       "regionRestriction": null
     },
@@ -1703,41 +1685,41 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/B0sMssoCE1o/default.jpg?v=6b30f4d4"
+          "url": "https://i.ytimg.com/vi/B0sMssoCE1o/default.jpg?v=6b31057c"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/B0sMssoCE1o/mqdefault.jpg?v=6b30f4d4"
+          "url": "https://i.ytimg.com/vi/B0sMssoCE1o/mqdefault.jpg?v=6b31057c"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/B0sMssoCE1o/hqdefault.jpg?v=6b30f4d4"
+          "url": "https://i.ytimg.com/vi/B0sMssoCE1o/hqdefault.jpg?v=6b31057c"
         }
       },
-      "concurrentViewers": 3072,
+      "concurrentViewers": 1576,
       "startedAt": "2026-12-27T11:20:10Z",
       "regionRestriction": null
     },
     {
-      "videoId": "YFEdxReN0rE",
+      "videoId": "aReyoEHSgtI",
       "channelId": "UCkinYTS9IHqOEwR1Sze2JTw",
-      "title": "[🔴LIVE] 정점식 국민의힘 원내대표, 현안 관련 기자간담회 / SBS 실시간 라이브",
-      "description": "#SBS뉴스 #8뉴스 #실시간 으로 만나 보세요\n라이브 뉴스 채널 SBS 모바일24\n\nCopyright Ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지",
+      "title": "[🔴LIVE] 최강 한파에 서울 '최대 7cm' 눈, 월요일 출근길 '비상'...이 시각 서울 CCTV / SBS 실시간 라이브",
+      "description": "#한파 #눈 #제설 #SBS뉴스 #8뉴스 #실시간 으로 만나 보세요\n라이브 뉴스 채널 SBS 모바일24\n\nCopyright Ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지",
       "channelTitle": "SBS 뉴스",
       "country": "KR",
       "language": "ko",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/YFEdxReN0rE/default.jpg?v=6b308e6e"
+          "url": "https://i.ytimg.com/vi/aReyoEHSgtI/default.jpg?v=6b30be4d"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/YFEdxReN0rE/mqdefault.jpg?v=6b308e6e"
+          "url": "https://i.ytimg.com/vi/aReyoEHSgtI/mqdefault.jpg?v=6b30be4d"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/YFEdxReN0rE/hqdefault.jpg?v=6b308e6e"
+          "url": "https://i.ytimg.com/vi/aReyoEHSgtI/hqdefault.jpg?v=6b30be4d"
         }
       },
-      "concurrentViewers": 2,
-      "startedAt": "2026-12-27T04:34:35Z",
+      "concurrentViewers": 146,
+      "startedAt": "2026-12-27T07:33:29Z",
       "regionRestriction": null
     },
     {
@@ -1760,7 +1742,7 @@
           "url": "https://i.ytimg.com/vi/ylYJSBUgaMA/hqdefault.jpg?v=662a2e10"
         }
       },
-      "concurrentViewers": 5784,
+      "concurrentViewers": 868,
       "startedAt": "2022-09-13T04:42:38Z",
       "regionRestriction": null
     },
@@ -1784,7 +1766,7 @@
           "url": "https://i.ytimg.com/vi/KQp-e_XQnDE/hqdefault.jpg?v=69c6a8cc"
         }
       },
-      "concurrentViewers": 55,
+      "concurrentViewers": 56,
       "startedAt": "2024-12-18T17:37:01Z",
       "regionRestriction": null
     },
@@ -1808,7 +1790,7 @@
           "url": "https://i.ytimg.com/vi/rs3Ybgi2hKs/hqdefault.jpg?v=6b2e1fcb"
         }
       },
-      "concurrentViewers": 145,
+      "concurrentViewers": 167,
       "startedAt": "2026-12-24T12:29:40Z",
       "regionRestriction": null
     },
@@ -1832,7 +1814,7 @@
           "url": "https://i.ytimg.com/vi/HTJjdMPllkQ/hqdefault.jpg?v=6b2bf915"
         }
       },
-      "concurrentViewers": 1690,
+      "concurrentViewers": 4633,
       "startedAt": "2026-12-27T10:59:18Z",
       "regionRestriction": null
     },
@@ -1856,7 +1838,7 @@
           "url": "https://i.ytimg.com/vi/mhJRzQsLZGg/hqdefault.jpg?v=670be011"
         }
       },
-      "concurrentViewers": 1008,
+      "concurrentViewers": 1210,
       "startedAt": "2021-07-12T17:57:08Z",
       "regionRestriction": null
     },
@@ -1880,7 +1862,7 @@
           "url": "https://i.ytimg.com/vi/fO9e9jnhYK8/hqdefault.jpg?v=6b0da572"
         }
       },
-      "concurrentViewers": 312,
+      "concurrentViewers": 427,
       "startedAt": "2025-01-24T17:00:18Z",
       "regionRestriction": null
     },
@@ -1904,14 +1886,14 @@
           "url": "https://i.ytimg.com/vi/wt6SIE7BXS8/hqdefault.jpg?v=68ac21dc"
         }
       },
-      "concurrentViewers": 375,
+      "concurrentViewers": 617,
       "startedAt": "2024-07-03T21:26:30Z",
       "regionRestriction": null
     },
     {
-      "videoId": "fOnbja6WjkQ",
+      "videoId": "MiSxec1GBy4",
       "channelId": "UCNsidkYpIAQ4QaufptQBPHQ",
-      "title": "【ライブ】最新天気ニュース・地震情報 2026年12月27日(日)20:00〜 ／〈ウェザーニュースLiVEムーン・小林李衣奈／内藤邦裕〉",
+      "title": "【ライブ】最新天気ニュース・地震情報 2026年12月27日(日)23:00〜／〈ウェザーニュースLiVE〉",
       "description": "【今日の天気／明日の天気／週間天気に関する最新情報】\n日々の天気予報や最新気象ニュースをウェザーニュースキャスターと気象予報士がわかりやすく解説。アプリユーザーから共有される天気報告や写真・動画、ライブカメラ映像を用いて、今の天気をリアルタイムにお伝えします。\n\nまた、緊急地震速報が発表された際は地震速報に切り替え、どこよりも早く速報で地震情報・津波情報をお伝えします。\n\n緊急地震速報とは: \nhttps://weathernews.jp/ip/help5/menu_quake_what_eew.html\n緊急地震速報ガイドライン: \nhttps://weathernews.jp/ip/he…",
       "channelTitle": "ウェザーニュース",
       "country": "JP",
@@ -1919,17 +1901,17 @@
       "category": "weather",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/fOnbja6WjkQ/default.jpg?v=6b2f6330"
+          "url": "https://i.ytimg.com/vi/MiSxec1GBy4/default.jpg?v=6b2f63f8"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/fOnbja6WjkQ/mqdefault.jpg?v=6b2f6330"
+          "url": "https://i.ytimg.com/vi/MiSxec1GBy4/mqdefault.jpg?v=6b2f63f8"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/fOnbja6WjkQ/hqdefault.jpg?v=6b2f6330"
+          "url": "https://i.ytimg.com/vi/MiSxec1GBy4/hqdefault.jpg?v=6b2f63f8"
         }
       },
-      "concurrentViewers": 4761,
-      "startedAt": "2026-12-27T10:46:09Z",
+      "concurrentViewers": 1852,
+      "startedAt": "2026-12-27T13:57:34Z",
       "regionRestriction": null
     },
     {
@@ -1952,7 +1934,7 @@
           "url": "https://i.ytimg.com/vi/uLWEssCrXYc/hqdefault.jpg?v=6a16cff0"
         }
       },
-      "concurrentViewers": 920,
+      "concurrentViewers": 279,
       "startedAt": "2026-05-27T11:05:58Z",
       "regionRestriction": null
     }
