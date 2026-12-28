@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T01:58:33.561Z",
+  "generatedAt": "2026-12-28T09:39:16.422Z",
   "streams": [
     {
       "videoId": "53SxFKpbKDE",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "title": "Watch Sky News live",
-      "description": "Watch Sky News live to find out the latest on what is happening around the world and what is coming up throughout the day ⬇️\n\n🔴 Ukraine war latest: Moscow and Kyiv accuse each other of breaching Christmas truce - as UK condemns ex-minister's prosecution - https://news.sky.com/story/ukraine-war-lat…",
+      "description": "Watch Sky News live to find out the latest on what is happening around the world and what is coming up throughout the day ⬇️\n\n🔴 Trump announces US strikes on Cuban drone and missile sites - https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988\n\n\ud83d…",
       "channelTitle": "Sky News",
       "country": "GB",
       "language": "en",
@@ -22,7 +22,7 @@
           "url": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg?v=6ae1adaa"
         }
       },
-      "concurrentViewers": 2377,
+      "concurrentViewers": 10321,
       "startedAt": "2026-10-28T08:10:52Z",
       "regionRestriction": null
     },
@@ -46,7 +46,7 @@
           "url": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg?v=6acce975"
         }
       },
-      "concurrentViewers": 128,
+      "concurrentViewers": 297,
       "startedAt": "2026-10-12T14:09:26Z",
       "regionRestriction": {
         "allowed": [
@@ -74,7 +74,7 @@
           "url": "https://i.ytimg.com/vi/EDbWwVR7i9Q/hqdefault.jpg?v=6b214df3"
         }
       },
-      "concurrentViewers": 1109,
+      "concurrentViewers": 5145,
       "startedAt": "2026-10-12T11:02:06Z",
       "regionRestriction": null
     },
@@ -98,32 +98,56 @@
           "url": "https://i.ytimg.com/vi/3EaWrWqt7dk/hqdefault.jpg?v=6ad0dd19"
         }
       },
-      "concurrentViewers": 5,
+      "concurrentViewers": 626,
       "startedAt": "2026-08-27T12:03:23Z",
       "regionRestriction": null
     },
     {
-      "videoId": "NgpfFUWr7Z0",
+      "videoId": "YMz4PhTk-N8",
+      "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
+      "title": "LIVE: Empty airspace in Cuba after US strike",
+      "description": "Havana airport area appears clear of aircraft on Flightradar24 map after President Trump said the US launched a precision strike against Cuba. Follow our live coverage ➡️ https://reut.rs/4DlQJt3\n \n#cuba #havana #us #trump #live #Reuters #News\n\nKeep up with the latest news from around the world: htt…",
+      "channelTitle": "Reuters",
+      "country": "GB",
+      "language": "en",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/YMz4PhTk-N8/default.jpg?v=6b3222c3"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/YMz4PhTk-N8/mqdefault.jpg?v=6b3222c3"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/YMz4PhTk-N8/hqdefault.jpg?v=6b3222c3"
+        }
+      },
+      "concurrentViewers": 148,
+      "startedAt": "2026-12-28T08:38:13Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "TFySLYy8DZY",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
-      "title": "LIVE: NBC News NOW",
-      "description": "NBC News NOW is live, reporting breaking news and developing stories in real time. We are on the scene, covering the most important stories of the day and taking deep dives on issues you care about.\n\nFor more context and news coverage of the most important stories of our day, click here: https://ww…",
+      "title": "LIVE: U.S. launches ‘precision’ strike against Cuba | NBC News",
+      "description": "Watch live coverage as the U.S. military \"launched a precision strike against Cuba to eliminate its offensive drone and missile program,\" President Donald Trump said in a lengthy statement early Monday.\n\nFor more context and news coverage of the most important stories of our day, click here: https:…",
       "channelTitle": "NBC News",
       "country": "US",
       "language": "en",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/NgpfFUWr7Z0/default.jpg?v=6b2e6965"
+          "url": "https://i.ytimg.com/vi/TFySLYy8DZY/default.jpg?v=6b321a9e"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/NgpfFUWr7Z0/mqdefault.jpg?v=6b2e6965"
+          "url": "https://i.ytimg.com/vi/TFySLYy8DZY/mqdefault.jpg?v=6b321a9e"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/NgpfFUWr7Z0/hqdefault.jpg?v=6b2e6965"
+          "url": "https://i.ytimg.com/vi/TFySLYy8DZY/hqdefault.jpg?v=6b321a9e"
         }
       },
-      "concurrentViewers": 616,
-      "startedAt": "2026-12-25T23:26:43Z",
+      "concurrentViewers": 8748,
+      "startedAt": "2026-12-28T08:17:05Z",
       "regionRestriction": null
     },
     {
@@ -146,31 +170,31 @@
           "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg?v=6adc223c"
         }
       },
-      "concurrentViewers": 884,
+      "concurrentViewers": 2136,
       "startedAt": "2026-10-24T03:13:21Z",
       "regionRestriction": null
     },
     {
       "videoId": "shzHk3RKDpg",
       "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-      "title": "TOP STORIES: NASA spacewalk continues, Israel protest turns violent",
-      "description": "NASA is streaming live coverage as two astronauts prepare for the second in a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops. The loops help regulate temperatures aboard the orbiting laboratory, and one shut down unexpectedl…",
+      "title": "TOP STORIES: 6 injured in shooting at California Sikh temple, Tracking major nor’easter impacts",
+      "description": "Authorities say one person is in custody following a shooting at a Sikh temple in Lathrop, California, on Sunday that left six people injured. The incident occurred at the temple along Manthey Road at approximately 5 p.m. All six victims were transported to hospitals for treatment. Officials have n…",
       "channelTitle": "LiveNOW from FOX",
       "country": "US",
       "language": "en",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/shzHk3RKDpg/default.jpg?v=6b30fd2a"
+          "url": "https://i.ytimg.com/vi/shzHk3RKDpg/default.jpg?v=6b31f452"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/shzHk3RKDpg/mqdefault.jpg?v=6b30fd2a"
+          "url": "https://i.ytimg.com/vi/shzHk3RKDpg/mqdefault.jpg?v=6b31f452"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/shzHk3RKDpg/hqdefault.jpg?v=6b30fd2a"
+          "url": "https://i.ytimg.com/vi/shzHk3RKDpg/hqdefault.jpg?v=6b31f452"
         }
       },
-      "concurrentViewers": 309,
+      "concurrentViewers": 604,
       "startedAt": "2026-12-27T11:59:02Z",
       "regionRestriction": null
     },
@@ -194,8 +218,32 @@
           "url": "https://i.ytimg.com/vi/nHHZxkhB8gA/hqdefault.jpg?v=6b1a991d"
         }
       },
-      "concurrentViewers": 381,
+      "concurrentViewers": 123,
       "startedAt": "2026-12-10T13:04:00Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "F0_tOiQD7t0",
+      "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
+      "title": "LIVE: View from Havana after US launches strikes on Cuba",
+      "description": "Watch a live view from Havana after President Donald Trump said the U.S. launched precision strikes to “eliminate” Cuba’s drone and missile program. Read more here: https://bit.ly/3VOgPEf\n\n#cuba #live #havana",
+      "channelTitle": "Associated Press",
+      "country": "US",
+      "language": "en",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/F0_tOiQD7t0/default.jpg?v=6b322c2d"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/F0_tOiQD7t0/mqdefault.jpg?v=6b322c2d"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/F0_tOiQD7t0/hqdefault.jpg?v=6b322c2d"
+        }
+      },
+      "concurrentViewers": 1007,
+      "startedAt": "2026-12-28T09:31:19Z",
       "regionRestriction": null
     },
     {
@@ -218,7 +266,7 @@
           "url": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg?v=6a2e8319"
         }
       },
-      "concurrentViewers": 1388,
+      "concurrentViewers": 3420,
       "startedAt": "2026-06-14T10:32:22Z",
       "regionRestriction": null
     },
@@ -242,7 +290,7 @@
           "url": "https://i.ytimg.com/vi/9NyxcX3rhQs/hqdefault.jpg?v=693d70bd"
         }
       },
-      "concurrentViewers": 33,
+      "concurrentViewers": 17,
       "startedAt": "2022-11-07T15:56:41Z",
       "regionRestriction": null
     },
@@ -266,7 +314,7 @@
           "url": "https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg?v=640a78c8"
         }
       },
-      "concurrentViewers": 4288,
+      "concurrentViewers": 12386,
       "startedAt": "2023-03-10T00:37:12Z",
       "regionRestriction": {
         "blocked": [
@@ -294,7 +342,7 @@
           "url": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg?v=67ead53f"
         }
       },
-      "concurrentViewers": 328,
+      "concurrentViewers": 430,
       "startedAt": "2025-03-31T17:50:08Z",
       "regionRestriction": null
     },
@@ -318,7 +366,7 @@
           "url": "https://i.ytimg.com/vi/HvZt-nh9sGg/hqdefault.jpg?v=6a15fe65"
         }
       },
-      "concurrentViewers": 720,
+      "concurrentViewers": 1874,
       "startedAt": "2026-05-27T10:26:21Z",
       "regionRestriction": null
     },
@@ -342,7 +390,7 @@
           "url": "https://i.ytimg.com/vi/a47ckXKZjxI/hqdefault.jpg?v=6a1754ab"
         }
       },
-      "concurrentViewers": 3228,
+      "concurrentViewers": 9442,
       "startedAt": "2026-05-27T20:56:27Z",
       "regionRestriction": null
     },
@@ -366,7 +414,7 @@
           "url": "https://i.ytimg.com/vi/pykpO5kQJ98/hqdefault.jpg?v=63eb92d4"
         }
       },
-      "concurrentViewers": 96,
+      "concurrentViewers": 258,
       "startedAt": "2022-12-12T16:50:08Z",
       "regionRestriction": {
         "blocked": [
@@ -394,7 +442,7 @@
           "url": "https://i.ytimg.com/vi/NiRIbKwAejk/hqdefault.jpg?v=63eb9493"
         }
       },
-      "concurrentViewers": 32,
+      "concurrentViewers": 88,
       "startedAt": "2022-09-19T16:38:52Z",
       "regionRestriction": null
     },
@@ -418,7 +466,7 @@
           "url": "https://i.ytimg.com/vi/inJSphFFhaw/hqdefault.jpg?v=6b07c6f2"
         }
       },
-      "concurrentViewers": 146,
+      "concurrentViewers": 423,
       "startedAt": "2026-11-26T05:54:04Z",
       "regionRestriction": null
     },
@@ -433,16 +481,16 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3ce44"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3cea0"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3ce44"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3cea0"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3ce44"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3cea0"
         }
       },
-      "concurrentViewers": 21,
+      "concurrentViewers": 33,
       "startedAt": "2020-11-18T09:26:34Z",
       "regionRestriction": null
     },
@@ -466,39 +514,39 @@
           "url": "https://i.ytimg.com/vi/vfszY1JYbMc/hqdefault.jpg?v=68899881"
         }
       },
-      "concurrentViewers": 319,
+      "concurrentViewers": 378,
       "startedAt": "2025-07-30T04:03:26Z",
       "regionRestriction": null
     },
     {
-      "videoId": "588e14CIBk4",
+      "videoId": "N4gyB1iImWY",
       "channelId": "UCZFMm1mMw0F81Z37aaEzTUA",
-      "title": "Sheikh Hasina In Kolkata LIVE: Sheikh Hasina Lands In Kolkata | Sheikh Hasina News | Bangladesh",
-      "description": "#ndtvlive  #sheikhhasina  #bangladesh  \n \nSheikh Hasina In Kolkata LIVE: Sheikh Hasina Lands In Kolkata | Sheikh Hasina News | Bangladesh\n\n#SheikhHasina #Bangladesh #BangladeshNews #SheikhHasinaLIVE #IndiaBangladesh #BSF #BreakingNews #BangladeshCrisis #ndtvlive \nSheikh Hasina, Sheikh Hasina News, …",
+      "title": "Sheikh Hasina LIVE: Convoy Returns To Kolkata From Petrapole Border | Bangladesh Updates | Kolkata",
+      "description": "#bangladesh  #sheikhhasina  #ndtvlive   #SheikhHasina #SheikhHasinaLIVE #SheikhHasinaConvoy #KolkataNews #PetrapoleBorder #BangladeshNews #IndiaBangladeshBorder #BreakingNews #NDTVLive\nBangladesh will take back its former prime minister Sheikh Hasina only through extradition, Dhaka has conveyed to …",
       "channelTitle": "NDTV",
       "country": "IN",
       "language": "en",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/588e14CIBk4/default.jpg?v=6b31b160"
+          "url": "https://i.ytimg.com/vi/N4gyB1iImWY/default.jpg?v=6b320cd2"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/588e14CIBk4/mqdefault.jpg?v=6b31b160"
+          "url": "https://i.ytimg.com/vi/N4gyB1iImWY/mqdefault.jpg?v=6b320cd2"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/588e14CIBk4/hqdefault.jpg?v=6b31b160"
+          "url": "https://i.ytimg.com/vi/N4gyB1iImWY/hqdefault.jpg?v=6b320cd2"
         }
       },
-      "concurrentViewers": 800,
-      "startedAt": "2026-12-28T00:50:02Z",
+      "concurrentViewers": 174,
+      "startedAt": "2026-12-28T07:14:04Z",
       "regionRestriction": null
     },
     {
       "videoId": "sYZtOFzM78M",
       "channelId": "UCYPvAwZP8pZhSMW8qs7cVCw",
-      "title": "India Today LIVE: Sheikh Hasina Bangladesh Return, Awami League, Kolkata, PM Modi, Rahul, Akhilesh",
-      "description": "India Today LIVE: Sheikh Hasina Bangladesh Return, Awami League, Kolkata, PM Modi, Rahul, Akhilesh\n\nWatch India Today LIVE for the latest developments on Sheikh Hasina's proposed return to Bangladesh and the Awami League's announcement, PM Modi and key political developments, the Coimbatore murder …",
+      "title": "India Today LIVE: Sheikh Hasina Bangladesh Return, US Strikes Cuba, Awami League, Kolkata, Modi News",
+      "description": "India Today LIVE: Sheikh Hasina Bangladesh Return, US Strikes Cuba, Awami League, Kolkata, Modi News\n\nWatch India Today LIVE for the latest developments on Sheikh Hasina's proposed return to Bangladesh and the Awami League's announcement, PM Modi and key political developments, the Coimbatore murde…",
       "channelTitle": "India Today",
       "country": "IN",
       "language": "en",
@@ -514,15 +562,15 @@
           "url": "https://i.ytimg.com/vi/sYZtOFzM78M/hqdefault.jpg?v=6a1d8502"
         }
       },
-      "concurrentViewers": 784,
+      "concurrentViewers": 1102,
       "startedAt": "2022-12-28T07:43:19Z",
       "regionRestriction": null
     },
     {
       "videoId": "Nq2wYlWFucg",
       "channelId": "UCt4t-jeY85JegMlZ-E5UWtA",
-      "title": "Aaj Tak LIVE TV: Sheikh Hasina Bangladesh Return Live Updates | UP Election | PM Modi | Hindi News",
-      "description": "शेख हसीना की घर वापसी की तैयारी, भारत से कुछ ही देर में हो सकती हैं रवाना, बेनापोल बॉर्डर पर बांग्लादेश सेना अलर्ट, रवानगी से पहले पूर्व प्रधानमंत्री का ऑडियो संदेश, बोलीं- आज मैं आ रही हूं.\n\nबांग्लादेश में हिंसा का नया दौर, चटगांव में दो आवामी कार्यकर्ताओं की हत्या, राजबाड़ी इलाके में प्रदर्शन के …",
+      "title": "Aaj Tak LIVE TV: Sheikh Hasina | America Attack on Cuba | Rahul Gandhi | PM Modi | Hindi News",
+      "description": "बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने अपने देश लौटने की कोशिश की डेडलाइन बदल दी है. वह पेट्रापोल-बेनापोल बॉर्डर पर जीरो लाइन के पास पहुंची थीं, लेकिन वहां कथित तौर पर पत्थरबाजी के बाद उन्हें भारत की तरफ लौटना पड़ा. उनका काफिला वापस होल्डिंग कैंप पहुंच गया.\n\nबांग्लादेश में हिंसा का नया दौर, …",
       "channelTitle": "Aaj Tak",
       "country": "IN",
       "language": "hi",
@@ -538,7 +586,7 @@
           "url": "https://i.ytimg.com/vi/Nq2wYlWFucg/hqdefault.jpg?v=69f08c98"
         }
       },
-      "concurrentViewers": 16588,
+      "concurrentViewers": 20671,
       "startedAt": "2022-11-20T19:08:04Z",
       "regionRestriction": null
     },
@@ -562,7 +610,7 @@
           "url": "https://i.ytimg.com/vi/-PWMxjBgr0k/hqdefault.jpg?v=6acf6a08"
         }
       },
-      "concurrentViewers": 1715,
+      "concurrentViewers": 848,
       "startedAt": "2026-10-14T11:40:32Z",
       "regionRestriction": null
     },
@@ -586,7 +634,7 @@
           "url": "https://i.ytimg.com/vi/0i7n3r01L2U/hqdefault.jpg?v=6a7e6d5c"
         }
       },
-      "concurrentViewers": 153,
+      "concurrentViewers": 216,
       "startedAt": "2026-08-14T01:21:12Z",
       "regionRestriction": null
     },
@@ -610,7 +658,7 @@
           "url": "https://i.ytimg.com/vi/vOTiJkg1voo/hqdefault.jpg?v=66d66096"
         }
       },
-      "concurrentViewers": 2170,
+      "concurrentViewers": 2013,
       "startedAt": "2022-02-20T00:57:03Z",
       "regionRestriction": null
     },
@@ -634,7 +682,7 @@
           "url": "https://i.ytimg.com/vi/bNyUyrR0PHo/hqdefault.jpg?v=6b00a693"
         }
       },
-      "concurrentViewers": 20516,
+      "concurrentViewers": 34595,
       "startedAt": "2022-11-25T20:04:59Z",
       "regionRestriction": {
         "blocked": [
@@ -662,7 +710,7 @@
           "url": "https://i.ytimg.com/vi/n7eQejkXbnM/hqdefault.jpg?v=69f00ca6"
         }
       },
-      "concurrentViewers": 14579,
+      "concurrentViewers": 20617,
       "startedAt": "2025-01-16T09:55:40Z",
       "regionRestriction": null
     },
@@ -686,7 +734,7 @@
           "url": "https://i.ytimg.com/vi/f6VpkfV7m4Y/hqdefault.jpg?v=6a7c5cd7"
         }
       },
-      "concurrentViewers": 56,
+      "concurrentViewers": 209,
       "startedAt": "2022-11-26T10:31:33Z",
       "regionRestriction": null
     },
@@ -710,7 +758,7 @@
           "url": "https://i.ytimg.com/vi/ppgTP8xQQsM/hqdefault.jpg?v=6a392469"
         }
       },
-      "concurrentViewers": 1679,
+      "concurrentViewers": 2766,
       "startedAt": "2026-06-22T12:03:38Z",
       "regionRestriction": null
     },
@@ -718,7 +766,7 @@
       "videoId": "O1pGmVtj2Y8",
       "channelId": "UCelk6aHijZq-GJBBB9YpReA",
       "title": "| BBC News Arabic Live | البث الحي لبي بي سي نيوز عربي|",
-      "description": "آخر التطورات من بي بي سي نيوز عربي:\n🔴وزير خارجية السودان يعلن استدعاء سفيره لدى إثيوبيا للتشاور\n🔴مناصرو حزب الله يقطعون الطرق في بيروت بعد انتهاء مراسم تشييع قائده العسكري\n🔴غارات إسرائيلية على البقاع  والرئيس اللبناني يصفها بالتصعيد الخطير وخرق للاتفاقات \n🔴 مطار بيروت يستأنف الرحلات بعد تعليق ح…",
+      "description": "آخر التطورات من بي بي سي نيوز عربي:\n🔴 دوي ثلاثة انفجارات متلاحقة في الضاحية الجنوبية لبيروت والجيش الإسرائيلي ينفي شن غارات على المنطقة\n🔴 حزب الله يقول إن الانفجارات التي شهدتها الضاحية الجنوبية في بيروت سببها حريق في مصنع للأحذية\n🔴 السودان يستدعي سفيره لدى إثيوبيا للتشاور وست دول عربية وإسلامية…",
       "channelTitle": "BBC News عربي",
       "country": "GB",
       "language": "ar",
@@ -734,7 +782,7 @@
           "url": "https://i.ytimg.com/vi/O1pGmVtj2Y8/hqdefault.jpg?v=6ae74958"
         }
       },
-      "concurrentViewers": 132,
+      "concurrentViewers": 241,
       "startedAt": "2026-01-08T12:30:32Z",
       "regionRestriction": null
     },
@@ -758,7 +806,7 @@
           "url": "https://i.ytimg.com/vi/93g513Uth98/hqdefault.jpg?v=6a168b65"
         }
       },
-      "concurrentViewers": 445,
+      "concurrentViewers": 1299,
       "startedAt": "2026-05-27T10:26:26Z",
       "regionRestriction": null
     },
@@ -782,7 +830,7 @@
           "url": "https://i.ytimg.com/vi/AGkp2AL8e7o/hqdefault.jpg?v=67ed3ec4"
         }
       },
-      "concurrentViewers": 57,
+      "concurrentViewers": 85,
       "startedAt": "2025-04-02T13:57:36Z",
       "regionRestriction": null
     },
@@ -806,7 +854,7 @@
           "url": "https://i.ytimg.com/vi/b-fcHOnDXDc/hqdefault.jpg?v=6b002e52"
         }
       },
-      "concurrentViewers": 16,
+      "concurrentViewers": 47,
       "startedAt": "2026-11-20T11:28:19Z",
       "regionRestriction": null
     },
@@ -830,7 +878,7 @@
           "url": "https://i.ytimg.com/vi/Qr61waJ6AZg/hqdefault.jpg?v=69f8aafe"
         }
       },
-      "concurrentViewers": 297,
+      "concurrentViewers": 284,
       "startedAt": "2025-10-17T19:12:26Z",
       "regionRestriction": null
     },
@@ -854,7 +902,7 @@
           "url": "https://i.ytimg.com/vi/yZh3xsFqCt8/hqdefault.jpg?v=69f0f7c0"
         }
       },
-      "concurrentViewers": 1086,
+      "concurrentViewers": 304,
       "startedAt": "2026-04-28T18:12:42Z",
       "regionRestriction": null
     },
@@ -878,7 +926,7 @@
           "url": "https://i.ytimg.com/vi/zTv0hCakAhg/hqdefault.jpg?v=6a168b14"
         }
       },
-      "concurrentViewers": 333,
+      "concurrentViewers": 362,
       "startedAt": "2026-05-27T10:26:39Z",
       "regionRestriction": null
     },
@@ -902,7 +950,7 @@
           "url": "https://i.ytimg.com/vi/O9mOtdZ-nSk/hqdefault.jpg?v=641883d2"
         }
       },
-      "concurrentViewers": 39,
+      "concurrentViewers": 68,
       "startedAt": "2022-11-17T08:47:07Z",
       "regionRestriction": null
     },
@@ -926,14 +974,14 @@
           "url": "https://i.ytimg.com/vi/b4tE5aKhtlg/hqdefault.jpg?v=69b8528d"
         }
       },
-      "concurrentViewers": 1419,
+      "concurrentViewers": 9362,
       "startedAt": "2026-03-16T19:01:38Z",
       "regionRestriction": null
     },
     {
       "videoId": "MYZi0THS3B0",
       "channelId": "UC2Xq2PK-got3Rtz9ZJ32hLQ",
-      "title": "🔴 NOTICIAS CARACOL EN VIVO",
+      "title": "🔴 NOTICIAS CARACOL EN VIVO | CUBRIMIENTO ESPECIAL ATAQUE DE EE. UU. A CUBA",
       "description": "Siga todos los hechos nacionales e internacionales en Noticias Caracol y Noticias Caracol EN VIVO. Noticias Caracol, primero la gente. \n\n👉 Suscríbete a nuestro canal en YouTube:    / @noticiascaracol  \r\n\r\nMás información en: https://www.noticiascaracol.com/\r\nSíganos en WhatsApp: https://acortar.li…",
       "channelTitle": "Noticias Caracol",
       "country": "CO",
@@ -950,15 +998,9 @@
           "url": "https://i.ytimg.com/vi/MYZi0THS3B0/hqdefault.jpg?v=6ae13e0b"
         }
       },
-      "concurrentViewers": 17726,
+      "concurrentViewers": 1384,
       "startedAt": "2026-10-27T15:09:51Z",
-      "regionRestriction": {
-        "blocked": [
-          "CA",
-          "PR",
-          "US"
-        ]
-      }
+      "regionRestriction": null
     },
     {
       "videoId": "oPy8a-TCjzA",
@@ -980,7 +1022,7 @@
           "url": "https://i.ytimg.com/vi/oPy8a-TCjzA/hqdefault.jpg?v=6b2c3ef3"
         }
       },
-      "concurrentViewers": 2248,
+      "concurrentViewers": 799,
       "startedAt": "2026-07-10T12:43:48Z",
       "regionRestriction": null
     },
@@ -1004,7 +1046,7 @@
           "url": "https://i.ytimg.com/vi/cb12KmMMDJA/hqdefault.jpg?v=6b2bed8d"
         }
       },
-      "concurrentViewers": 50992,
+      "concurrentViewers": 53011,
       "startedAt": "2023-10-01T19:56:54Z",
       "regionRestriction": null
     },
@@ -1028,32 +1070,32 @@
           "url": "https://i.ytimg.com/vi/rZtTUCxpPuI/hqdefault.jpg?v=6af4afa1"
         }
       },
-      "concurrentViewers": 35529,
+      "concurrentViewers": 16771,
       "startedAt": "2026-10-30T06:43:19Z",
       "regionRestriction": null
     },
     {
-      "videoId": "ijh8g_aBBVU",
+      "videoId": "2XfUZgVdWDY",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: O INÍCIO DO FIM DA ERA TRUMP? | WW ESPECIAL - 27/12/2026",
-      "description": "Assista AO VIVO ao WW Especial deste domingo, 27 de dezembro de 2026. #CNNBrasil \n\nParticipam deste episódio Clifford Young, presidente da Ipsos nos EUA, Denilde Holzhacker, professor de Relações Internacionais da ESPM, e Feliciano de Sá Guimarães, professor de Relações Internacionais da USP. \n\nIns…",
+      "title": "🚨TRUMP ANUNCIA ATAQUE MILITAR DOS EUA CONTRA CUBA - CNN NOVO DIA",
+      "description": "Assista AO VIVO ao CNN Novo Dia desta segunda-feira, 28 de dezembro de 2026. #CNNBrasil \n\nInscreva-se no canal da CNN Brasil no YouTube.\n\nACOMPANHE A CNN BRASIL TAMBÉM NAS OUTRAS PLATAFORMAS:\n\nSite: https://www.cnnbrasil.com.br/\nPodcasts: https://www.cnnbrasil.com.br/podcasts/\nNewsletters: https://…",
       "channelTitle": "CNN Brasil",
       "country": "BR",
       "language": "pt",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/ijh8g_aBBVU/default.jpg?v=6b2b9c13"
+          "url": "https://i.ytimg.com/vi/2XfUZgVdWDY/default.jpg?v=6b3229dd"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/ijh8g_aBBVU/mqdefault.jpg?v=6b2b9c13"
+          "url": "https://i.ytimg.com/vi/2XfUZgVdWDY/mqdefault.jpg?v=6b3229dd"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/ijh8g_aBBVU/hqdefault.jpg?v=6b2b9c13"
+          "url": "https://i.ytimg.com/vi/2XfUZgVdWDY/hqdefault.jpg?v=6b3229dd"
         }
       },
-      "concurrentViewers": 3066,
-      "startedAt": "2026-12-28T00:50:49Z",
+      "concurrentViewers": 19584,
+      "startedAt": "2026-12-28T08:50:15Z",
       "regionRestriction": null
     },
     {
@@ -1076,63 +1118,81 @@
           "url": "https://i.ytimg.com/vi/8zTfUXSf9WI/hqdefault.jpg?v=6b303ac5"
         }
       },
-      "concurrentViewers": 4055,
+      "concurrentViewers": 1860,
       "startedAt": "2026-12-26T22:07:47Z",
       "regionRestriction": null
     },
     {
-      "videoId": "eTz4XgOQaAE",
+      "videoId": "z1izx0caSRE",
       "channelId": "UCP391YRAjSOdM_bwievgaZA",
-      "title": "Jovem Pan News Av. Paulista | AO VIVO",
-      "description": "Baixe o app Panflix: https://www.panflix.com.br/\n\nInscreva-se no nosso canal:\nhttps://www.youtube.com/c/jovempannews\n\nSiga o canal \"Jovem Pan News\" no WhatsApp:\nhttps://whatsapp.com/channel/0029VaAxUvrGJP8Fz9QZH93S\n\nEntre no nosso site:\nhttp://jovempan.com.br/\n\nFacebook:\nhttps://www.facebook.com/jo…",
+      "title": "JORNAL DA MANHÃ - 1ª EDIÇÃO - 28/12/2026",
+      "description": "Canal no WhatsApp: \nhttps://whatsapp.com/channel/0029VaAx...\n\nBaixe o app Panflix: https://www.panflix.com.br/\n\nInscreva-se no nosso canal:\nhttps://www.youtube.com/c/jovempannews\n\nEntre no nosso site:\nhttp://jovempan.com.br/\n\nFacebook:\nhttps://www.facebook.com/jovempannews\n\nSiga no Twitter:\nhttps:/…",
       "channelTitle": "Jovem Pan News",
       "country": "BR",
       "language": "pt",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/eTz4XgOQaAE/default.jpg?v=658ae6ef"
+          "url": "https://i.ytimg.com/vi/z1izx0caSRE/default.jpg?v=6b31afe1"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/eTz4XgOQaAE/mqdefault.jpg?v=658ae6ef"
+          "url": "https://i.ytimg.com/vi/z1izx0caSRE/mqdefault.jpg?v=6b31afe1"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/eTz4XgOQaAE/hqdefault.jpg?v=658ae6ef"
+          "url": "https://i.ytimg.com/vi/z1izx0caSRE/hqdefault.jpg?v=6b31afe1"
         }
       },
-      "concurrentViewers": 69,
-      "startedAt": "2023-12-22T22:38:33Z",
+      "concurrentViewers": 12697,
+      "startedAt": "2026-12-28T07:55:47Z",
       "regionRestriction": null
     },
     {
-      "videoId": "ulN840tmEWM",
+      "videoId": "xEmqi2StXwo",
       "channelId": "UCZMsvbAhhRblVGXmEXW8TSA",
-      "title": "ZEITENWENDE BEI MIGRATION: Pässe im Müll ‒ Erstmals Mutter mit Kind nach Syrien abgeschoben | LIVE",
-      "description": "ZEITENWENDE BEI MIGRATION: Pässe im Müll ‒ Erstmals Mutter mit Kind nach Syrien abgeschoben | LIVE\n\nDie Zurückweisung einer syrischen Mutter und ihrer vierjährigen Tochter sorgt für eine politische Debatte. Nach sechs Wochen im Transitbereich des Münchner Flughafens wurden beide nach Damaskus zurüc…",
+      "title": "KUBA-PAUKENSCHLAG: Trump verkündet US-Militärschlag! Eskalation in der Karibik LIVESTREAM",
+      "description": "KUBA-PAUKENSCHLAG: Trump verkündet US-Militärschlag! Eskalation in der Karibik LIVESTREAM\n\nEskalation in der Karibik: Nach Angaben von US-Präsident Donald Trump hat das amerikanische Militär Kuba angegriffen. Bei einem Präzisionsschlag sollen eine Militäreinrichtung und eine Marinewerft im Hafen vo…",
       "channelTitle": "WELT Nachrichtensender",
       "country": "DE",
       "language": "de",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/ulN840tmEWM/default.jpg?v=6b3132f7"
+          "url": "https://i.ytimg.com/vi/xEmqi2StXwo/default.jpg?v=6b3217b8"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/ulN840tmEWM/mqdefault.jpg?v=6b3132f7"
+          "url": "https://i.ytimg.com/vi/xEmqi2StXwo/mqdefault.jpg?v=6b3217b8"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/ulN840tmEWM/hqdefault.jpg?v=6b3132f7"
+          "url": "https://i.ytimg.com/vi/xEmqi2StXwo/hqdefault.jpg?v=6b3217b8"
         }
       },
-      "concurrentViewers": 352,
-      "startedAt": "2026-12-27T15:59:25Z",
-      "regionRestriction": {
-        "allowed": [
-          "AT",
-          "CH",
-          "DE"
-        ]
-      }
+      "concurrentViewers": 7592,
+      "startedAt": "2026-12-28T06:50:20Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "nHS0TVsAybo",
+      "channelId": "UCwyiPnNlT8UABRmGmU0T9jg",
+      "title": "US-Präsident Donald Trump hat Kuba angegriffen - Sondersendung",
+      "description": "Nach eigenen Angaben nach US-Präsident Donald Trump hat das US-Militär Kuba angegriffen. Trump nannte es einen Präzisionsschlag.\n\n__\n\n👉 phoenix abonnieren: https://www.youtube.com/@phoenix?sub_confirmation=1\n\nFolgt phoenix auf Social Media:\n► Instagram: https://www.instagram.com/phoenix_de/\n► Face…",
+      "channelTitle": "phoenix",
+      "country": "DE",
+      "language": "de",
+      "category": "politics",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/nHS0TVsAybo/default.jpg?v=6b32200f"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/nHS0TVsAybo/mqdefault.jpg?v=6b32200f"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/nHS0TVsAybo/hqdefault.jpg?v=6b32200f"
+        }
+      },
+      "concurrentViewers": 5429,
+      "startedAt": "2026-12-28T08:52:16Z",
+      "regionRestriction": null
     },
     {
       "videoId": "C15czQgHSrE",
@@ -1145,23 +1205,23 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/C15czQgHSrE/default.jpg?v=6b2e858b"
+          "url": "https://i.ytimg.com/vi/C15czQgHSrE/default.jpg?v=6b32026d"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/C15czQgHSrE/mqdefault.jpg?v=6b2e858b"
+          "url": "https://i.ytimg.com/vi/C15czQgHSrE/mqdefault.jpg?v=6b32026d"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/C15czQgHSrE/hqdefault.jpg?v=6b2e858b"
+          "url": "https://i.ytimg.com/vi/C15czQgHSrE/hqdefault.jpg?v=6b32026d"
         }
       },
-      "concurrentViewers": 11,
+      "concurrentViewers": 27,
       "startedAt": "2026-10-08T09:17:34Z",
       "regionRestriction": null
     },
     {
       "videoId": "NG7ZX42nZKc",
       "channelId": "UCO6K_kkdP-lnSCiO3tPx7WA",
-      "title": "🔴 franceinfo EN DIRECT : l’actualité en continu 24h/24",
+      "title": "🔴 franceinfo EN DIRECT : édition spéciale sur la frappe américaine contre Cuba",
       "description": "Suivez toute l'actualité sur https://www.franceinfo.fr\n\nDisponible 24h/24 et 7j/7 sur le canal 16 de la TNT, sur les box, et sur tous les écrans numériques, la chaîne TV d’information en continu franceinfo propose des émissions diffusées simultanément à la radio sur certaines tranches horaires, des…",
       "channelTitle": "franceinfo",
       "country": "FR",
@@ -1178,7 +1238,7 @@
           "url": "https://i.ytimg.com/vi/NG7ZX42nZKc/hqdefault.jpg?v=6b26dd7b"
         }
       },
-      "concurrentViewers": 633,
+      "concurrentViewers": 3511,
       "startedAt": "2025-10-14T03:02:58Z",
       "regionRestriction": null
     },
@@ -1202,7 +1262,7 @@
           "url": "https://i.ytimg.com/vi/wQyRme4Sans/hqdefault.jpg?v=6b0752b7"
         }
       },
-      "concurrentViewers": 1146,
+      "concurrentViewers": 5815,
       "startedAt": "2026-11-25T21:30:56Z",
       "regionRestriction": null
     },
@@ -1226,7 +1286,7 @@
           "url": "https://i.ytimg.com/vi/RNVNlJSUFoE/hqdefault.jpg?v=694fd5fd"
         }
       },
-      "concurrentViewers": 439,
+      "concurrentViewers": 4368,
       "startedAt": "2024-08-19T09:17:49Z",
       "regionRestriction": null
     },
@@ -1250,15 +1310,39 @@
           "url": "https://i.ytimg.com/vi/6N8_r2uwLEc/hqdefault.jpg?v=68b9591b"
         }
       },
-      "concurrentViewers": 5020,
+      "concurrentViewers": 14447,
       "startedAt": "2025-09-04T09:15:42Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "pwgEW_xx3n0",
+      "channelId": "UCRWFSbif-RFENbBrSiez1DA",
+      "title": "Sheikh Hasina Bangladesh Return News LIVE: Border पर झंडा छूकर वापस लौटीं शेख हसीना! | Breaking",
+      "description": "Sheikh Hasina Bangladesh Return News LIVE: Border पर झंडा छूकर वापस लौटीं शेख हसीना! | Breaking \n\nबांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की वतन वापसी को लेकर भारत-बांग्लादेश सीमा पर हलचल तेज हो गई है.. कोलकाता से बेनापोल बॉर्डर की ओर बढ़ते काफिले के बीच बांग्लादेश सरकार ने सख्त रुख अपनाया है। ढ…",
+      "channelTitle": "ABP NEWS",
+      "country": "IN",
+      "language": "hi",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/pwgEW_xx3n0/default.jpg?v=6b3227cb"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/pwgEW_xx3n0/mqdefault.jpg?v=6b3227cb"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/pwgEW_xx3n0/hqdefault.jpg?v=6b3227cb"
+        }
+      },
+      "concurrentViewers": 726,
+      "startedAt": "2026-12-28T09:13:49Z",
       "regionRestriction": null
     },
     {
       "videoId": "YIkoXVyVOSI",
       "channelId": "UCttspZesZIDEwwpVIgoZtWQ",
-      "title": "India TV LIVE: Bangladesh Violence | Sheikh Hasina Return To Bangladesh | UP Election 2027 | CM Yogi",
-      "description": "India TV LIVE: Bangladesh Violence | Sheikh Hasina Return To Bangladesh | UP Election 2027 | CM Yogi \n\nबांग्लादेश की पूर्व पीएम शेख हसीना की वतन वापसी का काउंटडाउन शुरू... पेट्रापोल-बेनापोल लैंड बॉर्डर के रास्ते देश में करेंगी प्रवेश... शेख हसीना की वापसी के विरोध में ढाका में निकाला गया मशाल जुलूस…",
+      "title": "India TV LIVE: Kahani Kursi Ki LIVE | Sheikh Hasina Return | America Attack On Cuba | Bangladesh",
+      "description": "India TV LIVE: Kahani Kursi Ki LIVE | Sheikh Hasina Return | Bangladesh | UP Election 2027 \n\nबांग्लादेश की पूर्व पीएम शेख हसीना की वतन वापसी का काउंटडाउन शुरू... पेट्रापोल-बेनापोल लैंड बॉर्डर के रास्ते देश में करेंगी प्रवेश... शेख हसीना की वापसी के विरोध में ढाका में निकाला गया मशाल जुलूस... जेसोर …",
       "channelTitle": "IndiaTV",
       "country": "IN",
       "language": "hi",
@@ -1274,15 +1358,15 @@
           "url": "https://i.ytimg.com/vi/YIkoXVyVOSI/hqdefault.jpg?v=6a88f3f9"
         }
       },
-      "concurrentViewers": 6658,
+      "concurrentViewers": 7273,
       "startedAt": "2026-08-22T00:59:10Z",
       "regionRestriction": null
     },
     {
       "videoId": "Io-G_aiF8HA",
       "channelId": "UCPP3etACgdUWvizcES1dJ8Q",
-      "title": "🔴News18 India LIVE TV: Sheikh Hasina Return To Bangladesh | PM Modi | Rahul Gandhi | UP Election",
-      "description": "🔴News18 India LIVE TV: Sheikh Hasina Return To Bangladesh | PM Modi | Rahul Gandhi | UP Election\n\nशेख हसीना के 28 दिसंबर को बांग्लादेश लौटने के ऐलान से पहले देश में तनाव बढ़ गया है. ढाका में राष्ट्रपति भवन के पास देसी बम फेंके गए, जबकि शरियतपुर में BNP और अवामी लीग समर्थकों की झड़प में एक कार्यकर्…",
+      "title": "🔴News18 India LIVE TV: Sheikh Hasina Return To Bangladesh | PM Modi | US strikes Cuba l UP Election",
+      "description": "🔴News18 India LIVE TV: Sheikh Hasina Return To Bangladesh | PM Modi | US strikes Cuba l UP Election\nSheikh Hasina Return Live Updates : बांग्लादेश ने नहीं दी शेख हसीना को एंट्री\n\nBangladesh did not grant entry to Sheikh Hasina.\n\n\nअमेरिका ने क्यूबा पर सैन्य हमला कर दिया है. राष्ट्रपति डोनाल्ड ट्रंप…",
       "channelTitle": "News18 India",
       "country": "IN",
       "language": "hi",
@@ -1298,32 +1382,32 @@
           "url": "https://i.ytimg.com/vi/Io-G_aiF8HA/hqdefault.jpg?v=6b315a20"
         }
       },
-      "concurrentViewers": 1834,
+      "concurrentViewers": 1836,
       "startedAt": "2024-11-01T12:49:51Z",
       "regionRestriction": null
     },
     {
-      "videoId": "Ek5ajCx9mNg",
+      "videoId": "eaguwBJteGY",
       "channelId": "UCOutOIcn_oho8pyVN3Ng-Pg",
-      "title": "Sheikh Hasina Bangladesh Return News: शेख हसीना के Border पहुंचते ही बमबारी शुरू! | TV9 | TOP News",
-      "description": "#SheikhHasina #Bangladesh #SheikhHasinaReturn #BangladeshCrisis #BangladeshBorder #Bombing #BangladeshNews #MuhammadYunus #TariqueRahman #BreakingNews #TopNews #TV9Bharatvarsh #TV9Cut ##gaurav.dixit@tv9.com## \n#TV9Cut\n \nSheikh Hasina Bangladesh Return News: शेख हसीना के Border पहुंचते ही बमबारी शुर…",
+      "title": "America Attack On Cuba : क्‍यूबा पर हमला अमेरिका Vs रूस+चीन I Cuba President I Trump | US Cuba War",
+      "description": "#AmericaAttackOnCuba #USvsRussiaChina #DonaldTrump #MiguelDiazCanel #HavanaStrike #USCubaWar #Geopolitics #BreakingNews #TV9Bharatvarsh \n\nAmerica Attack On Cuba : क्‍यूबा पर हमला अमेरिका Vs रूस+चीन I Cuba President I Trump | US Cuba War \n\nUS attack on Cuba, America vs Russia China, Donald Trump Cub…",
       "channelTitle": "TV9 Bharatvarsh",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/Ek5ajCx9mNg/default.jpg?v=6b31b88f"
+          "url": "https://i.ytimg.com/vi/eaguwBJteGY/default.jpg?v=6b32250d"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/Ek5ajCx9mNg/mqdefault.jpg?v=6b31b88f"
+          "url": "https://i.ytimg.com/vi/eaguwBJteGY/mqdefault.jpg?v=6b32250d"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/Ek5ajCx9mNg/hqdefault.jpg?v=6b31b88f"
+          "url": "https://i.ytimg.com/vi/eaguwBJteGY/hqdefault.jpg?v=6b32250d"
         }
       },
-      "concurrentViewers": 1434,
-      "startedAt": "2026-12-28T01:29:31Z",
+      "concurrentViewers": 939,
+      "startedAt": "2026-12-28T09:03:40Z",
       "regionRestriction": null
     },
     {
@@ -1346,32 +1430,32 @@
           "url": "https://i.ytimg.com/vi/6D4cOhEME_4/hqdefault.jpg?v=6b312e2f"
         }
       },
-      "concurrentViewers": 1605,
+      "concurrentViewers": 557,
       "startedAt": "2026-12-27T23:27:23Z",
       "regionRestriction": null
     },
     {
-      "videoId": "ZZ5pCiwjEgk",
+      "videoId": "66eO_Z28LKY",
       "channelId": "UCIvaYmXn910QMdemBG3v1pQ",
-      "title": "Today Big Breaking News LIVE : अभी 100 बड़ी खबरें LIVE | Sheikh Hasina | Bangladesh | UP Election",
-      "description": "Today Big Breaking News LIVE : अभी 100 बड़ी खबरें LIVE | Sheikh Hasina | Bangladesh | UP Election \n\n#ZeeNewsLive #ZeeNews #PMModi #UPElection2027 #CMYogi #AkhileshYadav #RahulGandhi #SheikhHasina #SheikhHasinaReturn #AwamiLeague #TariqueRahman #BangladeshNews #Pakistan #AsimMunir #ShehbazSharif #Ze…",
+      "title": "Sheikh Hasina Bangladesh Return News LIVE: हसीना को रोकने के लिए पहुंचे बख्तरबंद टैंक | Breaking",
+      "description": "#sheikhhasina #bangladeshviolence #sheikhhasinareturn\nबांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की वापसी को लेकर भारत-बांग्लादेश सीमा पर सुरक्षा कड़ी कर दी गई है. पेट्रापोल-बेनापोल बॉर्डर पर दोनों देशों ने जवानों की तैनाती की है. वहीं, बांग्लादेश के प्रधानमंत्री तारिक रहमान ने आज 11 बजे एक सर्वदली…",
       "channelTitle": "Zee News",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/ZZ5pCiwjEgk/default.jpg?v=6b31b58d"
+          "url": "https://i.ytimg.com/vi/66eO_Z28LKY/default.jpg?v=6b31eb6e"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/ZZ5pCiwjEgk/mqdefault.jpg?v=6b31b58d"
+          "url": "https://i.ytimg.com/vi/66eO_Z28LKY/mqdefault.jpg?v=6b31eb6e"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/ZZ5pCiwjEgk/hqdefault.jpg?v=6b31b58d"
+          "url": "https://i.ytimg.com/vi/66eO_Z28LKY/hqdefault.jpg?v=6b31eb6e"
         }
       },
-      "concurrentViewers": 297,
-      "startedAt": "2026-12-28T01:04:57Z",
+      "concurrentViewers": 181,
+      "startedAt": "2026-12-28T05:06:40Z",
       "regionRestriction": null
     },
     {
@@ -1394,7 +1478,7 @@
           "url": "https://i.ytimg.com/vi/qD6GkaU2lD0/hqdefault.jpg?v=69e1e755"
         }
       },
-      "concurrentViewers": 215,
+      "concurrentViewers": 456,
       "startedAt": "2026-04-17T07:55:31Z",
       "regionRestriction": null
     },
@@ -1418,7 +1502,7 @@
           "url": "https://i.ytimg.com/vi/t3fvgmDDmdc/hqdefault.jpg?v=6a529394"
         }
       },
-      "concurrentViewers": 3326,
+      "concurrentViewers": 7029,
       "startedAt": "2026-06-23T19:31:16Z",
       "regionRestriction": {
         "blocked": [
@@ -1446,7 +1530,7 @@
           "url": "https://i.ytimg.com/vi/aiod9yHW7kU/hqdefault.jpg?v=6b086ef3"
         }
       },
-      "concurrentViewers": 364,
+      "concurrentViewers": 1095,
       "startedAt": "2026-11-26T11:27:28Z",
       "regionRestriction": {
         "blocked": [
@@ -1474,7 +1558,7 @@
           "url": "https://i.ytimg.com/vi/oMEN4rhz-Zc/hqdefault.jpg?v=6b2b9c72"
         }
       },
-      "concurrentViewers": 1966,
+      "concurrentViewers": 3274,
       "startedAt": "2026-12-23T10:04:06Z",
       "regionRestriction": {
         "blocked": [
@@ -1502,7 +1586,7 @@
           "url": "https://i.ytimg.com/vi/DOOrIxw5xOw/hqdefault.jpg?v=6a0e972c"
         }
       },
-      "concurrentViewers": 6718,
+      "concurrentViewers": 4847,
       "startedAt": "2024-02-06T12:37:34Z",
       "regionRestriction": null
     },
@@ -1526,7 +1610,7 @@
           "url": "https://i.ytimg.com/vi/tiIOHgDI3Ow/hqdefault.jpg?v=6ae6ebab"
         }
       },
-      "concurrentViewers": 1933,
+      "concurrentViewers": 1816,
       "startedAt": "2026-11-01T07:38:57Z",
       "regionRestriction": null
     },
@@ -1550,56 +1634,56 @@
           "url": "https://i.ytimg.com/vi/dzolfwJqS-E/hqdefault.jpg?v=6b1b69fc"
         }
       },
-      "concurrentViewers": 4612,
+      "concurrentViewers": 5247,
       "startedAt": "2026-12-11T03:23:18Z",
       "regionRestriction": null
     },
     {
-      "videoId": "SubCUVsrfoI",
+      "videoId": "apyUjhx2hsE",
       "channelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-      "title": "【ライブ】12/28 昼ニュースまとめ 最新情報を厳選してお届け  ANN/テレ朝【LIVE】",
-      "description": "■テレ朝NEWS24 日本のニュースを24時間配信\r\nhttps://youtube.com/live/coYw-eVU0Ks\r\n\r\n■テレ朝ニュース公式HP\r\nhttps://news.tv-asahi.co.jp/\r\n\r\n#ニュース #ライブ #ann",
+      "title": "【速報】アメリカ キューバ軍事施設など攻撃　トランプ大統領がSNSに投稿【最新情報まとめ】(2026年12月28日) ANN/テレ朝 LIVE",
+      "description": "アメリカのトランプ大統領は自身のSNSにアメリカ軍がキューバに対して軍事攻撃を開始したと投稿しました。関連するニュースをまとめて配信します。\n\nアメリカがキューバを攻撃したとの報道を受けて外国為替市場で円安が進み、円相場は1ドル＝162円台後半まで下落しています。\n\n　外国為替市場の円相場は日米による為替介入のあった7月30日以来、約5カ月ぶりに1ドル＝162円台後半を付けました。\n\n　アメリカがキューバを攻撃したとの報道を受け、地政学リスクを回避するためにドルが買われているとみられます。\n\n　市場関係者はこの後、アメリカが本格的な軍事行動に踏み切るなどすれば、さらに円安は進行するとして注視…",
       "channelTitle": "ANNnewsCH",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/SubCUVsrfoI/default.jpg?v=6b2f1815"
+          "url": "https://i.ytimg.com/vi/apyUjhx2hsE/default.jpg?v=6b3214e3"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/SubCUVsrfoI/mqdefault.jpg?v=6b2f1815"
+          "url": "https://i.ytimg.com/vi/apyUjhx2hsE/mqdefault.jpg?v=6b3214e3"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/SubCUVsrfoI/hqdefault.jpg?v=6b2f1815"
+          "url": "https://i.ytimg.com/vi/apyUjhx2hsE/hqdefault.jpg?v=6b3214e3"
         }
       },
-      "concurrentViewers": 886,
-      "startedAt": "2026-12-28T01:29:43Z",
+      "concurrentViewers": 4590,
+      "startedAt": "2026-12-28T07:40:21Z",
       "regionRestriction": null
     },
     {
-      "videoId": "0R-rHzusxC0",
+      "videoId": "Ra9v_kEFsA8",
       "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-      "title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月28日）｜TBS NEWS DIG",
-      "description": "12月28日（月）の早朝から TBS NEWS で放送された最新のニュースをダイジェストでお届けします。\n\n「THE TIME」総合司会：安住紳一郎アナウンサー\n\n\n▼TBS NEWS DIG 公式サイト\nhttps://newsdig.tbs.co.jp/\n\n▼チャンネル登録をお願いします！\nhttp://www.youtube.com/channel/UC6AG81pAkf6Lbi_1VC5NmPA?sub_confirmation=1\n\n▼情報提供はこちらから「TBSインサイダーズ」\nhttps://www.tbs.co.jp/news_sp/tbs-insiders.html\n\n▼映…",
+      "title": "【ニュースライブ】夜のニュース（Japan News Digest Live）最新情報など（12月28日）｜TBS NEWS DIG",
+      "description": "12月28日（月）の夕方から放送された最新のニュースをダイジェストでお届けします。\n\n▼TBS NEWS DIG 公式サイト\nhttps://newsdig.tbs.co.jp/\n\n▼チャンネル登録をお願いします！\nhttp://www.youtube.com/channel/UC6AG81pAkf6Lbi_1VC5NmPA?sub_confirmation=1\n\n▼情報提供はこちらから「TBSインサイダーズ」\nhttps://www.tbs.co.jp/news_sp/tbs-insiders.html\n\n▼映像提供はこちらから「TBSスクープ投稿」\nhttps://www.tbs.co.…",
       "channelTitle": "TBS NEWS DIG Powered by JNN",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/0R-rHzusxC0/default.jpg?v=6b3097e4"
+          "url": "https://i.ytimg.com/vi/Ra9v_kEFsA8/default.jpg?v=6b31f58a"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/0R-rHzusxC0/mqdefault.jpg?v=6b3097e4"
+          "url": "https://i.ytimg.com/vi/Ra9v_kEFsA8/mqdefault.jpg?v=6b31f58a"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/0R-rHzusxC0/hqdefault.jpg?v=6b3097e4"
+          "url": "https://i.ytimg.com/vi/Ra9v_kEFsA8/hqdefault.jpg?v=6b31f58a"
         }
       },
-      "concurrentViewers": 1822,
-      "startedAt": "2026-12-27T19:57:30Z",
+      "concurrentViewers": 973,
+      "startedAt": "2026-12-28T09:00:29Z",
       "regionRestriction": null
     },
     {
@@ -1622,32 +1706,32 @@
           "url": "https://i.ytimg.com/vi/dfVK7ld38Ys/hqdefault.jpg?v=69143e19"
         }
       },
-      "concurrentViewers": 196,
+      "concurrentViewers": 216,
       "startedAt": "2025-11-12T07:59:17Z",
       "regionRestriction": null
     },
     {
-      "videoId": "AaaMpYZZ_bI",
+      "videoId": "qXuinY9IPm4",
       "channelId": "UCuTAXTexrhetbOe3zgskJBQ",
-      "title": "【朝ニュースライブ】最新ニュースと生活情報（12月28日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
-      "description": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひダウンロードをよろしくお願いします。\n\n【ラインアップ】\n・北海道岩内町の店舗兼住宅で火事…4人の遺体発見\n・側溝で発見の3歳男児、死亡確認　幼稚園の課外活動で新潟県湯沢町へ…事件・事故の両面で捜査\n・側溝で発見の3歳男児が死亡　神奈川県の保育施設で緊急保護者説明会…5時間半以上にわたり紛糾\n・宮崎県知事選挙　東国原英夫氏が当選　16年ぶりに返り咲き\n・ヒ…",
+      "title": "【夜ニュースライブ】最新ニュースと生活情報（12月28日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
+      "description": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひダウンロードをよろしくお願いします。\n\n【ラインアップ】\n・【解説】米軍がキューバ攻撃、目的は？　なぜこのタイミング？　今後の展開は　明海大・小谷教授に聞く\n・トランプ大統領「米軍がキューバ攻撃」発表　攻撃の目的“キューバの攻撃用無人機とミサイル計画の排除”\n・外務省　キューバの邦人の安否確認中　約50人が在住\n・「津久井やまゆり園」園長「最後まで遺族への…",
       "channelTitle": "日テレNEWS",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/AaaMpYZZ_bI/default.jpg?v=6b308d60"
+          "url": "https://i.ytimg.com/vi/qXuinY9IPm4/default.jpg?v=6b321954"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/AaaMpYZZ_bI/mqdefault.jpg?v=6b308d60"
+          "url": "https://i.ytimg.com/vi/qXuinY9IPm4/mqdefault.jpg?v=6b321954"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/AaaMpYZZ_bI/hqdefault.jpg?v=6b308d60"
+          "url": "https://i.ytimg.com/vi/qXuinY9IPm4/hqdefault.jpg?v=6b321954"
         }
       },
-      "concurrentViewers": 3059,
-      "startedAt": "2026-12-27T20:00:15Z",
+      "concurrentViewers": 2893,
+      "startedAt": "2026-12-28T09:00:24Z",
       "regionRestriction": null
     },
     {
@@ -1670,38 +1754,38 @@
           "url": "https://i.ytimg.com/vi/aZyD6EPl6KU/hqdefault.jpg?v=6ac446b4"
         }
       },
-      "concurrentViewers": 5988,
+      "concurrentViewers": 5760,
       "startedAt": "2026-03-20T06:42:09Z",
       "regionRestriction": null
     },
     {
-      "videoId": "B0sMssoCE1o",
+      "videoId": "qzHx3_htGbc",
       "channelId": "UCF4Wxdo3inmxP-Y59wXDsFw",
-      "title": "서울 등 수도권 눈 '펑펑'..출근길 비상, 日삿포로 눈폭탄..열차·공항마비, 관광객 발동동 - [핫이슈PLAY] MBC뉴스 2026년 12월 27일",
-      "description": "성탄절부터 호남 서해안 지방을 중심으로 폭설이 내렸죠. 오늘부터는 수도권으로 확대됐는데요. 밤사이 시간당 최대 3cm의 강한 눈이 내릴 것으로 예보되면서 내일 아침 출근길에 비상이 걸렸습니다.\n\n27일 서울에 많게는 6㎝에 육박하는 눈이 쌓였습니다. 28일 새벽에 한 차례 더 눈이 쏟아질 것으로 전망되는 데다가 기온이 낮을 때 눈이 내리며 쌓인 뒤 그대로 얼어붙을 것으로 예상돼 출근길 각별한 주의가 필요합니다. \n\n27일 오후 7시 현재 서울 지역 적설을 보면 구로구 5.7㎝, 동작구(신대방동 기상청) 5.4㎝, 관악구 5.1㎝ …",
+      "title": "[속보] 트럼프 \"쿠바 공습, 완전히 성공적\"..\"쿠바 군사시설·아바나 군 조선소 파괴\" - [MBC뉴스속보] MBC뉴스 2026년 12월 28일",
+      "description": "도널드 트럼프 미국 대통령이 쿠바에 대한 군사 공격을 단행했다고 밝혔습니다. 트럼프 대통령은 현지시간 28일 소셜미디어 트루스소셜에 미군과 남부사령부가 자신의 지시에 따라 공격을 감행했으며 공격용 무기들을 모두 제거했다고 밝혔습니다.\n\n특히 쿠바 수도 아바나 항구의 군사시설과 해군 조선소를 파괴했다며 이곳에서 미국을 위협할 수 있는 공격용 드론을 제작하고 시험해왔다고 주장했습니다.\n\n그러면서 쿠바가 미국을 상대로 공격적인 움직임을 보이면 훨씬 더 강력한 공격을 받게 될 것이라며 미군은 언제든 추가 공격에 나설 준비가 돼 있다고 경…",
       "channelTitle": "MBCNEWS",
       "country": "KR",
       "language": "ko",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/B0sMssoCE1o/default.jpg?v=6b31057c"
+          "url": "https://i.ytimg.com/vi/qzHx3_htGbc/default.jpg?v=6b321368"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/B0sMssoCE1o/mqdefault.jpg?v=6b31057c"
+          "url": "https://i.ytimg.com/vi/qzHx3_htGbc/mqdefault.jpg?v=6b321368"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/B0sMssoCE1o/hqdefault.jpg?v=6b31057c"
+          "url": "https://i.ytimg.com/vi/qzHx3_htGbc/hqdefault.jpg?v=6b321368"
         }
       },
-      "concurrentViewers": 1040,
-      "startedAt": "2026-12-27T11:20:10Z",
+      "concurrentViewers": 6707,
+      "startedAt": "2026-12-28T07:36:25Z",
       "regionRestriction": null
     },
     {
-      "videoId": "7VUUMoNqb8E",
+      "videoId": "S5KqKZxyTn0",
       "channelId": "UCkinYTS9IHqOEwR1Sze2JTw",
-      "title": "[🔴LIVE] 출근길 '빙판·살얼음' 비상...아침까지 최고 5cm 더 온다 / SBS 실시간 라이브",
+      "title": "[🔴속보] \"저건 천둥이 아니라 폭탄이야\" 쿠바 아바나 공습 당시 영상 / SBS 실시간 라이브",
       "description": "#SBS뉴스 #8뉴스 #실시간 으로 만나 보세요\n라이브 뉴스 채널 SBS 모바일24\n\nCopyright Ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지",
       "channelTitle": "SBS 뉴스",
       "country": "KR",
@@ -1709,17 +1793,17 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/7VUUMoNqb8E/default.jpg?v=6b319a73"
+          "url": "https://i.ytimg.com/vi/S5KqKZxyTn0/default.jpg?v=6b3229bd"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/7VUUMoNqb8E/mqdefault.jpg?v=6b319a73"
+          "url": "https://i.ytimg.com/vi/S5KqKZxyTn0/mqdefault.jpg?v=6b3229bd"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/7VUUMoNqb8E/hqdefault.jpg?v=6b319a73"
+          "url": "https://i.ytimg.com/vi/S5KqKZxyTn0/hqdefault.jpg?v=6b3229bd"
         }
       },
-      "concurrentViewers": 147,
-      "startedAt": "2026-12-27T23:18:44Z",
+      "concurrentViewers": 990,
+      "startedAt": "2026-12-28T07:24:03Z",
       "regionRestriction": null
     },
     {
@@ -1742,7 +1826,7 @@
           "url": "https://i.ytimg.com/vi/ylYJSBUgaMA/hqdefault.jpg?v=662a2e10"
         }
       },
-      "concurrentViewers": 2539,
+      "concurrentViewers": 3952,
       "startedAt": "2022-09-13T04:42:38Z",
       "regionRestriction": null
     },
@@ -1766,32 +1850,32 @@
           "url": "https://i.ytimg.com/vi/KQp-e_XQnDE/hqdefault.jpg?v=69c6a8cc"
         }
       },
-      "concurrentViewers": 59,
+      "concurrentViewers": 64,
       "startedAt": "2024-12-18T17:37:01Z",
       "regionRestriction": null
     },
     {
-      "videoId": "rs3Ybgi2hKs",
+      "videoId": "_XBGX9RC4-Y",
       "channelId": "UCmRbHAgG2k2vDUvb3xsEunQ",
-      "title": "Vatican Christmas Mass LIVE: Pope Leo XIV Presides Over Christmas Mass at St. Peter's Basilica |N18G",
-      "description": "Vatican LIVE: Pope Leo XIV Presides Over Holy Mass at St. Peter's Basilica, Vatican City | Pope Leo Christmas Celebrations 2026 | St. Peter's Basilica | Vatican Christmas | CNBC TV18\nPope Leo XIV celebrates his second Christmas Eve Midnight Mass at St. Peter's Basilica on Thursday, December 24, 202…",
+      "title": "BREAKING LIVE: US Military Launches a Precision Strike Against Cuba: President Trump Announces |N18G",
+      "description": "BREAKING LIVE: US Military Launches a Precision Strike Against Cuba: President Trump Announces | CNBC TV18\nU.S. President Donald Trump announced on Monday, December 28, 2026, that the U.S. military and Southern Command carried out a \"precision strike\" on Cuba targeting a military facility and naval…",
       "channelTitle": "CNBC-TV18",
       "country": "IN",
       "language": "en",
       "category": "business",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/rs3Ybgi2hKs/default.jpg?v=6b2e1fcb"
+          "url": "https://i.ytimg.com/vi/_XBGX9RC4-Y/default.jpg?v=6b3214b7"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/rs3Ybgi2hKs/mqdefault.jpg?v=6b2e1fcb"
+          "url": "https://i.ytimg.com/vi/_XBGX9RC4-Y/mqdefault.jpg?v=6b3214b7"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/rs3Ybgi2hKs/hqdefault.jpg?v=6b2e1fcb"
+          "url": "https://i.ytimg.com/vi/_XBGX9RC4-Y/hqdefault.jpg?v=6b3214b7"
         }
       },
-      "concurrentViewers": 58,
-      "startedAt": "2026-12-24T12:29:40Z",
+      "concurrentViewers": 3027,
+      "startedAt": "2026-12-28T07:33:22Z",
       "regionRestriction": null
     },
     {
@@ -1814,7 +1898,7 @@
           "url": "https://i.ytimg.com/vi/-7rurBIgjgw/hqdefault.jpg?v=6b22f80a"
         }
       },
-      "concurrentViewers": 93,
+      "concurrentViewers": 80,
       "startedAt": "2026-12-16T20:46:53Z",
       "regionRestriction": null
     },
@@ -1838,7 +1922,7 @@
           "url": "https://i.ytimg.com/vi/mhJRzQsLZGg/hqdefault.jpg?v=670be011"
         }
       },
-      "concurrentViewers": 964,
+      "concurrentViewers": 927,
       "startedAt": "2021-07-12T17:57:08Z",
       "regionRestriction": null
     },
@@ -1862,7 +1946,7 @@
           "url": "https://i.ytimg.com/vi/fO9e9jnhYK8/hqdefault.jpg?v=6b0da572"
         }
       },
-      "concurrentViewers": 325,
+      "concurrentViewers": 346,
       "startedAt": "2025-01-24T17:00:18Z",
       "regionRestriction": null
     },
@@ -1886,14 +1970,14 @@
           "url": "https://i.ytimg.com/vi/wt6SIE7BXS8/hqdefault.jpg?v=68ac21dc"
         }
       },
-      "concurrentViewers": 284,
+      "concurrentViewers": 225,
       "startedAt": "2024-07-03T21:26:30Z",
       "regionRestriction": null
     },
     {
-      "videoId": "dL5zxw-HMB8",
+      "videoId": "a8hxGQXoUpw",
       "channelId": "UCNsidkYpIAQ4QaufptQBPHQ",
-      "title": "【ライブ】最新天気ニュース・地震情報 2026年12月28日(月) ／仕事納めは日本海側で雨や雪　関東は冬晴れ続く〈ウェザーニュースLiVEコーヒータイム・駒木結衣／有賀哲夫〉",
+      "title": "【ライブ】最新天気ニュース・地震情報 2026年12月28日(月) ／仕事納めは日本海側で雨や雪　関東は冬晴れ続く〈ウェザーニュースLiVEイブニング・小川千奈／宇野沢達也〉",
       "description": "【今日の天気／明日の天気／週間天気に関する最新情報】\n日々の天気予報や最新気象ニュースをウェザーニュースキャスターと気象予報士がわかりやすく解説。アプリユーザーから共有される天気報告や写真・動画、ライブカメラ映像を用いて、今の天気をリアルタイムにお伝えします。\n\nまた、緊急地震速報が発表された際は地震速報に切り替え、どこよりも早く速報で地震情報・津波情報をお伝えします。\n\n緊急地震速報とは:\nhttps://weathernews.jp/ip/help5/menu_quake_what_eew.html\n緊急地震速報ガイドライン:\nhttps://weathernews.jp/ip/help…",
       "channelTitle": "ウェザーニュース",
       "country": "JP",
@@ -1901,41 +1985,41 @@
       "category": "weather",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/dL5zxw-HMB8/default.jpg?v=6b305b0c"
+          "url": "https://i.ytimg.com/vi/a8hxGQXoUpw/default.jpg?v=6b30ff0e"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/dL5zxw-HMB8/mqdefault.jpg?v=6b305b0c"
+          "url": "https://i.ytimg.com/vi/a8hxGQXoUpw/mqdefault.jpg?v=6b30ff0e"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/dL5zxw-HMB8/hqdefault.jpg?v=6b305b0c"
+          "url": "https://i.ytimg.com/vi/a8hxGQXoUpw/hqdefault.jpg?v=6b30ff0e"
         }
       },
-      "concurrentViewers": 3615,
-      "startedAt": "2026-12-28T01:41:51Z",
+      "concurrentViewers": 5378,
+      "startedAt": "2026-12-28T07:23:46Z",
       "regionRestriction": null
     },
     {
-      "videoId": "uLWEssCrXYc",
+      "videoId": "H9uDuSrk0W4",
       "channelId": "UCWw6scNyopJ0yjMu1SyOEyw",
-      "title": "LIVE: talkSPORT 24/7 🚨",
-      "description": "Watch talkSPORT 24/7.\n\nSubscribe: https://youtube.com/c/talkSPORT?sub_confirmation=1\n\nEnjoyed this YouTube video? 😍 \n\n🖥️ talkSPORT's Website: https://talksport.com/\n📲 talkSPORT's X/Twitter: https://x.com/talkSPORT\n📷 talkSPORT's Instagram: https://www.instagram.com/talksport/?hl=en\n👤 talkSPORT'…",
+      "title": "talkSPORT Breakfast with Natalie Sawyer & Dean Saunders | 28-Dec-26",
+      "description": "Join us as we bring you a breakfast buffet of sport.\nSubscribe: https://youtube.com/c/talkSPORT?sub_confirmation=1\n\nEnjoyed this YouTube video? 😍\n🖥️ talkSPORT's Website: https://talksport.com/\n📲 talkSPORT's X/Twitter: https://x.com/talkSPORT\n📷 talkSPORT's Instagram: https://www.instagram.com/ta…",
       "channelTitle": "talkSPORT",
       "country": "GB",
       "language": "en",
       "category": "sports",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/uLWEssCrXYc/default.jpg?v=6a16cff0"
+          "url": "https://i.ytimg.com/vi/H9uDuSrk0W4/default.jpg?v=6b31fb27"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/uLWEssCrXYc/mqdefault.jpg?v=6a16cff0"
+          "url": "https://i.ytimg.com/vi/H9uDuSrk0W4/mqdefault.jpg?v=6b31fb27"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/uLWEssCrXYc/hqdefault.jpg?v=6a16cff0"
+          "url": "https://i.ytimg.com/vi/H9uDuSrk0W4/hqdefault.jpg?v=6b31fb27"
         }
       },
-      "concurrentViewers": 179,
-      "startedAt": "2026-05-27T11:05:58Z",
+      "concurrentViewers": 1143,
+      "startedAt": "2026-12-28T06:01:24Z",
       "regionRestriction": null
     }
   ]
