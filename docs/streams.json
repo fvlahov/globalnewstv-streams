@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T05:45:31.296Z",
+  "generatedAt": "2027-01-01T14:38:32.417Z",
   "streams": [
     {
       "videoId": "53SxFKpbKDE",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "title": "Watch Sky News live",
-      "description": "Watch Sky News live to find out the latest on what is happening around the world and what is coming up throughout the day ⬇️\n\n🔴 UK welcomes 2027 with spectacular London fireworks show - https://news.sky.com/story/new-years-eve-latest-first-country-to-enter-2027-at-10am-as-thousands-queue-for-recor…",
+      "description": "Watch Sky News live to find out the latest on what is happening around the world and what is coming up throughout the day ⬇️\n\n🔴 'Weather bomb' hits UK - here's where snow is falling: https://news.sky.com/story/storm-eric-latest-france-hit-first-with-weather-warnings-in-place-across-uk-13628942\n\n🔴…",
       "channelTitle": "Sky News",
       "country": "GB",
       "language": "en",
@@ -22,7 +22,7 @@
           "url": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg?v=6ae1adaa"
         }
       },
-      "concurrentViewers": 4036,
+      "concurrentViewers": 6148,
       "startedAt": "2026-10-28T08:10:52Z",
       "regionRestriction": null
     },
@@ -46,7 +46,7 @@
           "url": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg?v=6acce975"
         }
       },
-      "concurrentViewers": 152,
+      "concurrentViewers": 295,
       "startedAt": "2026-10-12T14:09:26Z",
       "regionRestriction": {
         "allowed": [
@@ -74,7 +74,7 @@
           "url": "https://i.ytimg.com/vi/EDbWwVR7i9Q/hqdefault.jpg?v=6b214df3"
         }
       },
-      "concurrentViewers": 1525,
+      "concurrentViewers": 2674,
       "startedAt": "2026-10-12T11:02:06Z",
       "regionRestriction": null
     },
@@ -98,14 +98,14 @@
           "url": "https://i.ytimg.com/vi/3EaWrWqt7dk/hqdefault.jpg?v=6ad0dd19"
         }
       },
-      "concurrentViewers": 10,
+      "concurrentViewers": 238,
       "startedAt": "2026-08-27T12:03:23Z",
       "regionRestriction": null
     },
     {
-      "videoId": "TrnxNAG01HI",
+      "videoId": "UnziRR1jGk8",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
-      "title": "LIVE: New Year’s 2027: Fireworks Around the World | NBC News NOW",
+      "title": "LIVE: NBC News NOW - Jan. 1",
       "description": "NBC News NOW is live, reporting breaking news and developing stories in real time. We are on the scene, covering the most important stories of the day and taking deep dives on issues you care about.\n\nFor more context and news coverage of the most important stories of our day, click here: https://ww…",
       "channelTitle": "NBC News",
       "country": "US",
@@ -113,89 +113,65 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/TrnxNAG01HI/default.jpg?v=6b36a86b"
+          "url": "https://i.ytimg.com/vi/UnziRR1jGk8/default.jpg?v=6b36d9b5"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/TrnxNAG01HI/mqdefault.jpg?v=6b36a86b"
+          "url": "https://i.ytimg.com/vi/UnziRR1jGk8/mqdefault.jpg?v=6b36d9b5"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/TrnxNAG01HI/hqdefault.jpg?v=6b36a86b"
+          "url": "https://i.ytimg.com/vi/UnziRR1jGk8/hqdefault.jpg?v=6b36d9b5"
         }
       },
-      "concurrentViewers": 29272,
-      "startedAt": "2027-01-01T00:58:49Z",
+      "concurrentViewers": 4505,
+      "startedAt": "2027-01-01T11:29:59Z",
       "regionRestriction": null
     },
     {
-      "videoId": "KQhNZQ_Uag8",
+      "videoId": "5rQo_x8nbew",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "description": "ABC News Live is ABC News’ award-winning 24/7 streaming news channel with live coverage as news breaks, up-to- the-minute reports, powerful interviews and special features produced by world-class storytellers. \n\nLATEST NEWS: https://abcnews.com\nSUBSCRIBE to ABC News on YouTube: https://trib.al/2ijN…",
+      "title": "LIVE: ABC News Live - Friday, January 1",
+      "description": "Subscribe to ABC News on YouTube: https://abcnews.visitlink.me/59aJ1G\n\nABC News is your daily source of breaking national and world news, exclusive interviews and 24/7 live streaming coverage. https://abcnews.com\n\nDownload the ABC News app for the latest headlines and alerts: https://abcnews.com/de…",
       "channelTitle": "ABC News",
       "country": "US",
       "language": "en",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/default.jpg?v=6adc223c"
+          "url": "https://i.ytimg.com/vi/5rQo_x8nbew/default.jpg?v=6b2c4b88"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/mqdefault.jpg?v=6adc223c"
+          "url": "https://i.ytimg.com/vi/5rQo_x8nbew/mqdefault.jpg?v=6b2c4b88"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg?v=6adc223c"
+          "url": "https://i.ytimg.com/vi/5rQo_x8nbew/hqdefault.jpg?v=6b2c4b88"
         }
       },
-      "concurrentViewers": 2213,
-      "startedAt": "2026-10-24T03:13:21Z",
+      "concurrentViewers": 2148,
+      "startedAt": "2027-01-01T11:00:35Z",
       "regionRestriction": null
     },
     {
-      "videoId": "NfsfSwG8H9I",
-      "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
-      "title": "Watch live: New Year's Eve ball drop and countdown to 2027 in Times Square",
-      "description": "Join the countdown to 2027 in Times Square, where thousands of revelers are waiting for the ball drop – watch live on CBS News 24/7.\n\nCBS News 24/7 is the premier anchored streaming news service from CBS News and Stations that is available free to everyone with access to the internet and is the des…",
-      "channelTitle": "CBS News",
-      "country": "US",
-      "language": "en",
-      "category": "general",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/NfsfSwG8H9I/default.jpg?v=6b356e3e"
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/NfsfSwG8H9I/mqdefault.jpg?v=6b356e3e"
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/NfsfSwG8H9I/hqdefault.jpg?v=6b356e3e"
-        }
-      },
-      "concurrentViewers": 17828,
-      "startedAt": "2027-01-01T02:02:29Z",
-      "regionRestriction": null
-    },
-    {
-      "videoId": "hLJcoWuwiXo",
+      "videoId": "CHQX-z_LUoM",
       "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-      "title": "WATCH LIVE: New Year's Eve fireworks around the World, Times Square NYE ball drop & more",
-      "description": "6 AM ET: Fireworks in Auckland, New Zealand\n\n8 AM ET: Fireworks in Sydney, Australia\n\n10 AM ET: Bell-tolling ceremony in Tokyo, Japan\n\n11 AM ET: Celebrations in Malaysia\n\n12 PM ET: Fireworks in Bangkok, Thailand\n\n3 PM ET: Fireworks in Dubai, UAE\n\n4 PM ET: Celebrations in Kenya & Qatar\n\n5 PM ET: Dro…",
+      "title": "LIVE NEWS: London New Year's parade, New Year's day shootings, Philly Mummers parade 9AM ET & more",
+      "description": "Watch the live coverage of the 2027 New Year’s Day parade in central London, with thousands of performers including marching bands, cheerleaders, samba dancers and stunt riders.\n\nA New Year's day shooting has left 6 injured in Houston including an 8-year-old and teenager. According to witnesses thi…",
       "channelTitle": "LiveNOW from FOX",
       "country": "US",
       "language": "en",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/hLJcoWuwiXo/default.jpg?v=6b365ba9"
+          "url": "https://i.ytimg.com/vi/CHQX-z_LUoM/default.jpg?v=6b37a913"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/hLJcoWuwiXo/mqdefault.jpg?v=6b365ba9"
+          "url": "https://i.ytimg.com/vi/CHQX-z_LUoM/mqdefault.jpg?v=6b37a913"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/hLJcoWuwiXo/hqdefault.jpg?v=6b365ba9"
+          "url": "https://i.ytimg.com/vi/CHQX-z_LUoM/hqdefault.jpg?v=6b37a913"
         }
       },
-      "concurrentViewers": 7414,
-      "startedAt": "2026-12-31T13:05:29Z",
+      "concurrentViewers": 960,
+      "startedAt": "2027-01-01T13:25:46Z",
       "regionRestriction": null
     },
     {
@@ -218,32 +194,32 @@
           "url": "https://i.ytimg.com/vi/nHHZxkhB8gA/hqdefault.jpg?v=6b1a991d"
         }
       },
-      "concurrentViewers": 487,
+      "concurrentViewers": 935,
       "startedAt": "2026-12-10T13:04:00Z",
       "regionRestriction": null
     },
     {
-      "videoId": "4QsbrHtS_g4",
+      "videoId": "zUIwFHoFd3M",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "title": "Mexico New Year 2027: LIVE fireworks in Mexico City",
-      "description": "Watch live as the New Year’s countdown begins in Mexico City, Mexico, to ring in 2027 with fireworks.\n\n#mexico #newyear #fireworks #live",
+      "title": "LIVE: New Year’s Day 2027 parade in London",
+      "description": "Watch the live coverage of the 2027 New Year’s Day parade in central London, with thousands of performers including marching bands, cheerleaders, samba dancers and stunt riders.\n\n#london #newyear #parade #live",
       "channelTitle": "Associated Press",
       "country": "US",
       "language": "en",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/4QsbrHtS_g4/default.jpg?v=6b37314c"
+          "url": "https://i.ytimg.com/vi/zUIwFHoFd3M/default.jpg?v=6b37b789"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/4QsbrHtS_g4/mqdefault.jpg?v=6b37314c"
+          "url": "https://i.ytimg.com/vi/zUIwFHoFd3M/mqdefault.jpg?v=6b37b789"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/4QsbrHtS_g4/hqdefault.jpg?v=6b37314c"
+          "url": "https://i.ytimg.com/vi/zUIwFHoFd3M/hqdefault.jpg?v=6b37b789"
         }
       },
-      "concurrentViewers": 294923,
-      "startedAt": "2027-01-01T05:29:25Z",
+      "concurrentViewers": 12956,
+      "startedAt": "2027-01-01T12:47:00Z",
       "regionRestriction": null
     },
     {
@@ -266,7 +242,7 @@
           "url": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg?v=6a2e8319"
         }
       },
-      "concurrentViewers": 909,
+      "concurrentViewers": 1405,
       "startedAt": "2026-06-14T10:32:22Z",
       "regionRestriction": null
     },
@@ -290,7 +266,7 @@
           "url": "https://i.ytimg.com/vi/9NyxcX3rhQs/hqdefault.jpg?v=693d70bd"
         }
       },
-      "concurrentViewers": 17,
+      "concurrentViewers": 24,
       "startedAt": "2022-11-07T15:56:41Z",
       "regionRestriction": null
     },
@@ -314,7 +290,7 @@
           "url": "https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg?v=640a78c8"
         }
       },
-      "concurrentViewers": 6339,
+      "concurrentViewers": 8571,
       "startedAt": "2023-03-10T00:37:12Z",
       "regionRestriction": {
         "blocked": [
@@ -342,7 +318,7 @@
           "url": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg?v=67ead53f"
         }
       },
-      "concurrentViewers": 373,
+      "concurrentViewers": 426,
       "startedAt": "2025-03-31T17:50:08Z",
       "regionRestriction": null
     },
@@ -366,7 +342,7 @@
           "url": "https://i.ytimg.com/vi/HvZt-nh9sGg/hqdefault.jpg?v=6a15fe65"
         }
       },
-      "concurrentViewers": 1009,
+      "concurrentViewers": 1353,
       "startedAt": "2026-05-27T10:26:21Z",
       "regionRestriction": null
     },
@@ -390,7 +366,7 @@
           "url": "https://i.ytimg.com/vi/a47ckXKZjxI/hqdefault.jpg?v=6a1754ab"
         }
       },
-      "concurrentViewers": 3791,
+      "concurrentViewers": 7592,
       "startedAt": "2026-05-27T20:56:27Z",
       "regionRestriction": null
     },
@@ -414,7 +390,7 @@
           "url": "https://i.ytimg.com/vi/pykpO5kQJ98/hqdefault.jpg?v=63eb92d4"
         }
       },
-      "concurrentViewers": 133,
+      "concurrentViewers": 234,
       "startedAt": "2022-12-12T16:50:08Z",
       "regionRestriction": {
         "blocked": [
@@ -442,7 +418,7 @@
           "url": "https://i.ytimg.com/vi/NiRIbKwAejk/hqdefault.jpg?v=63eb9493"
         }
       },
-      "concurrentViewers": 53,
+      "concurrentViewers": 91,
       "startedAt": "2022-09-19T16:38:52Z",
       "regionRestriction": null
     },
@@ -466,7 +442,7 @@
           "url": "https://i.ytimg.com/vi/inJSphFFhaw/hqdefault.jpg?v=6b07c6f2"
         }
       },
-      "concurrentViewers": 197,
+      "concurrentViewers": 266,
       "startedAt": "2026-11-26T05:54:04Z",
       "regionRestriction": null
     },
@@ -481,13 +457,13 @@
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3d2f3"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/default.jpg?v=3d35e"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3d2f3"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/mqdefault.jpg?v=3d35e"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3d2f3"
+          "url": "https://i.ytimg.com/vi/NQjabLGdP5g/hqdefault.jpg?v=3d35e"
         }
       },
       "concurrentViewers": 33,
@@ -514,7 +490,7 @@
           "url": "https://i.ytimg.com/vi/vfszY1JYbMc/hqdefault.jpg?v=68899881"
         }
       },
-      "concurrentViewers": 450,
+      "concurrentViewers": 394,
       "startedAt": "2025-07-30T04:03:26Z",
       "regionRestriction": null
     },
@@ -538,15 +514,15 @@
           "url": "https://i.ytimg.com/vi/6gSnbaZbH7M/hqdefault.jpg?v=6b37016b"
         }
       },
-      "concurrentViewers": 368,
+      "concurrentViewers": 306,
       "startedAt": "2027-01-01T01:31:00Z",
       "regionRestriction": null
     },
     {
       "videoId": "sYZtOFzM78M",
       "channelId": "UCYPvAwZP8pZhSMW8qs7cVCw",
-      "title": "India Today LIVE: New Year 2027 | J&K Avalanche | Himanta's Aurangzeb Remark | NCERT Controversy",
-      "description": "India Today LIVE: New Year 2027 | J&K Avalanche | Himanta's Aurangzeb Remark | NCERT Controversy\n\nWelcome to 2027. Top stories: A devastating avalanche hits Gurez in J&K's Bandipora, triggering protests and questions over the Omar Abdullah government's response. Himanta Biswa Sarma compares Akhiles…",
+      "title": "India Today LIVE: New Year 2027 | Avalanche Strikes Gurez Again | J&K | Himanta's Aurangzeb Remark",
+      "description": "India Today LIVE: New Year 2027 | Avalanche Strikes Gurez Again | J&K | Himanta's Aurangzeb Remark\n\nWelcome to 2027. Top stories: A devastating avalanche hits Gurez in J&K's Bandipora, triggering protests and questions over the Omar Abdullah government's response. Himanta Biswa Sarma compares Akhil…",
       "channelTitle": "India Today",
       "country": "IN",
       "language": "en",
@@ -562,14 +538,14 @@
           "url": "https://i.ytimg.com/vi/sYZtOFzM78M/hqdefault.jpg?v=6a1d8502"
         }
       },
-      "concurrentViewers": 761,
+      "concurrentViewers": 1103,
       "startedAt": "2022-12-28T07:43:19Z",
       "regionRestriction": null
     },
     {
       "videoId": "Nq2wYlWFucg",
       "channelId": "UCt4t-jeY85JegMlZ-E5UWtA",
-      "title": "Aaj Tak LIVE TV: Happy New Year 2027 | Gurez Avalanche | PM Modi | UP Election 2027 | Hindi News",
+      "title": "Aaj Tak LIVE TV: RBI New Note | Happy New Year 2027 | Gurez Avalanche | PM Modi | UP Election 2027",
       "description": "देश-दुनिया भर में नए साल 2027 का स्वैग से स्वागत...शहर-शहर जश्न में झूूमे लोग, कई जगहों पर दिखा आतिशबाजी का जबरदस्त नजारा, पहली सुबह पर मंदिर में विशेष आरती\n\nन्यू ईयर के बहाने अखिलेश ने यूपी सरकार पर निशाना, कहा- केवल साल ही नहीं बदलेगा, सरकार भी बदलेगी, कांग्रेससे गठबंधन पर सस्पेंस बरकरार, यूपी का…",
       "channelTitle": "Aaj Tak",
       "country": "IN",
@@ -586,7 +562,7 @@
           "url": "https://i.ytimg.com/vi/Nq2wYlWFucg/hqdefault.jpg?v=69f08c98"
         }
       },
-      "concurrentViewers": 24625,
+      "concurrentViewers": 40624,
       "startedAt": "2022-11-20T19:08:04Z",
       "regionRestriction": null
     },
@@ -610,7 +586,7 @@
           "url": "https://i.ytimg.com/vi/-PWMxjBgr0k/hqdefault.jpg?v=6acf6a08"
         }
       },
-      "concurrentViewers": 804,
+      "concurrentViewers": 496,
       "startedAt": "2026-10-14T11:40:32Z",
       "regionRestriction": null
     },
@@ -634,7 +610,7 @@
           "url": "https://i.ytimg.com/vi/0i7n3r01L2U/hqdefault.jpg?v=6a7e6d5c"
         }
       },
-      "concurrentViewers": 154,
+      "concurrentViewers": 225,
       "startedAt": "2026-08-14T01:21:12Z",
       "regionRestriction": null
     },
@@ -658,7 +634,7 @@
           "url": "https://i.ytimg.com/vi/vOTiJkg1voo/hqdefault.jpg?v=66d66096"
         }
       },
-      "concurrentViewers": 1291,
+      "concurrentViewers": 607,
       "startedAt": "2022-02-20T00:57:03Z",
       "regionRestriction": null
     },
@@ -682,7 +658,7 @@
           "url": "https://i.ytimg.com/vi/bNyUyrR0PHo/hqdefault.jpg?v=6b00a693"
         }
       },
-      "concurrentViewers": 14253,
+      "concurrentViewers": 26920,
       "startedAt": "2022-11-25T20:04:59Z",
       "regionRestriction": {
         "blocked": [
@@ -710,7 +686,7 @@
           "url": "https://i.ytimg.com/vi/n7eQejkXbnM/hqdefault.jpg?v=69f00ca6"
         }
       },
-      "concurrentViewers": 18287,
+      "concurrentViewers": 22327,
       "startedAt": "2025-01-16T09:55:40Z",
       "regionRestriction": null
     },
@@ -734,7 +710,7 @@
           "url": "https://i.ytimg.com/vi/f6VpkfV7m4Y/hqdefault.jpg?v=6a7c5cd7"
         }
       },
-      "concurrentViewers": 53,
+      "concurrentViewers": 99,
       "startedAt": "2022-11-26T10:31:33Z",
       "regionRestriction": null
     },
@@ -758,7 +734,7 @@
           "url": "https://i.ytimg.com/vi/ppgTP8xQQsM/hqdefault.jpg?v=6a392469"
         }
       },
-      "concurrentViewers": 1337,
+      "concurrentViewers": 2160,
       "startedAt": "2026-06-22T12:03:38Z",
       "regionRestriction": null
     },
@@ -766,7 +742,7 @@
       "videoId": "O1pGmVtj2Y8",
       "channelId": "UCelk6aHijZq-GJBBB9YpReA",
       "title": "| BBC News Arabic Live | البث الحي لبي بي سي نيوز عربي|",
-      "description": "آخر التطورات من بي بي سي نيوز عربي:\n🔴 تقارير إخبارية: ترامب يدرس بجدية شن ضربات واسعة النطاق ضد إيران\n🔴 عراقجي: إيران مستعدة للحرب أكثر من أي وقت مضى\n🔴 الجيش الإيراني: 13 سفينة حاولت عبور مضيق هرمز اصطدمت بألغام بحرية خلال الساعات الثماني والأربعين الماضية\n🔴 طائرات مسيرة تقصف فندقا في مدينة الق…",
+      "description": "آخر التطورات من بي بي سي نيوز عربي:\n🔴 مقتل 15 فلسطينياً في غزة، وإسرائيل تقول إنها شنت غارتين ضد من وصفتهم بـ\"عناصر إرهابية\" وحماس تدعو إلى عدم توفير \"غطاء سياسي لجرائم\" حكومة أيزنكوت\n🔴 مصادر فلسطينية: مقتل 13 شخصا في غارات إسرائيلية في غزة، \n🔴 قناة المسيرة التابعة للحوثيين: مقتل 11 شخصا في غارة…",
       "channelTitle": "BBC News عربي",
       "country": "GB",
       "language": "ar",
@@ -782,7 +758,7 @@
           "url": "https://i.ytimg.com/vi/O1pGmVtj2Y8/hqdefault.jpg?v=6ae74958"
         }
       },
-      "concurrentViewers": 235,
+      "concurrentViewers": 272,
       "startedAt": "2026-01-08T12:30:32Z",
       "regionRestriction": null
     },
@@ -806,7 +782,7 @@
           "url": "https://i.ytimg.com/vi/93g513Uth98/hqdefault.jpg?v=6a168b65"
         }
       },
-      "concurrentViewers": 643,
+      "concurrentViewers": 1219,
       "startedAt": "2026-05-27T10:26:26Z",
       "regionRestriction": null
     },
@@ -830,7 +806,7 @@
           "url": "https://i.ytimg.com/vi/AGkp2AL8e7o/hqdefault.jpg?v=67ed3ec4"
         }
       },
-      "concurrentViewers": 107,
+      "concurrentViewers": 247,
       "startedAt": "2025-04-02T13:57:36Z",
       "regionRestriction": null
     },
@@ -854,7 +830,7 @@
           "url": "https://i.ytimg.com/vi/b-fcHOnDXDc/hqdefault.jpg?v=6b002e52"
         }
       },
-      "concurrentViewers": 76,
+      "concurrentViewers": 81,
       "startedAt": "2026-11-20T11:28:19Z",
       "regionRestriction": null
     },
@@ -878,7 +854,7 @@
           "url": "https://i.ytimg.com/vi/Qr61waJ6AZg/hqdefault.jpg?v=69f8aafe"
         }
       },
-      "concurrentViewers": 343,
+      "concurrentViewers": 903,
       "startedAt": "2025-10-17T19:12:26Z",
       "regionRestriction": null
     },
@@ -902,7 +878,7 @@
           "url": "https://i.ytimg.com/vi/yZh3xsFqCt8/hqdefault.jpg?v=69f0f7c0"
         }
       },
-      "concurrentViewers": 330,
+      "concurrentViewers": 829,
       "startedAt": "2026-04-28T18:12:42Z",
       "regionRestriction": null
     },
@@ -926,7 +902,7 @@
           "url": "https://i.ytimg.com/vi/zTv0hCakAhg/hqdefault.jpg?v=6a168b14"
         }
       },
-      "concurrentViewers": 247,
+      "concurrentViewers": 1056,
       "startedAt": "2026-05-27T10:26:39Z",
       "regionRestriction": null
     },
@@ -950,7 +926,7 @@
           "url": "https://i.ytimg.com/vi/O9mOtdZ-nSk/hqdefault.jpg?v=641883d2"
         }
       },
-      "concurrentViewers": 32,
+      "concurrentViewers": 75,
       "startedAt": "2022-11-17T08:47:07Z",
       "regionRestriction": null
     },
@@ -974,7 +950,7 @@
           "url": "https://i.ytimg.com/vi/b4tE5aKhtlg/hqdefault.jpg?v=69b8528d"
         }
       },
-      "concurrentViewers": 2031,
+      "concurrentViewers": 7183,
       "startedAt": "2026-03-16T19:01:38Z",
       "regionRestriction": null
     },
@@ -998,7 +974,7 @@
           "url": "https://i.ytimg.com/vi/MYZi0THS3B0/hqdefault.jpg?v=6ae13e0b"
         }
       },
-      "concurrentViewers": 2068,
+      "concurrentViewers": 6848,
       "startedAt": "2026-10-27T15:09:51Z",
       "regionRestriction": null
     },
@@ -1022,46 +998,33 @@
           "url": "https://i.ytimg.com/vi/oPy8a-TCjzA/hqdefault.jpg?v=6b2c3ef3"
         }
       },
-      "concurrentViewers": 1752,
+      "concurrentViewers": 2549,
       "startedAt": "2026-07-10T12:43:48Z",
       "regionRestriction": null
     },
     {
-      "videoId": "SbHhPzpK4Ko",
+      "videoId": "gNY96YnplWs",
       "channelId": "UCUsm-fannqOY02PNN67C0KA",
-      "title": "EN VIVO: Evento de Año Nuevo 2027 en el Ángel de la Independencia en CDMX",
-      "description": "Acompáñanos a despedir el 2026 y recibir el Año Nuevo 2027 completamente en vivo. En esta transmisión especial te llevamos toda la emoción del magno evento en el Ángel de la Independencia y calles de Reforma, una de las principales avenidas de la Ciudad de México (CDMX). Consulta aquí los detalles …",
+      "title": "Despierta - 1 de enero 2027",
+      "description": "Inician las noticias de #Despierta con Karla Iberia Sánchez, Ana Lucía Ordoñana, Santos Mondragón y Eduardo Salazar.\n\n- En su mensaje oficial de Año Nuevo difundido por la Casa Blanca el 31 de diciembre de 2026, el presidente de Estados Unidos, Donald Trump, presentó un balance de su gestión durant…",
       "channelTitle": "NMás",
       "country": "MX",
       "language": "es",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/SbHhPzpK4Ko/default.jpg?v=6b32e5ba"
+          "url": "https://i.ytimg.com/vi/gNY96YnplWs/default.jpg?v=6b378dd8"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/SbHhPzpK4Ko/mqdefault.jpg?v=6b32e5ba"
+          "url": "https://i.ytimg.com/vi/gNY96YnplWs/mqdefault.jpg?v=6b378dd8"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/SbHhPzpK4Ko/hqdefault.jpg?v=6b32e5ba"
+          "url": "https://i.ytimg.com/vi/gNY96YnplWs/hqdefault.jpg?v=6b378dd8"
         }
       },
-      "concurrentViewers": 142037,
-      "startedAt": "2027-01-01T03:57:31Z",
-      "regionRestriction": {
-        "blocked": [
-          "AS",
-          "FM",
-          "GU",
-          "MH",
-          "MP",
-          "PR",
-          "PW",
-          "UM",
-          "US",
-          "VI"
-        ]
-      }
+      "concurrentViewers": 4249,
+      "startedAt": "2027-01-01T12:57:38Z",
+      "regionRestriction": null
     },
     {
       "videoId": "cb12KmMMDJA",
@@ -1083,7 +1046,7 @@
           "url": "https://i.ytimg.com/vi/cb12KmMMDJA/hqdefault.jpg?v=6b32b254"
         }
       },
-      "concurrentViewers": 22368,
+      "concurrentViewers": 89002,
       "startedAt": "2023-10-01T19:56:54Z",
       "regionRestriction": null
     },
@@ -1107,32 +1070,32 @@
           "url": "https://i.ytimg.com/vi/rZtTUCxpPuI/hqdefault.jpg?v=6af4afa1"
         }
       },
-      "concurrentViewers": 7807,
+      "concurrentViewers": 23059,
       "startedAt": "2026-10-30T06:43:19Z",
       "regionRestriction": null
     },
     {
-      "videoId": "LAq0xc79vgg",
+      "videoId": "Trl5zdha9bs",
       "channelId": "UCvdwhh_fDyWccR42-rReZLw",
-      "title": "AO VIVO: CNN MADRUGADA - 01/01/2027",
-      "description": "Assista AO VIVO à programação da CNN nesta madrugada. #cnnbrasil \n\nInscreva-se no canal da CNN Brasil no YouTube.\n\nACOMPANHE A CNN BRASIL TAMBÉM NAS OUTRAS PLATAFORMAS:\n\nSite: https://www.cnnbrasil.com.br/\nFacebook: https://www.facebook.com/cnnbrasil\nTwitter: https://www.twitter.com/cnnbrasil\nInsta…",
+      "title": "AO VIVO: NÚMEROS DA MEGA DA VIRADA: 49 - 35 - 54 - 59 - 15 - 05 | LIVE CNN",
+      "description": "Assista AO VIVO ao LIVE CNN desta sexta-feira, 1º de janeiro de 2026. #CNNBrasil\n\nInscreva-se no canal da CNN Brasil no YouTube. \n\nACOMPANHE A CNN BRASIL TAMBÉM NAS OUTRAS PLATAFORMAS: \n\nSite: https://www.cnnbrasil.com.br/ \nFacebook: https://www.facebook.com/cnnbrasil \nTwitter: https://www.twitter.…",
       "channelTitle": "CNN Brasil",
       "country": "BR",
       "language": "pt",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/LAq0xc79vgg/default.jpg?v=6b359f49"
+          "url": "https://i.ytimg.com/vi/Trl5zdha9bs/default.jpg?v=6b3699b1"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/LAq0xc79vgg/mqdefault.jpg?v=6b359f49"
+          "url": "https://i.ytimg.com/vi/Trl5zdha9bs/mqdefault.jpg?v=6b3699b1"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/LAq0xc79vgg/hqdefault.jpg?v=6b359f49"
+          "url": "https://i.ytimg.com/vi/Trl5zdha9bs/hqdefault.jpg?v=6b3699b1"
         }
       },
-      "concurrentViewers": 1306,
-      "startedAt": "2027-01-01T03:57:56Z",
+      "concurrentViewers": 18292,
+      "startedAt": "2027-01-01T11:51:38Z",
       "regionRestriction": null
     },
     {
@@ -1155,33 +1118,63 @@
           "url": "https://i.ytimg.com/vi/id7tVBfqFe8/hqdefault.jpg?v=6b3657c3"
         }
       },
-      "concurrentViewers": 1941,
+      "concurrentViewers": 6865,
       "startedAt": "2027-01-01T01:18:11Z",
       "regionRestriction": null
     },
     {
-      "videoId": "7Nhy8806i9I",
+      "videoId": "PaCYTie8Mos",
+      "channelId": "UCP391YRAjSOdM_bwievgaZA",
+      "title": "PREPARATIVOS PARA POSSE PRESIDENCIAL | MEGA DA VIRADA | MORNING SHOW - 01/01/2027",
+      "description": "Inscreva-se no nosso canal:\nhttps://www.youtube.com/c/jovempannews\n\nSiga o canal \"Jovem Pan News\" no WhatsApp:\nhttps://whatsapp.com/channel/0029VaAxUvrGJP8Fz9QZH93S\n\nEntre no nosso site:\nhttp://jovempan.com.br/\n\nFacebook:\nhttps://www.facebook.com/jovempannews\n\nSiga no Twitter:\nhttps://twitter.com/J…",
+      "channelTitle": "Jovem Pan News",
+      "country": "BR",
+      "language": "pt",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/PaCYTie8Mos/default.jpg?v=6b36b676"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/PaCYTie8Mos/mqdefault.jpg?v=6b36b676"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/PaCYTie8Mos/hqdefault.jpg?v=6b36b676"
+        }
+      },
+      "concurrentViewers": 2312,
+      "startedAt": "2027-01-01T12:57:14Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "vRAY94c2MMo",
       "channelId": "UCZMsvbAhhRblVGXmEXW8TSA",
-      "title": "IRAN-KRISE: Trump tobt wegen Mullahs! USA erwägen neue Angriffe! Eskalation in Nahost? I WELT STREAM",
-      "description": "IRAN-KRISE: Trump tobt wegen Mullahs! USA erwägen neue Angriffe! Eskalation in Nahost? I WELT STREAM\n\nUS-Präsident Donald Trump will Medienberichten zufolge mit hochrangigen Regierungsmitgliedern über das weitere Vorgehen im Iran beraten. Bei der Besprechung am Mittwoch (Ortszeit) gehe es auch um d…",
+      "title": "SILVESTERNACHT: Ein Toter durch Feuerwerk, Raketen in Menschengruppen und Krawalle I WELT LIVE",
+      "description": "SILVESTER: Böller, Demos und Krawalle? Gewalt-Aufrufe zur Chaos-Nacht in Deutschland I WELT LIVE\n\nMit großem Feuerwerk begrüßt die Hauptstadt das neue Jahr. Die Polizei geht gegen gefährliche Böllerei vor, bei einer Demonstration an der Rigaer Straße kommt es zu Auseinandersetzungen.\n\nDie Berliner …",
       "channelTitle": "WELT Nachrichtensender",
       "country": "DE",
       "language": "de",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/7Nhy8806i9I/default.jpg?v=6b367c6c"
+          "url": "https://i.ytimg.com/vi/vRAY94c2MMo/default.jpg?v=6b373f21"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/7Nhy8806i9I/mqdefault.jpg?v=6b367c6c"
+          "url": "https://i.ytimg.com/vi/vRAY94c2MMo/mqdefault.jpg?v=6b373f21"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/7Nhy8806i9I/hqdefault.jpg?v=6b367c6c"
+          "url": "https://i.ytimg.com/vi/vRAY94c2MMo/hqdefault.jpg?v=6b373f21"
         }
       },
-      "concurrentViewers": 1074,
-      "startedAt": "2026-12-31T16:15:35Z",
-      "regionRestriction": null
+      "concurrentViewers": 2691,
+      "startedAt": "2027-01-01T05:58:31Z",
+      "regionRestriction": {
+        "allowed": [
+          "AT",
+          "CH",
+          "DE"
+        ]
+      }
     },
     {
       "videoId": "C15czQgHSrE",
@@ -1203,7 +1196,7 @@
           "url": "https://i.ytimg.com/vi/C15czQgHSrE/hqdefault.jpg?v=6b36520c"
         }
       },
-      "concurrentViewers": 21,
+      "concurrentViewers": 68,
       "startedAt": "2026-10-08T09:17:34Z",
       "regionRestriction": null
     },
@@ -1227,7 +1220,7 @@
           "url": "https://i.ytimg.com/vi/NG7ZX42nZKc/hqdefault.jpg?v=6b26dd7b"
         }
       },
-      "concurrentViewers": 1387,
+      "concurrentViewers": 2091,
       "startedAt": "2025-10-14T03:02:58Z",
       "regionRestriction": null
     },
@@ -1251,7 +1244,7 @@
           "url": "https://i.ytimg.com/vi/wQyRme4Sans/hqdefault.jpg?v=6b0752b7"
         }
       },
-      "concurrentViewers": 3760,
+      "concurrentViewers": 6206,
       "startedAt": "2026-11-25T21:30:56Z",
       "regionRestriction": null
     },
@@ -1275,7 +1268,7 @@
           "url": "https://i.ytimg.com/vi/RNVNlJSUFoE/hqdefault.jpg?v=694fd5fd"
         }
       },
-      "concurrentViewers": 1253,
+      "concurrentViewers": 2457,
       "startedAt": "2024-08-19T09:17:49Z",
       "regionRestriction": null
     },
@@ -1299,15 +1292,39 @@
           "url": "https://i.ytimg.com/vi/6N8_r2uwLEc/hqdefault.jpg?v=68b9591b"
         }
       },
-      "concurrentViewers": 5390,
+      "concurrentViewers": 8846,
       "startedAt": "2025-09-04T09:15:42Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "XjC9G7CbdLE",
+      "channelId": "UCRWFSbif-RFENbBrSiez1DA",
+      "title": "Sandeep Chaudhary LIVE: यूपी चुनाव कहां खड़ा..कौन सा मुद्दा सबसे बड़ा? | UP Election 2027 | Akhilesh",
+      "description": "Sandeep Chaudhary LIVE: यूपी चुनाव कहां खड़ा..कौन सा मुद्दा सबसे बड़ा? | UP Election 2027 | Akhilesh\nयूपी विधानसभा चुनाव 2027 से पहले भर्ती, आरक्षण और रोजगार के मुद्दे पर सियासी संग्राम तेज हो गया है! TGT-PGT प्रदर्शन, शिक्षक भर्ती और UPPCS विवाद को लेकर युवा सरकार से जवाब मांग रहे हैं। अखिलेश यादव…",
+      "channelTitle": "ABP NEWS",
+      "country": "IN",
+      "language": "hi",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/XjC9G7CbdLE/default.jpg?v=6b37b38d"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/XjC9G7CbdLE/mqdefault.jpg?v=6b37b38d"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/XjC9G7CbdLE/hqdefault.jpg?v=6b37b38d"
+        }
+      },
+      "concurrentViewers": 2201,
+      "startedAt": "2027-01-01T13:28:21Z",
       "regionRestriction": null
     },
     {
       "videoId": "YIkoXVyVOSI",
       "channelId": "UCttspZesZIDEwwpVIgoZtWQ",
-      "title": "India TV LIVE : New Year 2027 | PM Modi | SP-Congress | Gurez Avalanche | Delimitation Commission",
-      "description": "India TV LIVE : New Year 2027 | PM Modi | SP-Congress | Gurez Avalanche | Delimitation Commission\n\n\nजम्मू-कश्मीर के गुरेज में एवलांच से भारी तबाही. बर्फ में दबा पूरा गांव. अब तक 28 शव बरामद. 65 मौतों की आशंका..सेना और NDRF की टीम रेस्क्यू में जुटी.\nAn avalanche in Gurez, Jammu and Kashmir, caused m…",
+      "title": "India TV LIVE : Haqiqat Kya Hai | New Year 2027 | PM Modi | SP-Congress | Gurez Avalanche | CM Yogi",
+      "description": "India TV LIVE : Haqiqat Kya Hai | New Year 2027 | PM Modi | SP-Congress | Gurez Avalanche | CM Yogi\n\nजम्मू-कश्मीर के गुरेज में एवलांच से भारी तबाही. बर्फ में दबा पूरा गांव. अब तक 28 शव बरामद. 65 मौतों की आशंका..सेना और NDRF की टीम रेस्क्यू में जुटी.\nAn avalanche in Gurez, Jammu and Kashmir, caused …",
       "channelTitle": "IndiaTV",
       "country": "IN",
       "language": "hi",
@@ -1323,15 +1340,15 @@
           "url": "https://i.ytimg.com/vi/YIkoXVyVOSI/hqdefault.jpg?v=6a88f3f9"
         }
       },
-      "concurrentViewers": 4162,
+      "concurrentViewers": 11932,
       "startedAt": "2026-08-22T00:59:10Z",
       "regionRestriction": null
     },
     {
       "videoId": "Io-G_aiF8HA",
       "channelId": "UCPP3etACgdUWvizcES1dJ8Q",
-      "title": "🔴News18 India LIVE TV : Happy New Year 2027 | Jammu Kashmir Snow Crisis | PM Modi | UP Election 2027",
-      "description": "🔴News18 India LIVE TV : Happy New Year 2027 | Jammu Kashmir Snow Crisis | SP-Congress Seat Sharing | PM Modi | UP Election 2027\n\nजम्‍मू-कश्‍मीर प्राकृति आपदा से जूझ रहा है. सोनमर्ग टनल को अभी क्लियर भी नहीं कराया जा सका था कि गुरेज में हिमस्‍खलन ने पूरे गांव को लील लिया. कम से कम 60 लोगों के मारे …",
+      "title": "🔴News18 India LIVE TV: Happy New Year 2027 | J&K Snow Crisis | Sau Baat Ki Ek Baat LIVE",
+      "description": "🔴News18 India LIVE TV : Happy New Year 2027 | Jammu Kashmir Snow Crisis | SP-Congress Seat Sharing | PM Modi | UP Election 2027 | Sau Baat Ki Ek Baat LIVE\n\nजम्‍मू-कश्‍मीर प्राकृति आपदा से जूझ रहा है. सोनमर्ग टनल को अभी क्लियर भी नहीं कराया जा सका था कि गुरेज में हिमस्‍खलन ने पूरे गांव को लील लिया.…",
       "channelTitle": "News18 India",
       "country": "IN",
       "language": "hi",
@@ -1347,7 +1364,7 @@
           "url": "https://i.ytimg.com/vi/Io-G_aiF8HA/hqdefault.jpg?v=6b36a0ed"
         }
       },
-      "concurrentViewers": 1592,
+      "concurrentViewers": 70629,
       "startedAt": "2024-11-01T12:49:51Z",
       "regionRestriction": null
     },
@@ -1371,32 +1388,56 @@
           "url": "https://i.ytimg.com/vi/xcl2uENfzFQ/hqdefault.jpg?v=6b372bbf"
         }
       },
-      "concurrentViewers": 1434,
+      "concurrentViewers": 836,
       "startedAt": "2027-01-01T04:32:46Z",
       "regionRestriction": null
     },
     {
-      "videoId": "puzpoEiH_Ac",
+      "videoId": "3lTlWXlTEOk",
       "channelId": "UC9CYT9gSNLevX5ey2_6CK0Q",
-      "title": "कश्मीर में भयंकर बर्फबारी ,नए मौत के आंकड़ों ने पूरे देश को हिला दिया?LIVE | Kashmir Snowfall | NDTV",
-      "description": "कश्मीर, हिमाचल प्रदेश और उत्तराखंड समेत देश के पहाड़ी इलाकों में सर्दियों के दौरान भारी बर्फबारी (Heavy Snowfall) और सड़कों पर जमने वाली ब्लैक आइस (Black Ice) वाहन चालकों और सैलानियों के लिए बड़ा खतरा बन गई है.\n\nब्लैक आइस सड़क पर जमी बर्फ की ऐसी पारदर्शी परत होती है, जो आसानी से दिखाई नहीं देती। इस…",
+      "title": "Congress-SP Seat Sharing LIVE: राहुल को बड़ा झटका? कांग्रेस को 45 सीटें? प्रियंका नाराज! UP Election",
+      "description": "Congress-SP Seat Sharing Meeting Exclusive LIVE: कांग्रेस को मिली इतनी सीटें? Akhilesh | Priyanka\n\nSP-Congress Seat Sharing: यूपी में क्या है नया समीकरण? | राजनीतिक विश्लेषण\n\nसपा-कांग्रेस सीट बंटवारे पर ताज़ा अपडेट | किसे मिली कितनी सीटें? | UP Politics\nSP-Congress Alliance: सीट शेयरिंग का फ़ॉर्मूल…",
       "channelTitle": "NDTV India",
       "country": "IN",
       "language": "hi",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/puzpoEiH_Ac/default.jpg?v=6b370e9b"
+          "url": "https://i.ytimg.com/vi/3lTlWXlTEOk/default.jpg?v=6b37b0d5"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/puzpoEiH_Ac/mqdefault.jpg?v=6b370e9b"
+          "url": "https://i.ytimg.com/vi/3lTlWXlTEOk/mqdefault.jpg?v=6b37b0d5"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/puzpoEiH_Ac/hqdefault.jpg?v=6b370e9b"
+          "url": "https://i.ytimg.com/vi/3lTlWXlTEOk/hqdefault.jpg?v=6b37b0d5"
         }
       },
-      "concurrentViewers": 226,
-      "startedAt": "2027-01-01T02:33:58Z",
+      "concurrentViewers": 4026,
+      "startedAt": "2027-01-01T13:58:18Z",
+      "regionRestriction": null
+    },
+    {
+      "videoId": "PmZSW8OpYus",
+      "channelId": "UCIvaYmXn910QMdemBG3v1pQ",
+      "title": "Jammu Kashmir Weather News LIVE: 65 मौतें! बर्फबारी के पीछे तबाही का मंजर?|  |Gurez Avalanche",
+      "description": "Jammu Kashmir Weather News LIVE: 65 मौतें! बर्फबारी के पीछे तबाही का मंजर?|  |Gurez Avalanche\n\n#KashmirSnowfall #HeavySnowfall #JammuKashmir #SnowfallAlert #WeatherAlert #KashmirWeather #Snowfall #BreakingNews #KashmirNews #Srinagar #Gulmarg #Pahalgam #Kulgam #JammuNews #WeatherUpdate #IMDAlert #Sn…",
+      "channelTitle": "Zee News",
+      "country": "IN",
+      "language": "hi",
+      "category": "general",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/PmZSW8OpYus/default.jpg?v=6b3791f7"
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/PmZSW8OpYus/mqdefault.jpg?v=6b3791f7"
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/PmZSW8OpYus/hqdefault.jpg?v=6b3791f7"
+        }
+      },
+      "concurrentViewers": 325,
+      "startedAt": "2027-01-01T11:47:14Z",
       "regionRestriction": null
     },
     {
@@ -1419,7 +1460,7 @@
           "url": "https://i.ytimg.com/vi/qD6GkaU2lD0/hqdefault.jpg?v=69e1e755"
         }
       },
-      "concurrentViewers": 548,
+      "concurrentViewers": 1794,
       "startedAt": "2026-04-17T07:55:31Z",
       "regionRestriction": null
     },
@@ -1443,7 +1484,7 @@
           "url": "https://i.ytimg.com/vi/t3fvgmDDmdc/hqdefault.jpg?v=6a529394"
         }
       },
-      "concurrentViewers": 7603,
+      "concurrentViewers": 11218,
       "startedAt": "2026-06-23T19:31:16Z",
       "regionRestriction": {
         "blocked": [
@@ -1471,7 +1512,7 @@
           "url": "https://i.ytimg.com/vi/aiod9yHW7kU/hqdefault.jpg?v=6b086ef3"
         }
       },
-      "concurrentViewers": 698,
+      "concurrentViewers": 1391,
       "startedAt": "2026-11-26T11:27:28Z",
       "regionRestriction": {
         "blocked": [
@@ -1499,7 +1540,7 @@
           "url": "https://i.ytimg.com/vi/oMEN4rhz-Zc/hqdefault.jpg?v=6b2b9c72"
         }
       },
-      "concurrentViewers": 1767,
+      "concurrentViewers": 1532,
       "startedAt": "2026-12-23T10:04:06Z",
       "regionRestriction": {
         "blocked": [
@@ -1527,32 +1568,8 @@
           "url": "https://i.ytimg.com/vi/DOOrIxw5xOw/hqdefault.jpg?v=6a0e972c"
         }
       },
-      "concurrentViewers": 5305,
+      "concurrentViewers": 5216,
       "startedAt": "2024-02-06T12:37:34Z",
-      "regionRestriction": null
-    },
-    {
-      "videoId": "AMNTX_zbhmg",
-      "channelId": "UCzl0OrB3-ehunyotIQvK77A",
-      "title": "[LIVE NTMC] DAY-1 2027, JALANAN LANCAR ATAU PADAT? CEK LALIN SIANG INI! [01/01/2027]",
-      "description": "[LIVE NTMC] DAY-1 2027, JALANAN LANCAR ATAU PADAT? CEK LALIN SIANG INI! [01/01/2027]\n\n1. FLYOVER MAMPANG\n2. SIMPANG SEMANGGI\n3. POS POL CISARUA BOGOR\n4. SIMPANG DAGO BANDUNG\n\n#PantauanLaluLintas #LaluLintasJakarta #Mampang #SEMANGGI #BOGOR #Bandung #Jakarta #JawaBarat #NewYear #HappyNewYear2027 #Be…",
-      "channelTitle": "METRO TV ",
-      "country": "ID",
-      "language": "id",
-      "category": "general",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/AMNTX_zbhmg/default.jpg?v=6b37270e"
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/AMNTX_zbhmg/mqdefault.jpg?v=6b37270e"
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/AMNTX_zbhmg/hqdefault.jpg?v=6b37270e"
-        }
-      },
-      "concurrentViewers": 2,
-      "startedAt": "2027-01-01T04:10:43Z",
       "regionRestriction": null
     },
     {
@@ -1575,7 +1592,7 @@
           "url": "https://i.ytimg.com/vi/dzolfwJqS-E/hqdefault.jpg?v=6b1b69fc"
         }
       },
-      "concurrentViewers": 5607,
+      "concurrentViewers": 5672,
       "startedAt": "2026-12-11T03:23:18Z",
       "regionRestriction": null
     },
@@ -1599,32 +1616,32 @@
           "url": "https://i.ytimg.com/vi/3bPFz0f2hYs/hqdefault.jpg?v=6b372d56"
         }
       },
-      "concurrentViewers": 1962,
+      "concurrentViewers": 692,
       "startedAt": "2027-01-01T05:00:47Z",
       "regionRestriction": null
     },
     {
-      "videoId": "_xZwuX7AJTk",
+      "videoId": "MAYs6QbPE0k",
       "channelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-      "title": "【ニュースライブ】昼のニュース（Japan News Digest Live）最新情報など（1月1日）｜TBS NEWS DIG",
-      "description": "TBS/JNNニュースから、最新情報をダイジェストでお届けします。\n\n▼TBS NEWS DIG 公式サイト\nhttps://newsdig.tbs.co.jp/\n\n▼チャンネル登録をお願いします！\nhttp://www.youtube.com/channel/UC6AG81pAkf6Lbi_1VC5NmPA?sub_confirmation=1\n\n▼情報提供はこちらから「TBSインサイダーズ」\nhttps://www.tbs.co.jp/news_sp/tbs-insiders.html\n\n▼映像提供はこちらから「TBSスクープ投稿」\nhttps://www.tbs.co.jp/news_…",
+      "title": "【ニュースライブ】最新ニュースまとめ（Japan News Digest）（1月1日）｜TBS NEWS DIG",
+      "description": "TBS / JNNの最新ニュースをダイジェストでお届けします。\n\n#ニュースライブ #ニュース  #tbs #japan #live #news #newsdig #まとめ #最新ニュース\n\n▼TBS NEWS DIG 公式サイト\nhttps://newsdig.tbs.co.jp/\n\n▼チャンネル登録をお願いします！\nhttp://www.youtube.com/channel/UC6AG81pAkf6Lbi_1VC5NmPA?sub_confirmation=1\n\n▼情報提供はこちらから「TBSインサイダーズ」\nhttps://www.tbs.co.jp/news_sp/tbs-insi…",
       "channelTitle": "TBS NEWS DIG Powered by JNN",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/_xZwuX7AJTk/default.jpg?v=6b370189"
+          "url": "https://i.ytimg.com/vi/MAYs6QbPE0k/default.jpg?v=6b376790"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/_xZwuX7AJTk/mqdefault.jpg?v=6b370189"
+          "url": "https://i.ytimg.com/vi/MAYs6QbPE0k/mqdefault.jpg?v=6b376790"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/_xZwuX7AJTk/hqdefault.jpg?v=6b370189"
+          "url": "https://i.ytimg.com/vi/MAYs6QbPE0k/hqdefault.jpg?v=6b376790"
         }
       },
-      "concurrentViewers": 1250,
-      "startedAt": "2027-01-01T01:52:00Z",
+      "concurrentViewers": 652,
+      "startedAt": "2027-01-01T12:05:53Z",
       "regionRestriction": null
     },
     {
@@ -1647,32 +1664,32 @@
           "url": "https://i.ytimg.com/vi/dfVK7ld38Ys/hqdefault.jpg?v=69143e19"
         }
       },
-      "concurrentViewers": 239,
+      "concurrentViewers": 235,
       "startedAt": "2025-11-12T07:59:17Z",
       "regionRestriction": null
     },
     {
-      "videoId": "65RrHWbIQGc",
+      "videoId": "M_mSgmi6XuA",
       "channelId": "UCuTAXTexrhetbOe3zgskJBQ",
-      "title": "【昼ニュースライブ】最新ニュースと生活情報（1月1日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
-      "description": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひダウンロードをよろしくお願いします。\n\n【ラインアップ】\n・千葉市死傷多重事故“酒に酔った状態で運転”37歳女を逮捕\n・強盗殺人容疑で再逮捕の女、逮捕時「なた」以外に複数の刃物携帯　北海道弟子屈町\n・新年にあたり天皇陛下ご感想　災害が多かったことに触れ「私たち一人一人が防災への意識を高めることの大切さを感じます」\n・常磐自動車道で乗用車がオートバイに追突　…",
+      "title": "【夜ニュースライブ】最新ニュースと生活情報（1月1日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
+      "description": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひダウンロードをよろしくお願いします。\n\n【ラインアップ】\n・【新春寒波の一日】初日の出や初泳ぎで幸せ願う　寒波襲来で強風被害　初詣客ら騒然…工事現場で倒壊も\n・【中継】浅草寺には多くの初詣客　“強風”被害で消防など出動…一時騒然\n・【中継】“新春寒波”北海道では雪の多い正月に…札幌市の様子は\n・「また集まれる場所を」　珠洲市に移住し町中華を開店　地震から3…",
       "channelTitle": "日テレNEWS",
       "country": "JP",
       "language": "ja",
       "category": "general",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/65RrHWbIQGc/default.jpg?v=6b370bbb"
+          "url": "https://i.ytimg.com/vi/M_mSgmi6XuA/default.jpg?v=6b375f6d"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/65RrHWbIQGc/mqdefault.jpg?v=6b370bbb"
+          "url": "https://i.ytimg.com/vi/M_mSgmi6XuA/mqdefault.jpg?v=6b375f6d"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/65RrHWbIQGc/hqdefault.jpg?v=6b370bbb"
+          "url": "https://i.ytimg.com/vi/M_mSgmi6XuA/hqdefault.jpg?v=6b375f6d"
         }
       },
-      "concurrentViewers": 1301,
-      "startedAt": "2027-01-01T03:00:19Z",
+      "concurrentViewers": 1798,
+      "startedAt": "2027-01-01T09:27:29Z",
       "regionRestriction": null
     },
     {
@@ -1695,7 +1712,7 @@
           "url": "https://i.ytimg.com/vi/aZyD6EPl6KU/hqdefault.jpg?v=6ac446b4"
         }
       },
-      "concurrentViewers": 3931,
+      "concurrentViewers": 3286,
       "startedAt": "2026-03-20T06:42:09Z",
       "regionRestriction": null
     },
@@ -1719,7 +1736,7 @@
           "url": "https://i.ytimg.com/vi/7bS3UG4j1XI/hqdefault.jpg?v=6b373aba"
         }
       },
-      "concurrentViewers": 771,
+      "concurrentViewers": 40,
       "startedAt": "2027-01-01T05:32:52Z",
       "regionRestriction": null
     },
@@ -1743,7 +1760,7 @@
           "url": "https://i.ytimg.com/vi/VB-C4jvBqN8/hqdefault.jpg?v=6b373339"
         }
       },
-      "concurrentViewers": 200,
+      "concurrentViewers": 15,
       "startedAt": "2027-01-01T04:59:37Z",
       "regionRestriction": null
     },
@@ -1767,7 +1784,7 @@
           "url": "https://i.ytimg.com/vi/ylYJSBUgaMA/hqdefault.jpg?v=662a2e10"
         }
       },
-      "concurrentViewers": 3301,
+      "concurrentViewers": 3290,
       "startedAt": "2022-09-13T04:42:38Z",
       "regionRestriction": null
     },
@@ -1791,7 +1808,7 @@
           "url": "https://i.ytimg.com/vi/KQp-e_XQnDE/hqdefault.jpg?v=69c6a8cc"
         }
       },
-      "concurrentViewers": 76,
+      "concurrentViewers": 87,
       "startedAt": "2024-12-18T17:37:01Z",
       "regionRestriction": null
     },
@@ -1815,7 +1832,7 @@
           "url": "https://i.ytimg.com/vi/SvbOkjNK9BU/hqdefault.jpg?v=6b3640e0"
         }
       },
-      "concurrentViewers": 4813,
+      "concurrentViewers": 319,
       "startedAt": "2026-12-31T12:31:41Z",
       "regionRestriction": {
         "blocked": [
@@ -1843,32 +1860,32 @@
           "url": "https://i.ytimg.com/vi/PZBnnMFtrXI/hqdefault.jpg?v=6b366aba"
         }
       },
-      "concurrentViewers": 172,
+      "concurrentViewers": 22,
       "startedAt": "2026-12-31T15:00:53Z",
       "regionRestriction": null
     },
     {
-      "videoId": "1NnJYU17ulc",
+      "videoId": "rDQq1ERybPI",
       "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "title": "Live High-Definition Views from the International Space Station (Official NASA Stream)",
-      "description": "Live views from the International Space Station are streaming from an external camera mounted on the station's Harmony module. \n\nThe camera is looking forward at an angle so that International Docking Adapter 2 is visible. If the Harmony module camera is not available due to operational considerati…",
+      "title": "NASA's Artemis III Short Stack Live Views from Kennedy Space Center",
+      "description": "This live feed from our Kennedy Space Center in Florida will provide continuous views of the Artemis III short stack beginning on Monday, Dec. 28, with rollout from the Vehicle Assembly Building to Launch Pad 39B. \n\nThe short stack, which consists of the core stage and twin solid rocket boosters wi…",
       "channelTitle": "NASA",
       "country": "US",
       "language": "en",
       "category": "science",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/1NnJYU17ulc/default.jpg?v=6b16c44d"
+          "url": "https://i.ytimg.com/vi/rDQq1ERybPI/default.jpg?v=6b370b59"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/1NnJYU17ulc/mqdefault.jpg?v=6b16c44d"
+          "url": "https://i.ytimg.com/vi/rDQq1ERybPI/mqdefault.jpg?v=6b370b59"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/1NnJYU17ulc/hqdefault.jpg?v=6b16c44d"
+          "url": "https://i.ytimg.com/vi/rDQq1ERybPI/hqdefault.jpg?v=6b370b59"
         }
       },
-      "concurrentViewers": 91,
-      "startedAt": "2026-12-07T14:40:44Z",
+      "concurrentViewers": 151,
+      "startedAt": "2027-01-01T02:21:19Z",
       "regionRestriction": null
     },
     {
@@ -1891,7 +1908,7 @@
           "url": "https://i.ytimg.com/vi/mhJRzQsLZGg/hqdefault.jpg?v=670be011"
         }
       },
-      "concurrentViewers": 891,
+      "concurrentViewers": 1047,
       "startedAt": "2021-07-12T17:57:08Z",
       "regionRestriction": null
     },
@@ -1915,7 +1932,7 @@
           "url": "https://i.ytimg.com/vi/fO9e9jnhYK8/hqdefault.jpg?v=6b0da572"
         }
       },
-      "concurrentViewers": 392,
+      "concurrentViewers": 385,
       "startedAt": "2025-01-24T17:00:18Z",
       "regionRestriction": null
     },
@@ -1939,14 +1956,14 @@
           "url": "https://i.ytimg.com/vi/wt6SIE7BXS8/hqdefault.jpg?v=68ac21dc"
         }
       },
-      "concurrentViewers": 243,
+      "concurrentViewers": 883,
       "startedAt": "2024-07-03T21:26:30Z",
       "regionRestriction": null
     },
     {
-      "videoId": "Q1ytHHJk_tQ",
+      "videoId": "NIuN1qQ1hSw",
       "channelId": "UCNsidkYpIAQ4QaufptQBPHQ",
-      "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金)／元日の天気予報　関東は季節外れの暖かさ　日本海側は強まる雪に警戒〈ウェザーニュースLiVEアフタヌーン・福吉貴文 ／内藤邦裕〉",
+      "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金)23:00〜／〈ウェザーニュースLiVE〉",
       "description": "【今日の天気／明日の天気／週間天気に関する最新情報】\n日々の天気予報や最新気象ニュースをウェザーニュースキャスターと気象予報士がわかりやすく解説。アプリユーザーから共有される天気報告や写真・動画、ライブカメラ映像を用いて、今の天気をリアルタイムにお伝えします。\n\nまた、緊急地震速報が発表された際は地震速報に切り替え、どこよりも早く速報で地震情報・津波情報をお伝えします。\n\n緊急地震速報とは: \nhttps://weathernews.jp/ip/help5/menu_quake_what_eew.html\n緊急地震速報ガイドライン: \nhttps://weathernews.jp/ip/he…",
       "channelTitle": "ウェザーニュース",
       "country": "JP",
@@ -1954,17 +1971,17 @@
       "category": "weather",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/Q1ytHHJk_tQ/default.jpg?v=6b3721da"
+          "url": "https://i.ytimg.com/vi/NIuN1qQ1hSw/default.jpg?v=6b37a7f7"
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/Q1ytHHJk_tQ/mqdefault.jpg?v=6b3721da"
+          "url": "https://i.ytimg.com/vi/NIuN1qQ1hSw/mqdefault.jpg?v=6b37a7f7"
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/Q1ytHHJk_tQ/hqdefault.jpg?v=6b3721da"
+          "url": "https://i.ytimg.com/vi/NIuN1qQ1hSw/hqdefault.jpg?v=6b37a7f7"
         }
       },
-      "concurrentViewers": 6856,
-      "startedAt": "2027-01-01T04:42:56Z",
+      "concurrentViewers": 3013,
+      "startedAt": "2027-01-01T13:55:19Z",
       "regionRestriction": null
     }
   ]
